@@ -1,0 +1,27 @@
+[
+  {
+    "day": "Monday",
+    "minutes": 45,
+    "required_work": "Check the bridge or recall prior work, then study one model."
+  },
+  {
+    "day": "Tuesday",
+    "minutes": 45,
+    "required_work": "Solve two guided questions and one changed example."
+  },
+  {
+    "day": "Wednesday",
+    "minutes": 45,
+    "required_work": "Work independently on the hardest required skill."
+  },
+  {
+    "day": "Thursday",
+    "minutes": 45,
+    "required_work": "Quiz for 15 minutes, correct for 20 and retrieve for 10."
+  },
+  {
+    "day": "Saturday",
+    "minutes": 60,
+    "required_work": "Take the unit test or a 40-mark section and log errors."
+  }
+]

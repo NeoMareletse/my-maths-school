@@ -1,0 +1,37 @@
+[
+  {
+    "day": "Monday",
+    "sast": "19:00–20:30",
+    "minutes": 90,
+    "session": "Learn",
+    "what_to_do": "Test prerequisites, study one new rule, then explain one example aloud."
+  },
+  {
+    "day": "Tuesday",
+    "sast": "19:00–20:30",
+    "minutes": 90,
+    "session": "Guided practice",
+    "what_to_do": "Redo Monday’s example from memory. Change a condition and complete two linked questions."
+  },
+  {
+    "day": "Wednesday",
+    "sast": "19:00–20:30",
+    "minutes": 90,
+    "session": "Independent work",
+    "what_to_do": "Attempt an unfamiliar problem before opening the memo. Repair a bridge if needed."
+  },
+  {
+    "day": "Thursday",
+    "sast": "19:00–20:30",
+    "minutes": 90,
+    "session": "Review",
+    "what_to_do": "Take the quiz for 15 minutes, mark for 15, redo errors for 30 and retrieve older material for 30."
+  },
+  {
+    "day": "Saturday",
+    "sast": "08:00–10:00",
+    "minutes": 120,
+    "session": "Exam practice",
+    "what_to_do": "Write a timed section or scheduled assessment. Use the remaining time to mark and log errors."
+  }
+]

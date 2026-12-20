@@ -1,0 +1,32 @@
+[
+  {
+    "trigger": "One missed session",
+    "action": "Move one outcome to the next review block. Drop duplicate exercises. Keep the quiz.",
+    "check": "Solve two fresh examples independently."
+  },
+  {
+    "trigger": "Below a quiz or test cutoff",
+    "action": "Identify the first wrong line. Label concept, algebra, reading, calculator or time. Replace two 20-minute practice segments with repair within 72 hours.",
+    "check": "Retest the failed skill on 10 fresh marks in 15 minutes. Require 8/10, or 9/10 after an October rehearsal. Keep the original result."
+  },
+  {
+    "trigger": "One week behind",
+    "action": "List unlearned outcomes, then use the two reserve blocks in the nearest catch-up week. Continue independent topics meanwhile.",
+    "check": "Pass the overdue unit test at 30/40. Combine overlapping revision tasks."
+  },
+  {
+    "trigger": "Two or more weeks behind",
+    "action": "Switch to four hours immediately. Prioritise blocked prerequisites, then the largest repeated mark losses. Protect every topic and the full trials.",
+    "check": "Check each Sunday. Resume normal pacing after two quizzes at 8/10 and no more than one overdue unit."
+  },
+  {
+    "trigger": "Two failed retests",
+    "action": "Take the original attempt and marked corrections to a tutor or study partner. Ask them to identify the first misconception. Study one simpler example.",
+    "check": "Explain the method without prompts and pass a new retest."
+  },
+  {
+    "trigger": "Within 14 days of a final",
+    "action": "Stop trying to replay every missed week. Practise previously attempted questions with recoverable marks and one short mixed section. Protect sleep.",
+    "check": "Follow the admission letter even if a practice target was missed."
+  }
+]

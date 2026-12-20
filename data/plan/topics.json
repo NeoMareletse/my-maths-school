@@ -1,0 +1,72 @@
+[
+  {
+    "code": "A",
+    "paper": 1,
+    "topic": "Algebra, equations and inequalities",
+    "marks": 25,
+    "share": "16.7%"
+  },
+  {
+    "code": "N",
+    "paper": 1,
+    "topic": "Patterns and series",
+    "marks": 25,
+    "share": "16.7%"
+  },
+  {
+    "code": "F",
+    "paper": 1,
+    "topic": "Functions and graphs",
+    "marks": 35,
+    "share": "23.3%"
+  },
+  {
+    "code": "M",
+    "paper": 1,
+    "topic": "Finance, growth and decay",
+    "marks": 15,
+    "share": "10.0%"
+  },
+  {
+    "code": "C",
+    "paper": 1,
+    "topic": "Differential calculus",
+    "marks": 35,
+    "share": "23.3%"
+  },
+  {
+    "code": "P",
+    "paper": 1,
+    "topic": "Counting and probability",
+    "marks": 15,
+    "share": "10.0%"
+  },
+  {
+    "code": "S",
+    "paper": 2,
+    "topic": "Statistics and regression",
+    "marks": 20,
+    "share": "13.3%"
+  },
+  {
+    "code": "T",
+    "paper": 2,
+    "topic": "Trigonometry",
+    "marks": 50,
+    "share": "33.3%"
+  },
+  {
+    "code": "G",
+    "paper": 2,
+    "topic": "Analytical geometry",
+    "marks": 40,
+    "share": "26.7%"
+  },
+  {
+    "code": "E",
+    "paper": 2,
+    "topic": "Euclidean geometry",
+    "marks": 40,
+    "share": "26.7%"
+  }
+]

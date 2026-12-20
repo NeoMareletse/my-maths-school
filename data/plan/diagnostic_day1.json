@@ -1,0 +1,185 @@
+{
+  "id": "Diagnostic",
+  "title": "Day one diagnostic",
+  "total_marks": 30,
+  "minutes": 45,
+  "rules": [
+    "Paper and pen, no notes, no calculator advised.",
+    "Nine minutes per strand row (three questions).",
+    "2 marks per question: 1 for a valid method, 1 for the correct answer.",
+    "Flag any strand scoring below 5 out of 6.",
+    "Schedule the matching bridge(s) for every flagged strand, even if the total looks good."
+  ],
+  "flag_below": 5,
+  "strand_marks": 6,
+  "questions": [
+    {
+      "id": "D01",
+      "strand": "Number",
+      "bridge_ids": [
+        "B01"
+      ],
+      "prompt": "Evaluate −3 + 2(−5).",
+      "answer": "−13",
+      "marks": 2
+    },
+    {
+      "id": "D02",
+      "strand": "Number",
+      "bridge_ids": [
+        "B01"
+      ],
+      "prompt": "Add 3/4 and 5/6.",
+      "answer": "19/12",
+      "marks": 2
+    },
+    {
+      "id": "D03",
+      "strand": "Number",
+      "bridge_ids": [
+        "B01"
+      ],
+      "prompt": "Find the price after 15% off R800.",
+      "answer": "R680",
+      "marks": 2
+    },
+    {
+      "id": "D04",
+      "strand": "Algebra",
+      "bridge_ids": [
+        "B02",
+        "B03"
+      ],
+      "prompt": "Factorise x² − x − 12.",
+      "answer": "(x − 4)(x + 3)",
+      "marks": 2
+    },
+    {
+      "id": "D05",
+      "strand": "Algebra",
+      "bridge_ids": [
+        "B02",
+        "B03"
+      ],
+      "prompt": "Solve 3(x − 2) = 15.",
+      "answer": "x = 7",
+      "marks": 2
+    },
+    {
+      "id": "D06",
+      "strand": "Algebra",
+      "bridge_ids": [
+        "B02",
+        "B03"
+      ],
+      "prompt": "Simplify 2³ × 2⁻⁵.",
+      "answer": "1/4",
+      "marks": 2
+    },
+    {
+      "id": "D07",
+      "strand": "Patterns",
+      "bridge_ids": [
+        "B04",
+        "B05"
+      ],
+      "prompt": "For the pattern 5, 8, 11, … find term 10.",
+      "answer": "32",
+      "marks": 2
+    },
+    {
+      "id": "D08",
+      "strand": "Patterns",
+      "bridge_ids": [
+        "B04",
+        "B05"
+      ],
+      "prompt": "For the pattern 5, 8, 11, … find the nth term.",
+      "answer": "3n + 2",
+      "marks": 2
+    },
+    {
+      "id": "D09",
+      "strand": "Patterns",
+      "bridge_ids": [
+        "B04",
+        "B05"
+      ],
+      "prompt": "Give the next term of 3, 6, 12, …",
+      "answer": "24",
+      "marks": 2
+    },
+    {
+      "id": "D10",
+      "strand": "Graphs",
+      "bridge_ids": [
+        "B06",
+        "B07"
+      ],
+      "prompt": "Find the slope of the line through (1, 2) and (3, 8).",
+      "answer": "3",
+      "marks": 2
+    },
+    {
+      "id": "D11",
+      "strand": "Graphs",
+      "bridge_ids": [
+        "B06",
+        "B07"
+      ],
+      "prompt": "Find the y-intercept of y = −2x + 7.",
+      "answer": "(0, 7)",
+      "marks": 2
+    },
+    {
+      "id": "D12",
+      "strand": "Graphs",
+      "bridge_ids": [
+        "B06",
+        "B07"
+      ],
+      "prompt": "Give the vertex of y = (x − 2)² + 1.",
+      "answer": "(2, 1)",
+      "marks": 2
+    },
+    {
+      "id": "D13",
+      "strand": "Geometry",
+      "bridge_ids": [
+        "B08",
+        "B09",
+        "B10",
+        "B11"
+      ],
+      "prompt": "Find the hypotenuse of a right triangle with legs 6 and 8.",
+      "answer": "10",
+      "marks": 2
+    },
+    {
+      "id": "D14",
+      "strand": "Geometry",
+      "bridge_ids": [
+        "B08",
+        "B09",
+        "B10",
+        "B11"
+      ],
+      "prompt": "Find the third angle of a triangle if two angles are 45° and 65°.",
+      "answer": "70°",
+      "marks": 2
+    },
+    {
+      "id": "D15",
+      "strand": "Geometry",
+      "bridge_ids": [
+        "B08",
+        "B09",
+        "B10",
+        "B11"
+      ],
+      "prompt": "Give sin 30°.",
+      "answer": "1/2",
+      "marks": 2
+    }
+  ]
+}

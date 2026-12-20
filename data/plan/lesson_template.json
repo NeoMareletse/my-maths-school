@@ -1,0 +1,56 @@
+[
+  {
+    "stage": "Outcomes",
+    "minutes": 3,
+    "prompt": "Write an observable skill and score target.",
+    "example": "Find an inverse and state both domains correctly in 4 of 5 cases."
+  },
+  {
+    "stage": "Prior knowledge",
+    "minutes": 7,
+    "prompt": "Ask three short questions. Repair a missed prerequisite first.",
+    "example": "Find √16, solve x² = 16 and explain why a function has one output per input."
+  },
+  {
+    "stage": "Direct teaching",
+    "minutes": 12,
+    "prompt": "Explain the rule, why it works and one common error.",
+    "example": "Reflect across y = x. Restrict the original domain so the inverse gives one output."
+  },
+  {
+    "stage": "Worked examples",
+    "minutes": 13,
+    "prompt": "Model two contrasting cases with every step.",
+    "example": "For y = x² and x ≥ 0, swap to x = y², giving y = √x. For x ≤ 0 choose y = −√x. Both inverse domains are x ≥ 0."
+  },
+  {
+    "stage": "Guided practice",
+    "minutes": 15,
+    "prompt": "Ask for the next step before offering a hint.",
+    "example": "Invert y = 2x² on x ≥ 0. Which sign applies and why? Check the point (2, 8) becomes (8, 2)."
+  },
+  {
+    "stage": "Independent practice",
+    "minutes": 25,
+    "prompt": "Set five varied items without notes and mark them.",
+    "example": "Invert 3x + 2 and −2x + 5, then x² on each half-line separately and 4x² on x ≤ 0. State domains."
+  },
+  {
+    "stage": "Exit quiz",
+    "minutes": 10,
+    "prompt": "Score one mark each for method, branch and domain. Aim for 3/3.",
+    "example": "Invert 9x² on x ≤ 0. Swap variables, choose −√x/3 and state x ≥ 0."
+  },
+  {
+    "stage": "Homework",
+    "minutes": 3,
+    "prompt": "Select one correction and one transfer problem for the next block.",
+    "example": "Check the inverse by composition and try 5x² on the negative branch including zero."
+  },
+  {
+    "stage": "Review dates",
+    "minutes": 2,
+    "prompt": "Book retrieval at +1, +7 and +21 calendar days. Move to the next study session if off.",
+    "example": "For 15 February 2027 use 16 February, 22 February and 8 March."
+  }
+]

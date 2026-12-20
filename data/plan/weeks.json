@@ -1,0 +1,935 @@
+[
+  {
+    "id": "T1W01",
+    "term": 1,
+    "week": 1,
+    "start": "2027-01-11",
+    "topic": "Algebra",
+    "subtopic": "Signs, fractions and powers",
+    "content": "Simplify rational expressions with exclusions. Expand and factorise, use exponent laws, rationalise simple surds and solve linear equations.",
+    "topic_weights": {
+      "A": 25
+    },
+    "lessons": 4,
+    "bridge_ids": [
+      "B01",
+      "B02"
+    ],
+    "assessment_ids": [
+      "Q01",
+      "Diagnostic"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W02",
+    "term": 1,
+    "week": 2,
+    "start": "2027-01-18",
+    "topic": "Algebra",
+    "subtopic": "Quadratics and systems",
+    "content": "Factorise or use the formula. Interpret the discriminant, solve simultaneous linear and quadratic systems, substitution and surd equations. Check extraneous roots and use sign charts for inequalities.",
+    "topic_weights": {
+      "A": 25
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B03"
+    ],
+    "assessment_ids": [
+      "Q02",
+      "U1"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W03",
+    "term": 1,
+    "week": 3,
+    "start": "2027-01-25",
+    "topic": "Patterns",
+    "subtopic": "Differences and nth terms",
+    "content": "Build arithmetic and quadratic rules from tables. Use second differences to find coefficients. Solve for a missing index and reject impossible indices.",
+    "topic_weights": {
+      "N": 25
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B04"
+    ],
+    "assessment_ids": [
+      "Q03",
+      "Investigation"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W04",
+    "term": 1,
+    "week": 4,
+    "start": "2027-02-01",
+    "topic": "Series",
+    "subtopic": "Terms versus sums",
+    "content": "Find geometric ratios. Derive finite arithmetic and geometric sums, expand sigma notation and calculate infinite sums only for −1 < r < 1. Solve context problems.",
+    "topic_weights": {
+      "N": 25
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B05"
+    ],
+    "assessment_ids": [
+      "Q04",
+      "U2"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W05",
+    "term": 1,
+    "week": 5,
+    "start": "2027-02-08",
+    "topic": "Functions",
+    "subtopic": "Families and transformations",
+    "content": "Sketch lines, parabolas, hyperbolas and exponentials. Read intercepts, asymptotes, symmetry, extrema, intervals, domain and range. Translate, reflect and scale.",
+    "topic_weights": {
+      "F": 35
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B06"
+    ],
+    "assessment_ids": [
+      "Q05"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W06",
+    "term": 1,
+    "week": 6,
+    "start": "2027-02-15",
+    "topic": "Functions",
+    "subtopic": "Inverses and logarithms",
+    "content": "Test for a function. Reflect in y = x, restrict a parabola to one branch, invert lines and exponentials. Convert logs to powers. Find intersections and average gradient.",
+    "topic_weights": {
+      "F": 35
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B07"
+    ],
+    "assessment_ids": [
+      "Q06",
+      "U3"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W07",
+    "term": 1,
+    "week": 7,
+    "start": "2027-02-22",
+    "topic": "Trigonometry",
+    "subtopic": "Ratios, equations and graphs",
+    "content": "Use exact values, quadrants, reductions and basic identities. Solve general and interval equations. Sketch shifted or scaled sine, cosine and tangent graphs and locate intersections.",
+    "topic_weights": {
+      "T": 50
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B08"
+    ],
+    "assessment_ids": [
+      "Q07"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W08",
+    "term": 1,
+    "week": 8,
+    "start": "2027-03-01",
+    "topic": "Trigonometry",
+    "subtopic": "Compound and double angles",
+    "content": "Derive double angles from compound identities. Simplify expressions, prove identities with restrictions and solve equations including all permitted solutions.",
+    "topic_weights": {
+      "T": 50
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B09"
+    ],
+    "assessment_ids": [
+      "Q08"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W09",
+    "term": 1,
+    "week": 9,
+    "start": "2027-03-08",
+    "topic": "Trigonometry",
+    "subtopic": "Triangles in 2D and 3D",
+    "content": "Reconstruct proofs of sine, cosine and area rules. Choose the rule, test the ambiguous case and connect two planes using a shared side. Include elevation and depression.",
+    "topic_weights": {
+      "T": 50
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B10"
+    ],
+    "assessment_ids": [
+      "Q09",
+      "U4"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W10",
+    "term": 1,
+    "week": 10,
+    "start": "2027-03-15",
+    "topic": "Catch-up",
+    "subtopic": "First-term repair",
+    "content": "Rework one algebra error and the weakest graph or triangle question. Complete missed tests. If clear, combine a sequence with an inequality.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "T": 50
+    },
+    "lessons": 3,
+    "bridge_ids": [
+      "B11"
+    ],
+    "assessment_ids": [
+      "Q10"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T1W11",
+    "term": 1,
+    "week": 11,
+    "start": "2027-03-22",
+    "topic": "Term review",
+    "subtopic": "Cumulative test",
+    "content": "Mix unfamiliar equations, series, inverse graphs and trig. Mark by topic and solve each missed method again without notes.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "T": 50
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q11",
+      "T1"
+    ],
+    "term_title": "Foundations, patterns, functions and trigonometry"
+  },
+  {
+    "id": "T2W01",
+    "term": 2,
+    "week": 1,
+    "start": "2027-03-29",
+    "topic": "Euclidean geometry",
+    "subtopic": "Circle theorems",
+    "content": "Rebuild chord and centre proofs in both directions, centre versus circumference angles, cyclic quadrilaterals and tangent–chord. Apply converses, equal tangents and quadrilateral properties with written reasons.",
+    "topic_weights": {
+      "E": 40
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q12"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W02",
+    "term": 2,
+    "week": 2,
+    "start": "2027-04-05",
+    "topic": "Euclidean geometry",
+    "subtopic": "Proportion and similarity",
+    "content": "Prove parallel-line proportionality and equiangular similarity. Use converses, matching sides, areas and Pythagoras in multi-step circle and triangle riders.",
+    "topic_weights": {
+      "E": 40
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q13",
+      "U5"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W03",
+    "term": 2,
+    "week": 3,
+    "start": "2027-04-12",
+    "topic": "Analytical geometry",
+    "subtopic": "Straight lines and polygons",
+    "content": "Calculate midpoint, length, gradient, inclination and line equations. Test collinearity, parallelism and perpendicularity. Prove polygon properties from coordinates.",
+    "topic_weights": {
+      "G": 40
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B12"
+    ],
+    "assessment_ids": [
+      "Q14"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W04",
+    "term": 2,
+    "week": 4,
+    "start": "2027-04-19",
+    "topic": "Analytical geometry",
+    "subtopic": "Circles and tangents",
+    "content": "Recover centre and radius by completing squares. Intersect a line with a circle, find tangent equations including vertical lines and calculate external tangent lengths.",
+    "topic_weights": {
+      "G": 40
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q15",
+      "U6"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W05",
+    "term": 2,
+    "week": 5,
+    "start": "2027-04-26",
+    "topic": "Calculus",
+    "subtopic": "Polynomials and limits",
+    "content": "Apply remainder and factor theorems through degree three. Divide out a factor, solve the cubic and connect roots to intercepts. Trace a secant as its two points approach.",
+    "topic_weights": {
+      "C": 35,
+      "A": 25
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B13"
+    ],
+    "assessment_ids": [
+      "Q16"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W06",
+    "term": 2,
+    "week": 6,
+    "start": "2027-05-03",
+    "topic": "Calculus",
+    "subtopic": "First principles and rules",
+    "content": "Use the difference quotient on linear, quadratic and simple reciprocal functions. Differentiate sums and powers, including negative and fractional powers. Find tangent equations.",
+    "topic_weights": {
+      "C": 35
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q17",
+      "Assignment"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W07",
+    "term": 2,
+    "week": 7,
+    "start": "2027-05-10",
+    "topic": "Calculus",
+    "subtopic": "Cubic graphs",
+    "content": "Use first and second derivatives for stationary points, concavity and inflection. Reconstruct a cubic, transform its graph and sketch its derivative from slope signs.",
+    "topic_weights": {
+      "C": 35,
+      "F": 35
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q18"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W08",
+    "term": 2,
+    "week": 8,
+    "start": "2027-05-17",
+    "topic": "Calculus",
+    "subtopic": "Optimisation and motion",
+    "content": "Express a constraint in one variable. Optimise perimeter, area or volume on a valid domain, checking endpoints. Relate displacement, velocity and acceleration with units.",
+    "topic_weights": {
+      "C": 35
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B14"
+    ],
+    "assessment_ids": [
+      "Q19",
+      "U7"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W09",
+    "term": 2,
+    "week": 9,
+    "start": "2027-05-24",
+    "topic": "Catch-up",
+    "subtopic": "Before the mid-year exam",
+    "content": "Recover missed proofs and calculus steps. Reattempt a tangent question in each paper. If clear, complete a timed graph set.",
+    "topic_weights": {
+      "E": 40,
+      "C": 35,
+      "G": 40,
+      "F": 35
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q20"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W10",
+    "term": 2,
+    "week": 10,
+    "start": "2027-05-31",
+    "topic": "Term review",
+    "subtopic": "Second-term test",
+    "content": "Mix similarity, circles, polynomial roots and derivatives. Review first-term algebra and trig errors before the mid-year papers.",
+    "topic_weights": {
+      "E": 40,
+      "G": 40,
+      "C": 35
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q21",
+      "T2"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T2W11",
+    "term": 2,
+    "week": 11,
+    "start": "2027-06-07",
+    "topic": "Mid-year exam",
+    "subtopic": "Two papers on taught work",
+    "content": "Sit separate papers. P1 covers algebra through calculus. P2 covers trig and both geometries. Record untouched questions separately from incorrect attempts.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "C": 35,
+      "T": 50,
+      "G": 40,
+      "E": 40
+    },
+    "lessons": 2,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q22",
+      "Mid1",
+      "Mid2"
+    ],
+    "term_title": "Geometry and calculus"
+  },
+  {
+    "id": "T3W01",
+    "term": 3,
+    "week": 1,
+    "start": "2027-06-14",
+    "topic": "Finance",
+    "subtopic": "Rates and timelines",
+    "content": "Compare simple and compound change, straight-line and reducing-balance depreciation, nominal and effective rates. Align periods, handle rate changes and solve for time with logs.",
+    "topic_weights": {
+      "M": 15
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B15"
+    ],
+    "assessment_ids": [
+      "Q23"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W02",
+    "term": 3,
+    "week": 2,
+    "start": "2027-06-21",
+    "topic": "Finance",
+    "subtopic": "Annuities and debt",
+    "content": "Choose present or future value. Model savings, sinking funds, deferred loans, balances and final payments. Compare total costs and identify unrealistic scheme promises.",
+    "topic_weights": {
+      "M": 15
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q24",
+      "U8"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W03",
+    "term": 3,
+    "week": 3,
+    "start": "2027-06-28",
+    "topic": "Statistics",
+    "subtopic": "One-variable data",
+    "content": "Construct histograms, frequency polygons, ogives and box plots. Estimate quartiles, compare spread and skew, check outliers and calculate variance and standard deviation.",
+    "topic_weights": {
+      "S": 20
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B16"
+    ],
+    "assessment_ids": [
+      "Q25"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W04",
+    "term": 3,
+    "week": 4,
+    "start": "2027-07-05",
+    "topic": "Statistics",
+    "subtopic": "Regression",
+    "content": "Plot paired data, obtain least-squares line and correlation coefficient by calculator. Interpret slope, strength, influential outliers and limits of prediction.",
+    "topic_weights": {
+      "S": 20
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q26",
+      "U9"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W05",
+    "term": 3,
+    "week": 5,
+    "start": "2027-07-12",
+    "topic": "Probability",
+    "subtopic": "Events and representations",
+    "content": "Apply complements, unions and intersections using two- and three-set Venn diagrams, two-way tables and trees. Distinguish independence from mutual exclusion. Update counts without replacement.",
+    "topic_weights": {
+      "P": 15
+    },
+    "lessons": 5,
+    "bridge_ids": [
+      "B17"
+    ],
+    "assessment_ids": [
+      "Q27"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W06",
+    "term": 3,
+    "week": 6,
+    "start": "2027-07-19",
+    "topic": "Counting",
+    "subtopic": "Arrangements and restrictions",
+    "content": "Use product rule, factorials, repeated symbols, fixed positions and complements. Count favourable and possible outcomes consistently for equally likely cases.",
+    "topic_weights": {
+      "P": 15
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q28",
+      "U10"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W07",
+    "term": 3,
+    "week": 7,
+    "start": "2027-07-26",
+    "topic": "Term review",
+    "subtopic": "Third-term test",
+    "content": "Compare loan timelines, judge predictions and choose a probability model without prompts. Recheck period units and denominators.",
+    "topic_weights": {
+      "M": 15,
+      "S": 20,
+      "P": 15
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q29",
+      "T3"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W08",
+    "term": 3,
+    "week": 8,
+    "start": "2027-08-02",
+    "topic": "Catch-up",
+    "subtopic": "Complete the syllabus",
+    "content": "Close the oldest prerequisite gap. Redo one weak question from each paper. If clear, retrieve all seven prescribed geometry proofs from diagrams.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "M": 15,
+      "C": 35,
+      "P": 15,
+      "S": 20,
+      "G": 40,
+      "T": 50,
+      "E": 40
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q30"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W09",
+    "term": 3,
+    "week": 9,
+    "start": "2027-08-09",
+    "topic": "Trial preparation",
+    "subtopic": "Two mixed sections",
+    "content": "Choose unseen questions from both papers. Practise skipping a blocked part, returning and showing method. Set up a quiet desk and reserve two unseen papers.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "M": 15,
+      "C": 35,
+      "P": 15,
+      "S": 20,
+      "G": 40,
+      "T": 50,
+      "E": 40
+    },
+    "lessons": 4,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q31",
+      "Slice1",
+      "Slice2"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W10",
+    "term": 3,
+    "week": 10,
+    "start": "2027-08-16",
+    "topic": "Trial exam",
+    "subtopic": "Full Paper 1",
+    "content": "Write an intact DBE paper. Mark it strictly and isolate the two largest sources of lost marks. Keep P2 active with a short proof.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "M": 15,
+      "C": 35,
+      "P": 15
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q32",
+      "Trial1"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T3W11",
+    "term": 3,
+    "week": 11,
+    "start": "2027-08-23",
+    "topic": "Trial exam",
+    "subtopic": "Full Paper 2",
+    "content": "Write the paired DBE paper. Audit diagrams, calculator entries and missing reasons. Compare marks lost to content versus time across both papers.",
+    "topic_weights": {
+      "S": 20,
+      "G": 40,
+      "T": 50,
+      "E": 40
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q33",
+      "Trial2"
+    ],
+    "term_title": "Finance, data, probability and trials"
+  },
+  {
+    "id": "T4W01",
+    "term": 4,
+    "week": 1,
+    "start": "2027-08-30",
+    "topic": "Revision",
+    "subtopic": "Recover Paper 1 marks",
+    "content": "Rebuild trial errors in algebra, series and inverse graphs. Redo a root restriction, a sigma sum and a graph inequality in new contexts.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q34",
+      "R1"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W02",
+    "term": 4,
+    "week": 2,
+    "start": "2027-09-06",
+    "topic": "Revision",
+    "subtopic": "Recover Paper 2 marks",
+    "content": "Reproduce circle and similarity proofs, then combine coordinate and Euclidean arguments. Mark every reason and correspondence.",
+    "topic_weights": {
+      "E": 40,
+      "G": 40
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q35",
+      "R2"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W03",
+    "term": 4,
+    "week": 3,
+    "start": "2027-09-13",
+    "topic": "Revision",
+    "subtopic": "Calculus, finance and chance",
+    "content": "Connect derivative signs to graphs. Solve an optimisation problem, a loan balance and a restricted arrangement from blank paper.",
+    "topic_weights": {
+      "C": 35,
+      "M": 15,
+      "P": 15
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q36",
+      "R3"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W04",
+    "term": 4,
+    "week": 4,
+    "start": "2027-09-20",
+    "topic": "Revision",
+    "subtopic": "Trig and data",
+    "content": "Solve a general equation and a 3D triangle. Use a graph intersection to check solutions. Interpret regression and spread in words.",
+    "topic_weights": {
+      "T": 50,
+      "S": 20
+    },
+    "lessons": 5,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q37",
+      "R4"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W05",
+    "term": 4,
+    "week": 5,
+    "start": "2027-09-27",
+    "topic": "Catch-up",
+    "subtopic": "Final repairs",
+    "content": "Clear missed retests. Rank losses by recoverable marks. If clear, redo the two hardest trial questions with changed numbers.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "M": 15,
+      "C": 35,
+      "P": 15,
+      "S": 20,
+      "G": 40,
+      "T": 50,
+      "E": 40
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q38"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W06",
+    "term": 4,
+    "week": 6,
+    "start": "2027-10-04",
+    "topic": "Rehearsal",
+    "subtopic": "Full Paper 1",
+    "content": "Use an unused session. Test pacing, domain checks, rounding and interpretation of final answers. Repair the biggest recurring error.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "M": 15,
+      "C": 35,
+      "P": 15
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q39",
+      "Mock1"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W07",
+    "term": 4,
+    "week": 7,
+    "start": "2027-10-11",
+    "topic": "Rehearsal",
+    "subtopic": "Full Paper 2",
+    "content": "Use the matching session. Verify degree mode, graph scales, calculator statistics settings and proof reasons. Review errors the next day.",
+    "topic_weights": {
+      "S": 20,
+      "G": 40,
+      "T": 50,
+      "E": 40
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q40",
+      "Mock2"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W08",
+    "term": 4,
+    "week": 8,
+    "start": "2027-10-18",
+    "topic": "Revision",
+    "subtopic": "Final mixed check",
+    "content": "Use the last full mixed test to confirm repairs. Repeat only failed methods and prepare equipment, route and admission documents.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "M": 15,
+      "C": 35,
+      "P": 15,
+      "S": 20,
+      "G": 40,
+      "T": 50,
+      "E": 40
+    },
+    "lessons": 3,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q41",
+      "T4"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W09",
+    "term": 4,
+    "week": 9,
+    "start": "2027-10-25",
+    "topic": "Taper",
+    "subtopic": "First paper preparation",
+    "content": "Retrieve key methods, one easy start per topic and one previously missed item. Stop heavy timed sets. Follow the actual paper order.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "M": 15,
+      "C": 35,
+      "P": 15,
+      "S": 20,
+      "G": 40,
+      "T": 50,
+      "E": 40
+    },
+    "lessons": 2,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q42"
+    ],
+    "term_title": "Revision and final preparation"
+  },
+  {
+    "id": "T4W10",
+    "term": 4,
+    "week": 10,
+    "start": "2027-11-01",
+    "topic": "Taper",
+    "subtopic": "Remaining paper preparation",
+    "content": "Focus on the paper still to come. Do a short familiar set and review the information sheet. End the plan when both official papers are written.",
+    "topic_weights": {
+      "A": 25,
+      "N": 25,
+      "F": 35,
+      "M": 15,
+      "C": 35,
+      "P": 15,
+      "S": 20,
+      "G": 40,
+      "T": 50,
+      "E": 40
+    },
+    "lessons": 2,
+    "bridge_ids": [],
+    "assessment_ids": [
+      "Q43"
+    ],
+    "term_title": "Revision and final preparation"
+  }
+]

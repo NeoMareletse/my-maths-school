@@ -1,0 +1,21 @@
+{
+  "title": "Grade 12 Mathematics year plan",
+  "exam_year": 2027,
+  "sitting": "October/November",
+  "plan_start": "2027-01-11",
+  "timezone": "Africa/Johannesburg",
+  "paper_marks": 150,
+  "paper_minutes": 180,
+  "stretch_goal": "270/300 across both written papers (practice benchmark, not a prediction)",
+  "final_exam_dates": {
+    "paper1": null,
+    "paper2": null,
+    "status": "unconfirmed as of 2026-12-20"
+  },
+  "unverified_claims": [
+    "Plan says DBE retained the 2023/24 Grade 12 Maths ATP for 2027 under Circular S19 of 2026: confirm on the DBE site.",
+    "Final exam timetable not published: edit dates in settings once confirmed.",
+    "Exam guideline source listed is the 2021 edition: confirm nothing has changed for 2027.",
+    "Registration route, deadline and centre requirements for an adult rewrite are NOT covered by the plan."
+  ]
+}

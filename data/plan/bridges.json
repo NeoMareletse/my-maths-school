@@ -1,0 +1,155 @@
+[
+  {
+    "id": "B01",
+    "week_id": "T1W01",
+    "grades": "8–9",
+    "prerequisite": "Signed numbers, order, fractions, percentages, ratio",
+    "five_mark_check": "Evaluate −3² and (−3)², divide fractions, find 15% of R800 and simplify a ratio.",
+    "unlocks": "Algebra now, finance in T3",
+    "minutes": 45
+  },
+  {
+    "id": "B02",
+    "week_id": "T1W01",
+    "grades": "9–11",
+    "prerequisite": "Products, factors, powers and radicals",
+    "five_mark_check": "Expand two brackets, factor a difference of squares, cancel with exclusions, simplify a negative power and a surd.",
+    "unlocks": "Algebra, sequences and calculus",
+    "minutes": 45
+  },
+  {
+    "id": "B03",
+    "week_id": "T1W02",
+    "grades": "9–11",
+    "prerequisite": "Linear equations, quadratic factors, substitution",
+    "five_mark_check": "Rearrange a formula, solve a pair of lines, factor a trinomial, test a boundary and check a root.",
+    "unlocks": "Equations, intersections and optimisation",
+    "minutes": 30
+  },
+  {
+    "id": "B04",
+    "week_id": "T1W03",
+    "grades": "8–10",
+    "prerequisite": "Tables and linear rules",
+    "five_mark_check": "Extend a pattern, tabulate differences, write a linear rule, find term 20 and reverse it for n.",
+    "unlocks": "Quadratic patterns",
+    "minutes": 30
+  },
+  {
+    "id": "B05",
+    "week_id": "T1W04",
+    "grades": "10–11",
+    "prerequisite": "Indices and ratios",
+    "five_mark_check": "Identify a constant ratio, convert a root to a power, solve equal bases, substitute n and distinguish a term from a total.",
+    "unlocks": "Geometric series",
+    "minutes": 30
+  },
+  {
+    "id": "B06",
+    "week_id": "T1W05",
+    "grades": "8–11",
+    "prerequisite": "Coordinates and parent graphs",
+    "five_mark_check": "Plot points, find slope, locate a vertex, name an asymptote and read an interval above an axis.",
+    "unlocks": "Functions and analytical geometry",
+    "minutes": 30
+  },
+  {
+    "id": "B07",
+    "week_id": "T1W06",
+    "grades": "10–11",
+    "prerequisite": "Function notation and exponents",
+    "five_mark_check": "Evaluate f(−2), substitute x+h, swap coordinates, solve a power equation and identify a repeated output.",
+    "unlocks": "Inverses, logs and first principles",
+    "minutes": 30
+  },
+  {
+    "id": "B08",
+    "week_id": "T1W07",
+    "grades": "9–11",
+    "prerequisite": "Pythagoras and trig basics",
+    "five_mark_check": "Label triangle sides, choose a ratio, give sin 30°, sign cos 120° and set the calculator to degrees.",
+    "unlocks": "Trig equations",
+    "minutes": 30
+  },
+  {
+    "id": "B09",
+    "week_id": "T1W08",
+    "grades": "10–11",
+    "prerequisite": "Reductions and identities",
+    "five_mark_check": "Reduce angles in four quadrants and rewrite tan using sine and cosine.",
+    "unlocks": "Compound angles",
+    "minutes": 30
+  },
+  {
+    "id": "B10",
+    "week_id": "T1W09",
+    "grades": "9–11",
+    "prerequisite": "Area and non-right triangles",
+    "five_mark_check": "Draw a bearing, identify opposite pairs, calculate a height, choose a rule and convert area units.",
+    "unlocks": "2D and 3D trig",
+    "minutes": 30
+  },
+  {
+    "id": "B11",
+    "week_id": "T1W10",
+    "grades": "8–11",
+    "prerequisite": "Parallel lines, triangles, quadrilaterals and circles",
+    "five_mark_check": "Give reasons for two angles, establish congruence, identify a cyclic quadrilateral and match corresponding sides.",
+    "unlocks": "T2 W1–2 proofs",
+    "minutes": 30
+  },
+  {
+    "id": "B12",
+    "week_id": "T2W03",
+    "grades": "9–11",
+    "prerequisite": "Line equations",
+    "five_mark_check": "Find a gradient, midpoint, distance, perpendicular slope and equation through a point.",
+    "unlocks": "T2 W3–4 coordinate proofs",
+    "minutes": 30
+  },
+  {
+    "id": "B13",
+    "week_id": "T2W05",
+    "grades": "10–11",
+    "prerequisite": "Polynomial fluency",
+    "five_mark_check": "Expand a cube, factor by grouping, evaluate f(a), divide a polynomial and calculate an average gradient.",
+    "unlocks": "T2 W5–8 calculus",
+    "minutes": 30
+  },
+  {
+    "id": "B14",
+    "week_id": "T2W08",
+    "grades": "8–11",
+    "prerequisite": "Measurement and modelling",
+    "five_mark_check": "Write area and volume for a right prism, eliminate one dimension, state a domain and convert units.",
+    "unlocks": "Optimisation",
+    "minutes": 30
+  },
+  {
+    "id": "B15",
+    "week_id": "T3W01",
+    "grades": "8–11",
+    "prerequisite": "Money and growth",
+    "five_mark_check": "Convert percent to decimal, calculate a discount, choose a growth factor, count months and compound one deposit.",
+    "unlocks": "Loans and investments",
+    "minutes": 30
+  },
+  {
+    "id": "B16",
+    "week_id": "T3W03",
+    "grades": "8–11",
+    "prerequisite": "Data handling",
+    "five_mark_check": "Order data, calculate median and range, find quartiles and read cumulative frequency.",
+    "unlocks": "Statistics and regression",
+    "minutes": 30
+  },
+  {
+    "id": "B17",
+    "week_id": "T3W05",
+    "grades": "8–11",
+    "prerequisite": "Fractions, sets and chance",
+    "five_mark_check": "List a sample space, find a complement, label an overlap, complete a tree and check the total.",
+    "unlocks": "Probability and counting",
+    "minutes": 30
+  }
+]
