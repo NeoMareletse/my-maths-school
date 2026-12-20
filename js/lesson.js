@@ -27,6 +27,26 @@ async function loadLesson() {
     const goals = add('ul', '');
     for (const goal of lesson.learningGoals) add('li', goal, goals);
 
+    if (lesson.concept) {
+      add('h2', 'Key idea');
+      add('p', lesson.concept);
+    }
+    if (lesson.example) {
+      add('h2', 'Worked example');
+      add('p', lesson.example);
+    }
+
+    if (window.renderMathInElement && window.katex) {
+      renderMathInElement(article, {
+        delimiters: [
+          { left: '\\(', right: '\\)', display: false },
+          { left: '\\[', right: '\\]', display: true }
+        ]
+      });
+    } else {
+      add('p', 'Maths is shown as plain text. Check your connection and refresh to load the formatted equations.');
+    }
+
     add('h2', 'Video');
     if (lesson.videoUrl) {
       add('a', 'Watch lesson').href = lesson.videoUrl;

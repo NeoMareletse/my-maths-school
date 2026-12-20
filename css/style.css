@@ -126,3 +126,7 @@ article h2 { margin: 28px 0 8px; font-size: 1.25rem; }
   background: var(--card);
 }
 .diagnostic-box a, .diagnostic-box strong { font-weight: 700; color: var(--green); }
+article .katex-display { overflow-x: auto; padding-block: 4px; }
+@media (max-width: 380px) {
+  article .katex-display { font-size: .9rem; }
+}

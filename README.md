@@ -1,6 +1,6 @@
 # My Maths School
 
-A personal roadmap for the South African Grade 12 CAPS Mathematics rewrite. The three linked Foundations topics open sample lessons.
+A personal roadmap for the South African Grade 12 CAPS Mathematics rewrite. All eight diagnostic topics link to lessons with worked examples. Match the lesson topic to the diagnostic topic exactly. Use optional `concept` and `example` fields for explanations and worked examples, following the escaped KaTeX delimiters in the existing lessons.
 
 ## Run locally
 

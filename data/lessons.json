@@ -2,29 +2,118 @@
   {
     "id": "algebra-basics",
     "phase": "Foundations",
-    "topic": "Algebra basics",
+    "topic": "Algebra",
     "title": "Simplifying algebraic expressions",
-    "learningGoals": ["Identify variables, coefficients and constants.", "Collect like terms to simplify an expression."],
+    "learningGoals": [
+      "Identify variables, coefficients and constants.",
+      "Collect like terms to simplify an expression."
+    ],
     "videoUrl": "",
     "resourceLinks": [],
-    "questions": []
+    "questions": [],
+    "example": "Combine like terms in \\(6x+4-2x\\). Only the two terms containing \\(x\\) share the same variable part. Subtract their coefficients and keep the constant.\\[6x+4-2x=4x+4\\]"
   },
   {
     "id": "factorising",
     "phase": "Foundations",
     "topic": "Factorising",
     "title": "Finding factors of expressions",
-    "learningGoals": ["Take out the highest common factor.", "Recognise and factorise a difference of two squares."],
+    "learningGoals": [
+      "Take out the highest common factor.",
+      "Recognise and factorise a difference of two squares."
+    ],
+    "videoUrl": "",
+    "resourceLinks": [],
+    "questions": [],
+    "example": "Factorise \\(3x^2-12\\). Take out the common factor 3, then use the difference of two squares.\\[3(x^2-4)=3(x-2)(x+2)\\]"
+  },
+  {
+    "id": "solving-equations",
+    "phase": "Foundations",
+    "topic": "Equations and inequalities",
+    "title": "Solving linear equations and inequalities",
+    "learningGoals": [
+      "Use inverse operations to isolate the variable.",
+      "Check a solution by substituting it into the original equation.",
+      "Reverse an inequality when dividing by a negative number."
+    ],
+    "videoUrl": "",
+    "resourceLinks": [],
+    "questions": [],
+    "concept": "Apply the same operation to both sides. For example, \\(2x+3=11\\) becomes \\(2x=8\\), so \\(x=4\\). With an inequality, reverse the sign when multiplying or dividing by a negative number.",
+    "example": "Solve \\(5-3x<11\\). Subtract 5 to get \\(-3x<6\\). Dividing by \\(-3\\) reverses the inequality.\\[x>-2\\]Check with \\(x=0\\). The original inequality gives \\(5<11\\), which is true."
+  },
+  {
+    "id": "exponents",
+    "phase": "Foundations",
+    "topic": "Exponents",
+    "title": "Multiplying powers and taking roots",
+    "learningGoals": [
+      "Combine powers with the same base.",
+      "Interpret negative and fractional exponents."
+    ],
+    "concept": "When multiplying powers of the same base, add their exponents. For example, \\(x^2 x^5=x^7\\). A negative exponent takes the reciprocal, and a power of \\(\\frac12\\) takes the square root.",
+    "example": "Evaluate \\(25^{-1/2}\\). Take the square root of 25 first, then divide 1 by the result.\\[25^{-1/2}=\\frac{1}{\\sqrt{25}}=\\frac15\\]",
     "videoUrl": "",
     "resourceLinks": [],
     "questions": []
   },
   {
-    "id": "solving-equations",
+    "id": "number-patterns",
     "phase": "Foundations",
-    "topic": "Solving equations",
-    "title": "Solving linear equations",
-    "learningGoals": ["Use inverse operations to isolate the variable.", "Check a solution by substituting it into the original equation."],
+    "topic": "Number patterns",
+    "title": "Finding a term in an arithmetic sequence",
+    "learningGoals": [
+      "Identify a constant difference.",
+      "Use the term number to find a value."
+    ],
+    "concept": "Subtract consecutive terms in \\(5,8,11,14,\\ldots\\). Each difference is 3, so the next term is 17. Starting from the first term \\(a\\), take \\(n-1\\) steps of size \\(d\\) to reach term \\(n\\).\\[T_n=a+(n-1)d\\]",
+    "example": "To find the eighth term, start at 5 and take seven steps of 3.\\[T_8=5+7(3)=26\\]",
+    "videoUrl": "",
+    "resourceLinks": [],
+    "questions": []
+  },
+  {
+    "id": "functions-and-graphs",
+    "phase": "Grade 11 essentials",
+    "topic": "Functions and graphs",
+    "title": "Reading lines and parabolas",
+    "learningGoals": [
+      "Identify the gradient and intercept of a line.",
+      "Evaluate a function and find its turning point."
+    ],
+    "concept": "In \\(y=mx+c\\), the gradient \\(m\\) tells you how much \\(y\\) changes when \\(x\\) increases by one. The line \\(y=-2x+3\\) crosses the vertical axis at 3 and falls 2 units per step to the right.",
+    "example": "For \\(f(x)=(x-2)^2+1\\), the square is smallest when \\(x=2\\). The turning point is \\((2,1)\\). To find the height at \\(x=-1\\), substitute the negative number in brackets.\\[f(-1)=(-1-2)^2+1=10\\]",
+    "videoUrl": "",
+    "resourceLinks": [],
+    "questions": []
+  },
+  {
+    "id": "basic-trigonometry",
+    "phase": "Foundations",
+    "topic": "Basic trigonometry",
+    "title": "Choosing a ratio in a right triangle",
+    "learningGoals": [
+      "Label sides relative to an acute angle.",
+      "Use sine, cosine and tangent to find sides or angles."
+    ],
+    "concept": "The hypotenuse lies opposite the right angle. From your chosen angle \\(\\theta\\), label the side across from it \\(O\\), the adjacent leg \\(A\\) and the hypotenuse \\(H\\).\\[\\sin\\theta=\\frac OH,\\quad\\cos\\theta=\\frac AH\\]\\[\\tan\\theta=\\frac OA\\]",
+    "example": "A ladder reaches 4 m up a wall with its foot 3 m from the wall. For the angle with the ground, the height is opposite and the distance along the ground is adjacent. Use inverse tangent in degree mode.\\[\\theta=\\tan^{-1}(4/3)\\approx53.1^\\circ\\]",
+    "videoUrl": "",
+    "resourceLinks": [],
+    "questions": []
+  },
+  {
+    "id": "basic-finance",
+    "phase": "Foundations",
+    "topic": "Basic finance",
+    "title": "Comparing simple and compound interest",
+    "learningGoals": [
+      "Convert an annual percentage to a decimal.",
+      "Distinguish interest earned from the closing balance."
+    ],
+    "concept": "Let \\(P\\) be the deposit, \\(i\\) the annual rate as a decimal and \\(n\\) the number of years. Simple interest \\(I=Pin\\) uses the original deposit each year. Annual compounding earns interest on previous interest too, giving a balance of \\(A=P(1+i)^n\\).",
+    "example": "Invest R800 at \\(5\\%=0.05\\) for two years. Simple interest earns \\(800(0.05)(2)=80\\) rand, giving R880. With annual compounding the balance is\\[A=800(1.05)^2=882\\]Subtract the deposit to find the interest earned. That’s R82, or R2 more than simple interest.",
     "videoUrl": "",
     "resourceLinks": [],
     "questions": []

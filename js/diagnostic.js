@@ -115,24 +115,16 @@ function showResults() {
 }
 
 async function recommend(container, weakest) {
-  const matches = {
-    'Algebra': 'Algebra basics',
-    'Equations and inequalities': 'Solving equations',
-    'Factorising': 'Factorising'
-  };
   container.textContent = 'Finding lessons…';
   try {
     const lessons = await readData('data/lessons.json');
     container.replaceChildren();
     const list = add(container, 'ul');
     for (const { topic } of weakest) {
-      const direct = lessons.find(item => item.topic === topic || item.topic === matches[topic]);
-      const prerequisite = ['Basic trigonometry', 'Basic finance'].includes(topic)
-        ? 'Solving equations' : 'Algebra basics';
-      const lesson = direct || lessons.find(item => item.topic === prerequisite);
-      const row = add(list, 'li', topic + (direct ? ' — ' : ' — review a related skill · '));
+      const lesson = lessons.find(item => item.topic === topic);
+      const row = add(list, 'li', topic + ' — ');
       if (lesson) {
-        add(row, 'a', lesson.topic).href = 'lesson.html?id=' + encodeURIComponent(lesson.id);
+        add(row, 'a', lesson.title).href = 'lesson.html?id=' + encodeURIComponent(lesson.id);
       } else {
         row.textContent = 'Review ' + topic + ' on the course roadmap.';
       }
