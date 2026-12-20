@@ -1,0 +1,32 @@
+[
+  {
+    "id": "algebra-basics",
+    "phase": "Foundations",
+    "topic": "Algebra basics",
+    "title": "Simplifying algebraic expressions",
+    "learningGoals": ["Identify variables, coefficients and constants.", "Collect like terms to simplify an expression."],
+    "videoUrl": "",
+    "resourceLinks": [],
+    "questions": []
+  },
+  {
+    "id": "factorising",
+    "phase": "Foundations",
+    "topic": "Factorising",
+    "title": "Finding factors of expressions",
+    "learningGoals": ["Take out the highest common factor.", "Recognise and factorise a difference of two squares."],
+    "videoUrl": "",
+    "resourceLinks": [],
+    "questions": []
+  },
+  {
+    "id": "solving-equations",
+    "phase": "Foundations",
+    "topic": "Solving equations",
+    "title": "Solving linear equations",
+    "learningGoals": ["Use inverse operations to isolate the variable.", "Check a solution by substituting it into the original equation."],
+    "videoUrl": "",
+    "resourceLinks": [],
+    "questions": []
+  }
+]
