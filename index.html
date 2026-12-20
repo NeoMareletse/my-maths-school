@@ -1,11 +1,121 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Maths School</title>
-  </head>
-  <body>
-    <h1>My Maths School</h1>
-  </body>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Maths School</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/theme.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect width="36" height="36" rx="10" fill="var(--green)"/>
+        <path d="M6 17h4l4 9 6-17h10" fill="none" stroke="var(--paper)" stroke-width="2.3"/>
+        <path d="m21 16 7 8m0-8-7 8" stroke="var(--paper)" stroke-width="2"/>
+      </svg>
+      My Maths School
+    </a>
+    <button aria-label="Switch theme"></button>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <small>Grade 12 Mathematics · CAPS</small>
+        <h1>My Maths School</h1>
+        <p>Welcome! Take your maths rewrite one topic at a time.</p>
+      </div>
+      <svg class="graph" viewBox="0 0 350 180" aria-hidden="true">
+        <defs>
+          <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+            <path d="M20 0H0V20" fill="none" stroke="currentColor" opacity=".24"/>
+          </pattern>
+        </defs>
+        <rect width="350" height="180" fill="url(#grid)"/>
+        <g fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M20 120H330l-7-4m7 4-7 4M160 170V10l-4 7m4-7 4 7"/>
+          <path d="M48 13Q160 307 272 13" stroke="var(--green)" stroke-width="3.5"/>
+          <path d="M90 165 290 35" stroke-dasharray="6 5" stroke="#d58339" stroke-width="2.5"/>
+        </g>
+        <g fill="var(--green)">
+          <circle cx="101.6" cy="120" r="5"/><circle cx="218.4" cy="120" r="5"/>
+        </g>
+        <circle cx="224" cy="78" r="5" fill="#d58339"/>
+        <g fill="currentColor" font-family="Georgia,serif" font-style="italic" font-size="18">
+          <text x="320" y="143">x</text><text x="174" y="21">y</text>
+          <text x="82" y="43" transform="rotate(-8 82 43)">f(x)</text>
+        </g>
+      </svg>
+    </section>
+    <h2>Course roadmap</h2>
+    <ol>
+      <li>
+        <div class="phase"><span aria-hidden="true">x²</span><small>Phase 01</small></div>
+        <h3>Foundations</h3>
+        <div class="note">Grades 8–10 gaps</div>
+        <ul>
+          <li><a href="lesson.html?id=algebra-basics">Algebra basics</a></li>
+          <li><a href="lesson.html?id=factorising">Factorising</a></li>
+          <li><a href="lesson.html?id=solving-equations">Solving equations</a></li>
+          <li>Fractions and ratios</li>
+          <li>Exponents</li>
+        </ul>
+      </li>
+      <li>
+        <div class="phase"><span aria-hidden="true">√</span><small>Phase 02</small></div>
+        <h3>Grade 11 essentials</h3>
+        <ul>
+          <li>Exponents and surds</li>
+          <li>Quadratic equations</li>
+          <li>Functions and graphs</li>
+          <li>Trigonometry</li>
+          <li>Euclidean geometry</li>
+        </ul>
+      </li>
+      <li>
+        <div class="phase"><span aria-hidden="true">ƒ</span><small>Phase 03</small></div>
+        <h3>Grade 12 Paper 1</h3>
+        <ul>
+          <li>Algebra and equations</li>
+          <li>Patterns, sequences and series</li>
+          <li>Functions and inverses</li>
+          <li>Finance, growth and decay</li>
+          <li>Differential calculus</li>
+          <li>Probability</li>
+        </ul>
+      </li>
+      <li>
+        <div class="phase"><span aria-hidden="true">△</span><small>Phase 04</small></div>
+        <h3>Grade 12 Paper 2</h3>
+        <ul>
+          <li>Statistics</li>
+          <li>Analytical geometry</li>
+          <li>Trigonometry</li>
+          <li>Euclidean geometry</li>
+        </ul>
+      </li>
+      <li>
+        <div class="phase"><span aria-hidden="true">▤</span><small>Phase 05</small></div>
+        <h3>Past papers</h3>
+        <ul>
+          <li>Paper 1 practice</li>
+          <li>Paper 2 practice</li>
+          <li>Marking guidelines</li>
+          <li>Error review</li>
+        </ul>
+      </li>
+      <li>
+        <div class="phase"><span aria-hidden="true">⚑</span><small>Phase 06</small></div>
+        <h3>Exam sprint</h3>
+        <ul>
+          <li>Formula revision</li>
+          <li>Weak topics</li>
+          <li>Timed mock exams</li>
+          <li>Exam technique</li>
+        </ul>
+      </li>
+    </ol>
+  </main>
+</body>
 </html>
