@@ -113,3 +113,16 @@ article h2 { margin: 28px 0 8px; font-size: 1.25rem; }
   .brand { font-size: 1.05rem; gap: 8px; }
   ol a { padding: 5px 0; }
 }
+
+.diagnostic-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 32px;
+  padding: 16px 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+.diagnostic-box a, .diagnostic-box strong { font-weight: 700; color: var(--green); }
