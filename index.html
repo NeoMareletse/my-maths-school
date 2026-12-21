@@ -24,7 +24,7 @@
       <div>
         <small>Grade 12 Mathematics · CAPS</small>
         <h1>My Maths School</h1>
-        <p>Welcome! Take your maths rewrite one topic at a time.</p>
+        <p>Welcome! Take your maths rewrite one week at a time.</p>
       </div>
       <svg class="graph" viewBox="0 0 350 180" aria-hidden="true">
         <defs>
@@ -49,81 +49,13 @@
       </svg>
     </section>
     <aside class="diagnostic-box">
-      <a href="diagnostic.html">Take the diagnostic test →</a>
+      <a href="diagnostic.html">Take the practice diagnostic →</a>
       <span>Latest diagnostic score <strong id="latest">—</strong></span>
     </aside>
     <script src="js/latest.js"></script>
-    <h2>Course roadmap</h2>
-    <ol>
-      <li>
-        <div class="phase"><span aria-hidden="true">x²</span><small>Phase 01</small></div>
-        <h3>Foundations</h3>
-        <div class="note">Grades 8–10 gaps</div>
-        <ul>
-          <li><a href="lesson.html?id=algebra-basics">Algebra basics</a></li>
-          <li><a href="lesson.html?id=factorising">Factorising</a></li>
-          <li><a href="lesson.html?id=solving-equations">Equations and inequalities</a></li>
-          <li>Fractions and ratios</li>
-          <li><a href="lesson.html?id=exponents">Exponents</a></li>
-          <li><a href="lesson.html?id=number-patterns">Number patterns</a></li>
-          <li><a href="lesson.html?id=basic-trigonometry">Basic trigonometry</a></li>
-          <li><a href="lesson.html?id=basic-finance">Basic finance</a></li>
-        </ul>
-      </li>
-      <li>
-        <div class="phase"><span aria-hidden="true">√</span><small>Phase 02</small></div>
-        <h3>Grade 11 essentials</h3>
-        <ul>
-          <li>Exponents and surds</li>
-          <li>Quadratic equations</li>
-          <li><a href="lesson.html?id=functions-and-graphs">Functions and graphs</a></li>
-          <li>Trigonometry</li>
-          <li>Euclidean geometry</li>
-        </ul>
-      </li>
-      <li>
-        <div class="phase"><span aria-hidden="true">ƒ</span><small>Phase 03</small></div>
-        <h3>Grade 12 Paper 1</h3>
-        <ul>
-          <li>Algebra and equations</li>
-          <li>Patterns, sequences and series</li>
-          <li>Functions and inverses</li>
-          <li>Finance, growth and decay</li>
-          <li>Differential calculus</li>
-          <li>Probability</li>
-        </ul>
-      </li>
-      <li>
-        <div class="phase"><span aria-hidden="true">△</span><small>Phase 04</small></div>
-        <h3>Grade 12 Paper 2</h3>
-        <ul>
-          <li>Statistics</li>
-          <li>Analytical geometry</li>
-          <li>Trigonometry</li>
-          <li>Euclidean geometry</li>
-        </ul>
-      </li>
-      <li>
-        <div class="phase"><span aria-hidden="true">▤</span><small>Phase 05</small></div>
-        <h3>Past papers</h3>
-        <ul>
-          <li>Paper 1 practice</li>
-          <li>Paper 2 practice</li>
-          <li>Marking guidelines</li>
-          <li>Error review</li>
-        </ul>
-      </li>
-      <li>
-        <div class="phase"><span aria-hidden="true">⚑</span><small>Phase 06</small></div>
-        <h3>Exam sprint</h3>
-        <ul>
-          <li>Formula revision</li>
-          <li>Weak topics</li>
-          <li>Timed mock exams</li>
-          <li>Exam technique</li>
-        </ul>
-      </li>
-    </ol>
+    <nav><h2 id="year">Year plan</h2><a href="topics.html">Topic overview →</a></nav>
+    <div id="plan" data-view="home">Loading the year plan…</div>
   </main>
+  <script type="module" src="js/plan.js"></script>
 </body>
 </html>
