@@ -100,10 +100,7 @@ function showResults() {
 
   add(test, 'h2', 'Weakest topics');
   add(test, 'p', weakest.length ? weakest.map(item => item.topic).join(', ') : 'Full marks in every topic!');
-  add(test, 'h2', 'Where you should start');
-  const recommendation = add(test, 'div');
-  if (weakest.length) recommend(recommendation, weakest);
-  else add(recommendation, 'p', 'Move on to past papers in the course roadmap.');
+  add(test, 'a', 'Browse the year plan').href = 'index.html';
 
   add(test, 'h2', 'Scores by topic');
   for (const item of ranked) {
@@ -111,26 +108,6 @@ function showResults() {
     row.className = 'score';
     add(row, 'span', item.topic);
     add(row, 'strong', item.correct + ' / ' + item.total);
-  }
-}
-
-async function recommend(container, weakest) {
-  container.textContent = 'Finding lessons…';
-  try {
-    const lessons = await readData('data/lessons.json');
-    container.replaceChildren();
-    const list = add(container, 'ul');
-    for (const { topic } of weakest) {
-      const lesson = lessons.find(item => item.topic === topic);
-      const row = add(list, 'li', topic + ' — ');
-      if (lesson) {
-        add(row, 'a', lesson.title).href = 'lesson.html?id=' + encodeURIComponent(lesson.id);
-      } else {
-        row.textContent = 'Review ' + topic + ' on the course roadmap.';
-      }
-    }
-  } catch {
-    container.textContent = 'Lesson links couldn’t load. Use the course roadmap to review your weakest topics.';
   }
 }
 

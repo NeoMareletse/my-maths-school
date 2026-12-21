@@ -116,13 +116,17 @@ def kind(a):
 for a in assessments: a["kind"]=kind(a)
 
 # quizzes
+quiz_rule = re.search(r"numbered (\d+)-mark quiz in (\d+) minutes, aiming for (\d+)", "\n".join(lines))
+if not quiz_rule:
+    raise ValueError("Missing weekly quiz marks, minutes or target")
+quiz_marks, quiz_minutes, quiz_target = map(int, quiz_rule.groups())
 quizzes = []
 for h,hdr,rows in tables:
     if hdr==["Term","Quiz dates"]:
         for r in rows:
             for item in r[1].split("·"):
                 qid, d = item.strip().split(" ",1)
-                quizzes.append(dict(id=qid, date=str(D(d.strip())), term=int(r[0]), marks=10, minutes=15))
+                quizzes.append(dict(id=qid, date=str(D(d.strip())), term=int(r[0]), marks=quiz_marks, minutes=quiz_minutes, move_on_at=quiz_target))
 wk_by_id = {w["id"]:w for w in weeks}
 def week_of(datestr):
     d = dt.date.fromisoformat(datestr)
