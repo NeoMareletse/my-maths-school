@@ -122,6 +122,11 @@ function studyDay(card, day, week) {
   add(card, 'h2', week.topic);
   add(card, 'a', week.id + ' · ' + week.subtopic).href = url;
   weekAction(card, week.id);
+  const links = add(card, 'nav');
+  add(links, 'a', 'Open lesson').href = 'lesson.html?id=' + week.id;
+  if (week.term !== 4 || week.week <= 5) {
+    add(links, 'a', 'Guided session →').href = 'session.html?week=' + week.id;
+  }
   if (week.bridge_ids.length) add(card, 'h2', 'Bridge checks');
   for (const id of week.bridge_ids) {
     const bridge = getBridge(id);

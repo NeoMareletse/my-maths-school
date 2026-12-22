@@ -7,7 +7,10 @@ export const categories = {
   probes: 'Probe scores',
   reviews: 'Review bookings',
   checks: 'Placement rechecks',
-  drafts: 'Session drafts'
+  drafts: 'Session drafts',
+  selfChecks: 'Self-check results',
+  sessions: 'Guided sessions',
+  videoFeedback: 'Video feedback'
 };
 
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -62,7 +65,10 @@ export function counts(store) {
     probes: count(store.probeScores) + count(store.probes),
     reviews: count(store.reviewBookings) + count(store.reviews),
     checks: count(store.placement?.checks),
-    drafts: Object.keys(store.placement?.drafts || {}).length
+    drafts: Object.keys(store.placement?.drafts || {}).length,
+    selfChecks: count(store.study?.selfChecks),
+    sessions: count(store.study?.sessions),
+    videoFeedback: count(store.study?.videoFeedback)
   };
 }
 
