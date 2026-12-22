@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Placement · My Maths School</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/theme.js"></script>
+  <script type="module" src="js/preferences.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="today.html">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect width="36" height="36" rx="10" fill="var(--green)"/>
+        <path d="M6 17h4l4 9 6-17h10" fill="none" stroke="var(--paper)" stroke-width="2.3"/>
+        <path d="m21 16 7 8m0-8-7 8" stroke="var(--paper)" stroke-width="2"/>
+      </svg>
+      My Maths School
+    </a>
+    <button aria-label="Switch theme"></button>
+  </header>
+  <main class="placement">
+    <nav><a href="today.html">← Today</a><a href="placement.html">Placement</a><a href="settings.html">Settings</a></nav>
+    <div id="work" data-page="placement">Loading placement…</div>
+  </main>
+  <script type="module" src="js/placement.js"></script>
+</body>
+</html>

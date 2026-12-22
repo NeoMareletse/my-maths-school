@@ -1,3 +1,4 @@
+import { weekAction } from './placement-store.js';
 import { today } from "./preferences.js";
 import { loadPlan, plan, getWeek, getWeekForDate, getTopic, getAssessment, getQuiz, getBridge } from './data.js';
 
@@ -86,6 +87,7 @@ function weekView() {
   add(card, 'small', week.id + ' · ' + dateLabel(week.start) + ' · ' + week.lessons + ' lessons');
   add(card, 'h1', week.topic);
   add(card, 'p', week.subtopic);
+  weekAction(card, week.id);
   add(card, 'h2', 'CAPS content');
   add(card, 'p', week.content);
   add(card, 'h2', 'Topic weights');

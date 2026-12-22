@@ -3,15 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Diagnostic test · My Maths School</title>
+  <title>Day-one diagnostic · My Maths School</title>
   <link rel="stylesheet" href="css/style.css">
   <script defer src="js/theme.js"></script>
   <script type="module" src="js/preferences.js"></script>
-  <link rel="stylesheet" href="css/diagnostic.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
-  <script defer src="js/diagnostic.js"></script>
 </head>
 <body>
   <header>
@@ -25,12 +20,10 @@
     </a>
     <button aria-label="Switch theme"></button>
   </header>
-  <main>
-    <a href="year.html">← Year plan</a>
-    <article>
-      <h1>Diagnostic test</h1>
-      <div id="test">Loading questions…</div>
-    </article>
+  <main class="detail">
+    <nav><a href="today.html">← Today</a><a href="placement.html">Placement</a><a href="settings.html">Settings</a></nav>
+    <div id="work" data-page="diagnostic">Loading day-one diagnostic…</div>
   </main>
+  <script type="module" src="js/placement.js"></script>
 </body>
 </html>
