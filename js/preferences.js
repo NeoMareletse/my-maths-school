@@ -15,9 +15,7 @@ export function savePreferences(values) {
   const store = readStore();
   if (values.placementStart !== preferences.placementStart) delete store.placement?.moves;
   store.settings = { ...store.settings, ...values };
-  localStorage.setItem(key, JSON.stringify(store));
-  preferences = store.settings;
-  showBanner();
+  writeStore(store);
 }
 
 function showBanner() {
@@ -46,3 +44,9 @@ export const daysBetween = (from, to) => (noon(to) - noon(from)) / 86400000;
 export const shift = (day, days) => new Intl.DateTimeFormat('sv-SE', {
   timeZone: 'Africa/Johannesburg'
 }).format(noon(day).getTime() + days * 86400000);
+
+export function writeStore(store) {
+  localStorage.setItem(key, JSON.stringify(store));
+  preferences = store.settings || {};
+  showBanner();
+}

@@ -311,3 +311,30 @@ a.action { display: inline-block; text-decoration: none; }
   #result td:nth-child(5) { width: 26%; }
   #result td:nth-child(7) { width: 20%; }
 }
+
+#backup-status {
+  margin-top: 24px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+#backup-status p, #backup p { margin-top: 8px; font-size: 1rem; }
+#backup-status a, #reminder { color: var(--green); font-weight: 650; }
+#backup h2 { margin-top: 0; }
+#backup label { display: block; margin-top: 18px; font-weight: 600; }
+#backup input {
+  display: block;
+  margin-top: 8px;
+  font: inherit;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  color: var(--ink);
+  background: var(--paper);
+}
+#backup table { width: 100%; border-collapse: collapse; margin-block: 14px; font-size: .95rem; }
+#backup :is(th, td) { text-align: right; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+#backup :is(th, td):first-child { text-align: left; }
+#cancel { color: var(--ink); background: var(--paper); }

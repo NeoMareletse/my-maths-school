@@ -180,8 +180,14 @@ async function showToday() {
 
 try {
   await loadPlan();
-  if (form) settings(await content('placement'));
-  else await showToday();
+  if (form) {
+    const source = await content('placement');
+    settings(source);
+    window.addEventListener('backup-merged', () => {
+      document.querySelector('#schedule-note')?.remove();
+      settings(source);
+    });
+  } else await showToday();
 } catch (error) {
   console.error(error);
   (daily || warnings).textContent = 'We couldn’t load your schedule. Check your connection and refresh to try again.';
