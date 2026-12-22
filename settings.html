@@ -45,7 +45,32 @@
         <p role="status" id="saved"></p>
       </form>
     </article>
+    <article id="backup">
+      <h2>Backup and merge</h2>
+      <p>Export your saved progress before switching devices. Keep the file private.</p>
+      <label>Device name
+        <input id="device" type="text" placeholder="Home" maxlength="80">
+      </label>
+      <button type="button" class="action" id="export">Export backup</button>
+      <h3>Import from another device</h3>
+      <label>Choose a JSON backup
+        <input id="file" type="file" accept=".json,application/json">
+      </label>
+      <p id="message" role="status"></p>
+      <div id="preview" hidden>
+        <p id="origin"></p>
+        <table>
+          <thead><tr><th>Progress</th><th>File</th><th>Here</th><th>New</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p id="policy"></p>
+        <p>Existing attempts stay intact. If both devices have a draft for the same session, this device keeps its draft.</p>
+        <button type="button" class="action" id="confirm">Confirm merge</button>
+        <button type="button" class="action" id="cancel">Cancel</button>
+      </div>
+    </article>
   </main>
+  <script type="module" src="js/backup.js"></script>
   <script type="module" src="js/daily.js"></script>
 </body>
 </html>

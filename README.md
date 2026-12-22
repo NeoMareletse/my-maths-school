@@ -29,6 +29,14 @@ Term 4 ends on the Sunday of the final taper week. Warnings check the seven-day 
 
 Settings, drafts, attempts, checks and the derived plan are local to this browser under `mms.v1`. Clearing site data removes them. Keep your written work.
 
+## Using two devices
+
+1. Save any settings changes. On the first device, open [Settings → Backup and merge](settings.html#backup), name the device and choose **Export backup**. Check that the dated JSON file is in Downloads and transfer it privately.
+2. On the second device, choose the file in Settings. Check the device name, export time and counts before choosing **Confirm merge**. If both devices have work, export each first and keep both files.
+3. After studying, export from the device you just used and merge that file on the other device. Today shows this browser’s last export and import, with a reminder after three calendar days.
+
+The newest export supplies saved settings and placement dates. Device names and backup history stay local. Attempts are matched by ID and timestamp. Importing the same file twice adds no duplicates. Conflicting copies with the same identity stop the merge. Finish a draft before switching if both devices have one for the same session, since the receiving device keeps its own draft.
+
 ## Browse the year plan
 
 - [Year plan](year.html) lists all 43 weeks by term. The current week runs Monday to Sunday in Africa/Johannesburg. Outside the plan dates no week is highlighted.
@@ -45,6 +53,7 @@ Edit [the Markdown plan](docs/year-plan-2027.md), then run these commands from t
 python3 docs/parse_plan.py
 node scripts/validate-data.mjs
 node scripts/test-placement.mjs
+node scripts/test-backup.mjs
 ```
 
 Commit the source and regenerated files together. Keep the file list in `js/data.js` in sync with `data/plan/`. Await `loadPlan()` before using the lookup helpers. Week IDs link records across files.

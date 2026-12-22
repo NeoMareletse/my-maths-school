@@ -24,7 +24,14 @@
     <nav><a href="year.html">Year plan</a><a href="placement.html">Placement</a><a href="settings.html">Settings</a></nav>
     <div id="daily">Loading today’s schedule…</div>
     <div id="warnings" role="status"></div>
+    <aside id="backup-status">
+      <a href="settings.html#backup">Backup and merge →</a>
+      <p id="exported"></p>
+      <p id="imported"></p>
+      <p id="reminder" hidden>It’s been three days or more. A fresh backup will keep your work safe.</p>
+    </aside>
   </main>
+  <script type="module" src="js/backup.js"></script>
   <script type="module" src="js/daily.js"></script>
 </body>
 </html>
