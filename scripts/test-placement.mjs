@@ -1,0 +1,62 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { buildPlan, followUps } from '../js/placement-rules.js';
+
+const data = JSON.parse(readFileSync(new URL('../data/content/placement.json', import.meta.url)));
+const state = { attempts: {}, checks: {} };
+const timestamp = '2026-12-28T12:00:00+02:00';
+for (const [id, session] of Object.entries(data.sessions)) {
+  const answers = Object.fromEntries(session.questions.map(q => [q.id, { marks: q.marks }]));
+  state.attempts[id] = [{ timestamp, answers }];
+}
+const rows = () => buildPlan(data, state);
+const d3 = state.attempts.D3[0].answers;
+assert.equal(Object.keys(rows()).length, Object.keys(data.weeks).length);
+const full = rows().T1W04;
+assert.equal(full.percent, 100);
+assert.equal(full.band, 'QUICK REVISE');
+assert(full.transfer);
+assert.equal(full.minutes, -45);
+assert(rows().T2W02.weak && !rows().T2W02.transfer);
+const evidence = full.evidence;
+const check = { evidence, solved: true, explained: true, timestamp: new Date(full.eligibleAt - 1).toISOString() };
+state.checks.T1W04 = [check];
+assert.equal(rows().T1W04.band, 'QUICK REVISE');
+check.timestamp = new Date(full.eligibleAt).toISOString();
+check.explained = false;
+assert.equal(rows().T1W04.band, 'QUICK REVISE');
+check.explained = true;
+assert.equal(rows().T1W04.band, 'SKIP INTRO');
+assert.equal(rows().T1W04.minutes, -60);
+d3['D3-2'].marks = 2;
+d3['D3-3'].marks = 0;
+assert.equal(rows().T1W04.percent, 25);
+assert.equal(rows().T1W04.band, 'REBUILD FROM BASICS');
+assert.deepEqual(rows().T1W04.bridge, ['B05']);
+assert.equal(rows().T1W04.minutes, 60);
+assert.match(rows().T1W03.action, /T1W04/);
+d3['D3-2'].u = d3['D3-3'].u = true;
+assert(rows().T1W04.bridgeFirst);
+state.checks.T1W04 = [{ evidence, bridge: 4 }];
+assert.equal(rows().T1W04.band, 'FULL LESSON');
+d3['D3-2'].t = true;
+assert.equal(rows().T1W04.band, 'Decision pending');
+state.checks['D3-2'] = [{ attempt: timestamp, timestamp, marks: 4 }];
+assert.equal(rows().T1W04.earned, 0);
+assert.equal(rows().T1W04.pending.length, 0);
+const d1 = state.attempts.D1[0].answers;
+d1['D1-1'].marks = 0;
+assert.equal(rows().T1W01.repairs.length, 1);
+assert.equal(rows().T1W01.percent, 80);
+d1['D1-1'].u = true;
+assert.equal(rows().T1W01.repairs.length, 0);
+d1['D1-1'].u = false;
+for (const [earned, band] of [[17,'QUICK REVISE'],[13,'QUICK REVISE'],[8,'FULL LESSON'],[7,'REBUILD FROM BASICS']]) {
+  data.weeks.T1W01.questions.forEach((id, i) => { d1[id].marks = Math.min(4, Math.max(0, earned - 4*i)); });
+  assert.equal(rows().T1W01.band, band);
+  assert.equal(rows().T1W01.transfer, earned >= 17);
+}
+assert.match(followUps(rows(), 'T1W10').join(' '), /B11.*T1W01.*T1W04/);
+state.checks.T1W01 = [{ evidence: rows().T1W01.evidence, retest: 3 }];
+assert.match(followUps(rows(), 'T4W05').join(' '), /T1W01/);
+console.log('Placement rules passed.');

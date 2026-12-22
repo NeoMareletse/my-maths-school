@@ -1,3 +1,4 @@
+import { schedule, lateNote, weekAction } from './placement-store.js';
 import { loadPlan, plan, getWeekForDate, getAssessment, getQuiz, getBridge } from './data.js';
 import { preferences, savePreferences, today, noon, shift, daysBetween } from './preferences.js';
 
@@ -27,7 +28,7 @@ async function content(name) {
 function examWarnings(values) {
   warnings.replaceChildren();
   const base = plan.meta.plan_start;
-  const offset = daysBetween(base, values.start || plan.originalStart);
+  const offset = daysBetween(base, plan.originalStart);
   const end = shift(plan.weeks.at(-1).start, offset + 6);
   if (values.paper1 && daysBetween(end, values.paper1) < 7) {
     add(warnings, 'p', 'Term 4 ends on ' + label(end) + '. Finish at least 7 days before Paper 1.');
@@ -43,16 +44,19 @@ function examWarnings(values) {
   }
 }
 
-function settings() {
+function settings(source) {
+  const first = source.sessions.D1.date;
   const fields = form.elements;
   const saved = document.querySelector('#saved');
   for (const name of ['start', 'debug', 'paper1', 'paper2']) {
     fields[name].value = preferences[name] || '';
   }
+  fields.placementStart.value = preferences.placementStart || first;
   fields.short.checked = Boolean(preferences.short);
   function preview() {
     saved.textContent = '';
     const values = Object.fromEntries(new FormData(form));
+    if (!preferences.placementStart && values.placementStart === first) delete values.placementStart;
     values.short = fields.short.checked;
     const valid = !values.start || weekday(values.start) === 'Monday';
     fields.start.setCustomValidity(valid ? '' : 'Choose a Monday for the first week.');
@@ -66,6 +70,10 @@ function settings() {
     if (!form.reportValidity()) return;
     try {
       savePreferences(values);
+      const note = document.querySelector('#schedule-note') || add(form, 'div');
+      note.id = 'schedule-note';
+      note.replaceChildren();
+      lateNote(note, schedule(source, today(plan.meta.timezone)), plan.originalStart);
       saved.textContent = 'Settings saved on this device.';
     } catch {
       saved.textContent = 'Couldn’t save settings. Check that browser storage is available.';
@@ -75,35 +83,31 @@ function settings() {
   preview();
 }
 
-function placement(card, day, sessions) {
-  const dates = Object.entries(sessions);
-  const next = dates.find(([, session]) => session.date >= day);
+function placement(card, day, source) {
+  const sessions = schedule(source, day);
+  const remaining = sessions.filter(s => !s.done).sort((a,b) => a.date.localeCompare(b.date));
+  const next = remaining.find(s => s.date >= day) || remaining[0];
   if (next) {
-    const [id, session] = next;
-    const gap = daysBetween(day, session.date);
-    add(card, 'h1', 'Placement · ' + id);
-    add(card, 'p', gap ? 'In ' + gap + (gap === 1 ? ' day' : ' days') : 'Due today');
-    add(card, 'h2', label(session.date));
-    add(card, 'p', session.minutes + ' minutes · ' + session.marks + ' marks');
-    if (!gap) {
-      add(card, 'button', 'Start', 'action').disabled = true;
-      add(card, 'p', 'Online sessions open in Stage 3.');
-      add(card, 'a', 'Open the paper version').href = 'docs/chatgpt-originals/01_Placement.html#' + id;
-    }
+    const gap = daysBetween(day, next.date);
+    add(card, 'h2', 'Placement · ' + next.id);
+    add(card, 'p', label(next.date) + ' · ' + (gap > 0 ? 'In ' + gap + (gap === 1 ? ' day' : ' days') : next.status));
+    add(card, 'p', next.minutes + ' minutes · ' + next.marks + ' marks');
+    add(card, 'a', 'Start ' + next.id, 'action').href = 'placement-session.html?id=' + next.id;
   } else {
-    const gap = daysBetween(day, plan.meta.plan_start);
-    add(card, 'h1', 'Year plan starts in ' + gap + (gap === 1 ? ' day' : ' days'));
-    add(card, 'p', label(plan.meta.plan_start));
+    add(card, 'a', 'View Placement Result').href = 'placement.html#result';
   }
-  add(card, 'h2', 'Placement calendar');
+  const overdue = remaining.filter(s => s.status === 'Overdue');
+  if (overdue.length) add(card, 'p', 'Overdue · ' + overdue.map(s => s.id).join(', '));
+  lateNote(card, sessions, plan.originalStart);
   const strip = add(card, 'div', '', 'strip');
-  for (const [id, session] of dates) {
-    const state = session.date < day ? 'Done' : session.date === day ? 'Due' : 'Upcoming';
-    const item = add(strip, 'div', '', state.toLowerCase());
-    add(item, 'strong', id);
-    add(item, 'span', state);
+  for (const session of sessions) {
+    const item = add(strip, 'div', '', session.status.toLowerCase());
+    add(item, 'a', session.id).href = 'placement-session.html?id=' + session.id;
+    add(item, 'span', session.status);
   }
-  add(card, 'p', 'Done means the scheduled date has passed. Results are not tracked here.', 'caption');
+  if (!sessions.some(s => s.date > day) && day < plan.meta.plan_start) {
+    add(card, 'p', 'Year plan starts ' + label(plan.meta.plan_start));
+  }
 }
 
 function studyDay(card, day, week) {
@@ -117,6 +121,7 @@ function studyDay(card, day, week) {
   const url = 'week.html?id=' + week.id;
   add(card, 'h2', week.topic);
   add(card, 'a', week.id + ' · ' + week.subtopic).href = url;
+  weekAction(card, week.id);
   if (week.bridge_ids.length) add(card, 'h2', 'Bridge checks');
   for (const id of week.bridge_ids) {
     const bridge = getBridge(id);
@@ -151,21 +156,31 @@ async function showToday() {
   const week = getWeekForDate(day);
   const before = day < plan.meta.plan_start;
   const [system, calendar] = await Promise.all([
-    content('study_system'), before ? content('placement') : null
+    content('study_system'), content('placement')
   ]);
   daily.replaceChildren();
   const card = add(daily, 'article');
   add(card, 'small', 'Today · ' + weekday(day) + ' · ' + label(day));
-  if (before) placement(card, day, calendar.sessions);
+  if (day === plan.originalStart || day === plan.meta.plan_start) {
+    add(card, 'a', 'Day-one diagnostic · independent cross-check', 'entry').href = 'diagnostic.html';
+  }
+  if (before) {
+    add(card, 'h1', 'Placement calendar');
+    placement(card, day, calendar);
+  }
   else if (week) studyDay(card, day, week);
   else add(card, 'h1', 'End of plan');
+  if (week && (week.id === plan.weeks[0].id ||
+      schedule(calendar, day).some(s => !s.done && s.date >= plan.originalStart))) {
+    placement(add(daily, 'article'), day, calendar);
+  }
   if (week || before) routine(system.session);
   examWarnings(preferences);
 }
 
 try {
   await loadPlan();
-  if (form) settings();
+  if (form) settings(await content('placement'));
   else await showToday();
 } catch (error) {
   console.error(error);

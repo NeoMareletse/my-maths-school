@@ -10,7 +10,7 @@ Opening HTML directly from disk can block the fetch requests for plan data. Any 
 
 ## Today and settings
 
-[Today](today.html) opens by default. Before the year plan, it shows the current or next placement session. The strip tracks scheduled dates only. Done means the date has passed. Use the paper version until Stage 3 enables Start and records attempts.
+[Today](today.html) opens by default. Before the year plan, it shows the current or next placement session. The strip uses your own schedule. Done means you have saved an attempt.
 
 During the plan, Today shows the Johannesburg timetable, free days, bridges and assessments. Expand **How a session works** for the seven stages. Short session changes the routine from 90 to 45 minutes. Placement and assessment durations stay fixed.
 
@@ -18,13 +18,24 @@ In [Settings](settings.html), save confirmed paper dates, the short routine and 
 
 Term 4 ends on the Sunday of the final taper week. Warnings check the seven-day gap before Paper 1 and each rehearsal’s fourteen-day gap before its own paper.
 
+## Placement and results
+
+[Placement](placement.html) shows the nine scheduled sessions. The original dates apply until you change **Placement start date** in Settings. Changing it replaces individual moves with nine consecutive calendar dates. To move only one sitting, edit its date on Placement. Dates never change saved work.
+
+- Start a session and write on paper. Flag unseen questions with U and time pressure with T. The 32, 10 and 3 minute clocks survive refresh. At zero, stop and advance manually. Finish writing to reveal the memo. Tick only lines you demonstrated, then choose one failed question to repair. Full marks need no repair.
+- For a completed paper sitting, choose **Enter paper marks**, enter the date written, marks and flags, then save the repair. Retrying appends a timestamped attempt. Open the session to see its history.
+- Placement Result uses the latest completed sitting for each question and shows a week once all its marks are available. Complete untimed rechecks in the table. U always counts as zero for planning. The transfer check unlocks 24 real hours after the latest saved evidence, including backfills. The debug calendar does not advance timers. Single-question weeks cannot skip.
+- Take the [day-one cross-check](diagnostic.html) on 11 January. Mark the 15 questions independently. The comparison keeps the two scores separate.
+
+Settings, drafts, attempts, checks and the derived plan are local to this browser under `mms.v1`. Clearing site data removes them. Keep your written work.
+
 ## Browse the year plan
 
 - [Year plan](year.html) lists all 43 weeks by term. The current week runs Monday to Sunday in Africa/Johannesburg. Outside the plan dates no week is highlighted.
 - [Example week](week.html?id=T1W06) shows CAPS content, lesson count, whole-topic paper weights, bridge checks and assessment requirements. Use the links on each check or assessment to copy its location. Previous and next links cross term boundaries.
 - [Topic overview](topics.html) groups the ten topics by paper. Count each topic once per paper, even if it appears in several weeks.
 
-Official final dates are pending. The existing practice diagnostic is separate from the planned day-one assessment. Its latest score and the theme preference remain local to the browser. Weekly progress is not recorded yet.
+Official final dates are pending. Today and each week show the saved placement action when one is available.
 
 ## Update and validate the plan
 
@@ -33,10 +44,11 @@ Edit [the Markdown plan](docs/year-plan-2027.md), then run these commands from t
 ```sh
 python3 docs/parse_plan.py
 node scripts/validate-data.mjs
+node scripts/test-placement.mjs
 ```
 
 Commit the source and regenerated files together. Keep the file list in `js/data.js` in sync with `data/plan/`. Await `loadPlan()` before using the lookup helpers. Week IDs link records across files.
 
 The validator uses Node.js for development only, with no npm dependencies. It exits with an error for invalid Monday starts, gaps, broken references, incorrect mark allocations or paper totals other than 150.
 
-The same command validates the four files in `data/content/`, including placement mappings, memo marks, study stages and the three examples and five checks per lesson.
+The validator also checks the four files in `data/content/`, including placement mappings, memo marks, study stages and the three examples and five checks per lesson.

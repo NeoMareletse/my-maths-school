@@ -1,6 +1,6 @@
 const key = 'mms.v1';
 
-function readStore() {
+export function readStore() {
   return JSON.parse(localStorage.getItem(key) || '{"schemaVersion":1}');
 }
 
@@ -13,6 +13,7 @@ try {
 
 export function savePreferences(values) {
   const store = readStore();
+  if (values.placementStart !== preferences.placementStart) delete store.placement?.moves;
   store.settings = { ...store.settings, ...values };
   localStorage.setItem(key, JSON.stringify(store));
   preferences = store.settings;
@@ -32,10 +33,7 @@ showBanner();
 
 // A restored page may still show dates from before the last settings change.
 window.addEventListener('pageshow', event => {
-  if (!event.persisted) return;
-  try {
-    if (JSON.stringify(readStore().settings || {}) !== JSON.stringify(preferences)) location.reload();
-  } catch {}
+  if (event.persisted) location.reload();
 });
 
 export function today(zone) {
