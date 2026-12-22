@@ -10,6 +10,8 @@ function applyTheme() {
   document.documentElement.dataset.theme = theme;
   const dark = theme === 'dark';
   toggle.textContent = dark ? '☀' : '☾';
+  const switcher = document.querySelector("#dark");
+  if (switcher) switcher.checked = dark;
   toggle.setAttribute('aria-label', dark ? 'Use light mode' : 'Use dark mode');
 }
 
@@ -23,3 +25,4 @@ toggle.onclick = () => {
   }
 };
 applyTheme();
+document.querySelector('#dark')?.addEventListener('change', () => toggle.click());

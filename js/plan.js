@@ -1,3 +1,4 @@
+import { today } from "./preferences.js";
 import { loadPlan, plan, getWeek, getWeekForDate, getTopic, getAssessment, getQuiz, getBridge } from './data.js';
 
 const root = document.querySelector('#plan');
@@ -28,7 +29,7 @@ function taskName(id) {
 
 function home() {
   document.querySelector('#year').textContent = plan.meta.exam_year + ' year plan';
-  const current = getWeekForDate(new Date());
+  const current = getWeekForDate(today(plan.meta.timezone));
   let section;
   for (const week of plan.weeks) {
     if (week.week === 1) {
