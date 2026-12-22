@@ -1,0 +1,2293 @@
+{
+ "T1W01": {
+  "id": "T1W01",
+  "title": "Signs, fractions and powers",
+  "tip": "Start with factoring. Use the exponent problem as a stretch.",
+  "videos": [
+   {
+    "channel": "Maths Zone African Motives",
+    "title": "Mathematics Grade 12 Factorisation - Algebra Term 1 ‪@mathszoneafricanmotives‬",
+    "url": "https://www.youtube.com/watch?v=n8hUW26YQus",
+    "verified": false
+   },
+   {
+    "channel": "Mpumelelo",
+    "title": "Exponents and Surds | SA Grade 12",
+    "url": "https://www.youtube.com/watch?v=rk2pXqLBvnU",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Solving quadratics by factoring (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/algebra-basics/alg-basics-quadratics-and-polynomials/alg-basics-solving-quadratics-by-factoring/v/example-1-solving-a-quadratic-equation-by-factoring"
+   }
+  ],
+  "reading_note": "5.1 • Grade 11 Ch 1 for exponents and surds",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "1.1.1",
+    "label": "Nov 2023 P1 Q1.1.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "1.3",
+    "label": "Nov 2023 P1 Q1.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T1W02": {
+  "id": "T1W02",
+  "title": "Quadratics and systems",
+  "tip": "Check every candidate in the original equation.",
+  "videos": [
+   {
+    "channel": "SmartPrep MathsScience",
+    "title": "Matric Maths Revision | Quadratic & Exponential Equations | Ace Your Exam! (Grade 12 CAPS)",
+    "url": "https://www.youtube.com/watch?v=qzvic6FV82k",
+    "verified": false
+   },
+   {
+    "channel": "Modern Maths",
+    "title": "Grade 11 & 12 Quadratic Inequalities | 10 Examples explained | South Africa",
+    "url": "https://www.youtube.com/watch?v=zMJFETGq5MY",
+    "verified": false
+   },
+   {
+    "channel": "Modern Maths",
+    "title": "Nature of Roots | Master Class | Theory | 8 Examples | South Africa | Grade 11 | Grade 12",
+    "url": "https://www.youtube.com/watch?v=MxcM-C3eQKo",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Solving quadratics by factoring (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/algebra-basics/alg-basics-quadratics-and-polynomials/alg-basics-solving-quadratics-by-factoring/v/example-1-solving-a-quadratic-equation-by-factoring"
+   }
+  ],
+  "reading_note": "2.5 • Grade 11 Ch 2 for equations",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "1.1.2",
+    "label": "Nov 2023 P1 Q1.1.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "1.1.3",
+    "label": "Nov 2023 P1 Q1.1.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "1.2",
+    "label": "Nov 2023 P1 Q1.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T1W03": {
+  "id": "T1W03",
+  "title": "Differences and nth terms",
+  "tip": "Set out a difference table before using a formula.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Number Patterns Foundation (quadratic number patterns - basics)",
+    "url": "https://www.youtube.com/watch?v=S214uKAerWA",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Number Patterns (quadratic number patterns - stepping up)",
+    "url": "https://www.youtube.com/watch?v=aQRI6WojQ3s",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Intro to arithmetic sequences | Algebra (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/engageny-alg-1/alg1-3/alg1-3a-arithmetic-intro/v/arithmetic-sequences"
+   }
+  ],
+  "reading_note": "1.1 • Grade 11 Ch 3 for quadratic sequences",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "2.2",
+    "label": "Nov 2023 P1 Q2.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "3",
+    "label": "Nov 2022 P1 Q3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T1W04": {
+  "id": "T1W04",
+  "title": "Terms versus sums",
+  "tip": "Mark the question T or S before you calculate.",
+  "videos": [
+   {
+    "channel": "iCampSA",
+    "title": "Arithmetic Sequences and Series Full Course | Grade 12 Maths | Beginner to Pro | ICampSA",
+    "url": "https://www.youtube.com/watch?v=AQB6787KMPs",
+    "verified": false
+   },
+   {
+    "channel": "SmartPrep MathsScience",
+    "title": "Grade 12 Maths | Geometric Series: Sum to Infinity | Full Lesson (2027)",
+    "url": "https://www.youtube.com/watch?v=cqsf6m6Nqxo",
+    "verified": false
+   },
+   {
+    "channel": "Academia e-learning",
+    "title": "Grade 12 June 2023 Maths Gauteng Provincial Paper 1; Geometric Series,Sum to infinity.",
+    "url": "https://www.youtube.com/watch?v=n07RJ1R7pjQ",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Geometric series with sigma notation (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/math-1-2-3/math3/math3-series/v/geometric-series-introduction"
+   }
+  ],
+  "reading_note": "1.2–1.6",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "2.1",
+    "label": "Nov 2023 P1 Q2.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "3",
+    "label": "Nov 2023 P1 Q3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "2",
+    "label": "Nov 2022 P1 Q2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T1W05": {
+  "id": "T1W05",
+  "title": "Families and transformations",
+  "tip": "Cover the supplied graph and reconstruct its key points.",
+  "videos": [
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Mlungisi Nkosi | Grade 12 Mathematics | Functions: Hyperbola | Past Exam Question | May/June 2021",
+    "url": "https://www.youtube.com/watch?v=deJu6QwHpfg",
+    "verified": false
+   },
+   {
+    "channel": "SmartPrep MathsScience",
+    "title": "Matric Maths Revision - All Functions You Need to Know | Explained in 13 minutes | Ace Your Exams!",
+    "url": "https://www.youtube.com/watch?v=P0MY8qh4gig",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Graphing quadratics: standard form | Algebra (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/algebra/quadratics/quad-standard-form-alg1/v/graphing-a-parabola-using-roots-and-vertex"
+   }
+  ],
+  "reading_note": "2.1–2.6 • Grade 11 Ch 5 for hyperbolas",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "5",
+    "label": "Nov 2023 P1 Q5",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "4.1",
+    "label": "Nov 2022 P1 Q4.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T1W06": {
+  "id": "T1W06",
+  "title": "Inverses and logarithms",
+  "tip": "Use the full stem and watch the original interval.",
+  "videos": [
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Mathematics Functions and their inverses ( NSC /DBE /CAPS CURRICULUM ) | NTE",
+    "url": "https://www.youtube.com/watch?v=LnmqygNrYX4",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Functions: Inverses and Logs (is it a function?)",
+    "url": "https://www.youtube.com/watch?v=qj176D5i-yE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Intro to inverse functions (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/get-ready-for-ap-calc/xa350bf684c056c5c%3Aget-ready-for-differentiation-2/xa350bf684c056c5c%3Aintro-to-inverse-functions/v/introduction-to-function-inverses"
+   }
+  ],
+  "reading_note": "2.2–2.3 and 2.6 • 2.8 optional",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "4.5",
+    "label": "Nov 2023 P1 Q4.5",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "4.6",
+    "label": "Nov 2023 P1 Q4.6",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "4.7",
+    "label": "Nov 2023 P1 Q4.7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "5",
+    "label": "Nov 2022 P1 Q5",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T1W07": {
+  "id": "T1W07",
+  "title": "Ratios, equations and graphs",
+  "tip": "Sketch one cycle with the calculator off.",
+  "videos": [
+   {
+    "channel": "Maths Zone African Motives",
+    "title": "Grade 12 Trigonometry - Trig Graphs SINE GRAPH ‪@mathszoneafricanmotives‬",
+    "url": "https://www.youtube.com/watch?v=50ZXas2MZnA",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Grade 12 - Revision - Trigonometric Graphs | May 2023 | Question 6",
+    "url": "https://www.youtube.com/watch?v=-fd8PfeoOgI",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Unit circle | (IN accent) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/revision-term-1-ncert-math-class-11/xf2c7e618bb9a4e17%3Aweek-1/xf2c7e618bb9a4e17%3Atrigonometric-functions/v/unit-circle-definition-of-trig-functions-1-in-accent"
+   }
+  ],
+  "reading_note": "4.1 and 4.4 • Grade 11 Ch 6",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "6",
+    "label": "Nov 2023 P2 Q6",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "6",
+    "label": "Nov 2022 P2 Q6",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T1W08": {
+  "id": "T1W08",
+  "title": "Compound and double angles",
+  "tip": "Write the identities from memory before watching.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Trigonometry: Compound and Double Angles (compound angles)",
+    "url": "https://www.youtube.com/watch?v=e6E46epqTZ4",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Trigonometry (identities: basic)",
+    "url": "https://www.youtube.com/watch?v=trGmN5VBDiE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Trig angle addition identities (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/precalculus/x9e81a4f98389efdf%3Atrig/x9e81a4f98389efdf%3Aangle-addition/v/trigonometry-identity-review-fun"
+   }
+  ],
+  "reading_note": "4.2–4.4",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "5.2",
+    "label": "Nov 2023 P2 Q5.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "5.3",
+    "label": "Nov 2023 P2 Q5.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T1W09": {
+  "id": "T1W09",
+  "title": "Triangles in 2D and 3D",
+  "tip": "Separate the ground and vertical triangles.",
+  "videos": [
+   {
+    "channel": "GMMDC Mandela University",
+    "title": "Grade 12 Trigonometry: Problems In 3D Video 1",
+    "url": "https://www.youtube.com/watch?v=ClRwm-Hw5_k",
+    "verified": false
+   },
+   {
+    "channel": "iCampSA",
+    "title": "Mastering Grade 12 Trigonometry: Sine, Cosine & Area Rules Step-by-Step",
+    "url": "https://www.youtube.com/watch?v=kIzX6NKn0zQ",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Lesson 12: How To Solve 3D Trigonometry Problems | Grade 12 Trigonometry",
+    "url": "https://www.youtube.com/watch?v=t3H6YY-D4dA",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Law of sines: solving for an angle | Trigonometry (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/geometry-home/geometry/hs-geo-trig/v/law-of-sines-example"
+   }
+  ],
+  "reading_note": "4.5",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "7",
+    "label": "Nov 2023 P2 Q7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "7",
+    "label": "Nov 2022 P2 Q7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T1W10": {
+  "id": "T1W10",
+  "title": "First-term repair",
+  "tip": "Repair a sign error and retrieve one circle reason.",
+  "videos": [
+   {
+    "channel": "SmartPrep MathsScience",
+    "title": "Matric Maths Paper 1 Revision | Inequalities | Ace Your Exam! (Grade 12 CAPS)",
+    "url": "https://www.youtube.com/watch?v=F4YwxL-ih7E",
+    "verified": false
+   },
+   {
+    "channel": "iCampSA",
+    "title": "Grade 12 | Grade 11 | Euclidean Geometry | Circle Geometry | ICampSA",
+    "url": "https://www.youtube.com/watch?v=uN4lCLDQXWE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Inscribed angles (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/engageny-geo/geo-5/geo-module5-a/v/inscribed-angles-exercise-example"
+   }
+  ],
+  "reading_note": "2.5 and 8.1",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "1",
+    "label": "Nov 2022 P1 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "8.1",
+    "label": "Nov 2022 P2 Q8.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T1W11": {
+  "id": "T1W11",
+  "title": "Cumulative test",
+  "tip": "Choose the weakest section for a closed-book retry.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Sequences and series (quadratic patterns and arithmetic sequences)",
+    "url": "https://www.youtube.com/watch?v=aH4UEiM-JbA",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Functions: Inverses and Logs (is it a function?)",
+    "url": "https://www.youtube.com/watch?v=qj176D5i-yE",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Grade 12 - Revision - Trigonometric Graphs | May 2023 | Question 6",
+    "url": "https://www.youtube.com/watch?v=-fd8PfeoOgI",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Intro to inverse functions (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/get-ready-for-ap-calc/xa350bf684c056c5c%3Aget-ready-for-differentiation-2/xa350bf684c056c5c%3Aintro-to-inverse-functions/v/introduction-to-function-inverses"
+   }
+  ],
+  "reading_note": "1.7, 2.7, 4.6",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "3",
+    "label": "Nov 2022 P1 Q3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "4",
+    "label": "Nov 2023 P1 Q4",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "6",
+    "label": "Nov 2023 P2 Q6",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T2W01": {
+  "id": "T2W01",
+  "title": "Circle theorems",
+  "tip": "Trace the intercepted arc before giving a reason.",
+  "videos": [
+   {
+    "channel": "iCampSA",
+    "title": "Grade 12 | Grade 11 | Euclidean Geometry | Circle Geometry | ICampSA",
+    "url": "https://www.youtube.com/watch?v=uN4lCLDQXWE",
+    "verified": false
+   },
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Proving circle geometry theorems from memory.😭. A line from the center thm (DBE\\NSC Maths )| NTE",
+    "url": "https://www.youtube.com/watch?v=eg2PA_Hcg0g",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Inscribed angles (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/engageny-geo/geo-5/geo-module5-a/v/inscribed-angles-exercise-example"
+   }
+  ],
+  "reading_note": "8.1 • Grade 11 Ch 8 for circle results",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "8",
+    "label": "Nov 2023 P2 Q8",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "9.1",
+    "label": "Nov 2022 P2 Q9.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T2W02": {
+  "id": "T2W02",
+  "title": "Proportion and similarity",
+  "tip": "Begin with the parallel-line diagram. Treat Q10 as proof extension.",
+  "videos": [
+   {
+    "channel": "MatheNatic",
+    "title": "Euclidean Geometry - Proportionality and Similarity (Grade 12 Mathematics, Paper 2)",
+    "url": "https://www.youtube.com/watch?v=sq8awNWBvT8",
+    "verified": false
+   },
+   {
+    "channel": "StudySmart with Michael",
+    "title": "Grade 12 Math | June 2025 | P2 | Question 9 (Euclidean Geometry - Similarity) (Step-By-Step)",
+    "url": "https://www.youtube.com/watch?v=zXtlgfuUnZk",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Applying similar triangles (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/geometry-fl-best/xba45aeb1cf923a80%3Ahs-geo-similarity/xba45aeb1cf923a80%3Ahs-geo-similar-and-congruent-triangles-modeling/v/applying-similar-triangles"
+   }
+  ],
+  "reading_note": "8.2–8.6",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "9",
+    "label": "Nov 2023 P2 Q9",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "10",
+    "label": "Nov 2023 P2 Q10",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T2W03": {
+  "id": "T2W03",
+  "title": "Straight lines and polygons",
+  "tip": "Calculate two slopes before naming a shape.",
+  "videos": [
+   {
+    "channel": "Online Maths by Miss Pythagoras",
+    "title": "Analytical Geometry Grade11: L2 Straight line and Gradient | Mathematics |",
+    "url": "https://www.youtube.com/watch?v=jRHIK_0RryU",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Everything You Need to Know About Analytical Geometry | Grade 12 Maths | Mlungisi Nkosi",
+    "url": "https://www.youtube.com/watch?v=HL19uDogprc",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Perpendicular lines from equation | Analytic geometry (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/geometry/hs-geometry-foundations/angle-relationships/v/perpendicular-lines"
+   }
+  ],
+  "reading_note": "7.1 • Grade 11 Ch 4",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "3",
+    "label": "Nov 2023 P2 Q3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "3",
+    "label": "Nov 2022 P2 Q3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T2W04": {
+  "id": "T2W04",
+  "title": "Circles and tangents",
+  "tip": "Draw the radius through the contact point.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Analytical Geometry: Circles (circles and tangents: basics)",
+    "url": "https://www.youtube.com/watch?v=A1nOqbFDYvg",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Analytical Geometry: Circles (circles and tangents: stepping up)",
+    "url": "https://www.youtube.com/watch?v=hP3fWspwEss",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Finding equation of a circle (application based) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/ncert-class-11/xea4762213f311c5e%3Aconic-sections-ncert-new/xea4762213f311c5e%3Acircle/v/finding-equation-of-a-circle-application-based"
+   }
+  ],
+  "reading_note": "7.2–7.3",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "4",
+    "label": "Nov 2023 P2 Q4",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "4",
+    "label": "Nov 2022 P2 Q4",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T2W05": {
+  "id": "T2W05",
+  "title": "Polynomials and limits",
+  "tip": "Use the given cubic only. Verify its factors and find zeros now. Save derivatives for T2W07.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Differential Calculus incl. Polynomials (factorising cubic polynomials)",
+    "url": "https://www.youtube.com/watch?v=WvwFVErqL5c",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Lesson 3: How To Factorise Cubic Functions | Grade 12 Calculus",
+    "url": "https://www.youtube.com/watch?v=yMQ5yw4vLSw",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Proof of the Polynomial Remainder Theorem (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/algebra-2-essentials/xaaae95a5ff080389%3Apolynomial-division/xaaae95a5ff080389%3Apolynomial-remainder-theorem/v/polynomial-remainder-theorem-proof"
+   }
+  ],
+  "reading_note": "5.1–5.5 and 6.1",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "8.1",
+    "label": "Nov 2023 P1 Q8.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "8.2",
+    "label": "Nov 2023 P1 Q8.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T2W06": {
+  "id": "T2W06",
+  "title": "First principles and rules",
+  "tip": "Write the limit first. Do a second solution with rules as a check.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Calculus Foundations (introduction to calculus)",
+    "url": "https://www.youtube.com/watch?v=8CPCmNd8GQ4",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Calculus: DIfferentiation (first principles)",
+    "url": "https://www.youtube.com/watch?v=Sg4SA_k7UQk",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Formal definition of the derivative as a limit | (IN accent) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/ncert-class-11/xea4762213f311c5e%3Alimits-and-derivatives-ncert-new/xea4762213f311c5e%3Aderivatives-introduction/v/calculus-derivatives-1-new-hd-version-in-accent"
+   }
+  ],
+  "reading_note": "6.1–6.4",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "7.1",
+    "label": "Nov 2023 P1 Q7.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "7.2",
+    "label": "Nov 2023 P1 Q7.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "7.3",
+    "label": "Nov 2023 P1 Q7.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T2W07": {
+  "id": "T2W07",
+  "title": "Cubic graphs",
+  "tip": "Compare a cubic with the graph of its derivative.",
+  "videos": [
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Calculus How to Sketch a Cubic function Example ( NSC/DBE CAPS CURRICULUM Maths ) | NTE",
+    "url": "https://www.youtube.com/watch?v=BKPhldeJNnQ",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Calculus: DIfferentiation (first principles)",
+    "url": "https://www.youtube.com/watch?v=Sg4SA_k7UQk",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Worked example: absolute and relative extrema (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/get-ready-for-ap-calc/xa350bf684c056c5c%3Aget-ready-for-applying-derivatives-to-analyze-functions/xa350bf684c056c5c%3Amaximum-and-minimum-points/v/identifying-relative-and-absolute-maxima-and-minima"
+   }
+  ],
+  "reading_note": "6.5–6.6",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "8",
+    "label": "Nov 2023 P1 Q8",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "8",
+    "label": "Nov 2022 P1 Q8",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T2W08": {
+  "id": "T2W08",
+  "title": "Optimisation and motion",
+  "tip": "State the allowed dimensions before differentiating.",
+  "videos": [
+   {
+    "channel": "Voni • STEM",
+    "title": "Grade 12 Maths P1: Calculus Maxima & Minima Optimization Made Easy ‪@VoniSTEM‬ ​",
+    "url": "https://www.youtube.com/watch?v=A4nrugrxRRQ",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Optimisation | Revision | May 2023 | Mlungisi Nkosi",
+    "url": "https://www.youtube.com/watch?v=-4hfBhLdzYE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Applying optimization: area of triangle & square (Part 1) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-diff-analytical-applications-new/ab-5-11/v/expression-for-combined-area-of-triangle-and-square"
+   }
+  ],
+  "reading_note": "6.7 • Grade 11 Ch 7 for measurement",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "9",
+    "label": "Nov 2023 P1 Q9",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "9",
+    "label": "Nov 2022 P1 Q9",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T2W09": {
+  "id": "T2W09",
+  "title": "Before the mid-year exam",
+  "tip": "Identify which slope comes from a radius.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Analytical Geometry: Circles (circles and tangents: stepping up)",
+    "url": "https://www.youtube.com/watch?v=hP3fWspwEss",
+    "verified": false
+   },
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Calculus How to Sketch a Cubic function Example ( NSC/DBE CAPS CURRICULUM Maths ) | NTE",
+    "url": "https://www.youtube.com/watch?v=Z7GGqkrTYJc",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Finding equation of a circle (application based) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/ncert-class-11/xea4762213f311c5e%3Aconic-sections-ncert-new/xea4762213f311c5e%3Acircle/v/finding-equation-of-a-circle-application-based"
+   }
+  ],
+  "reading_note": "7.3 and 6.4",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "4",
+    "label": "Nov 2023 P2 Q4",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "8.4",
+    "label": "Nov 2023 P1 Q8.4",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T2W10": {
+  "id": "T2W10",
+  "title": "Second-term test",
+  "tip": "Write reasons and check method marks.",
+  "videos": [
+   {
+    "channel": "MatheNatic",
+    "title": "Euclidean Geometry - Proportionality and Similarity (Grade 12 Mathematics, Paper 2)",
+    "url": "https://www.youtube.com/watch?v=sq8awNWBvT8",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Lesson 3: How To Factorise Cubic Functions | Grade 12 Calculus",
+    "url": "https://www.youtube.com/watch?v=yMQ5yw4vLSw",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Calculus: DIfferentiation (first principles)",
+    "url": "https://www.youtube.com/watch?v=Sg4SA_k7UQk",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Formal definition of the derivative as a limit | (IN accent) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/ncert-class-11/xea4762213f311c5e%3Alimits-and-derivatives-ncert-new/xea4762213f311c5e%3Aderivatives-introduction/v/calculus-derivatives-1-new-hd-version-in-accent"
+   }
+  ],
+  "reading_note": "8.5, 5.4, 6.2",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "9",
+    "label": "Nov 2023 P2 Q9",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "7",
+    "label": "Nov 2022 P1 Q7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T2W11": {
+  "id": "T2W11",
+  "title": "Two papers on taught work",
+  "tip": "Use only after Mid1 and Mid2. Redo the weakest subpart.",
+  "videos": [
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Mathematics Functions and their inverses ( NSC /DBE /CAPS CURRICULUM ) | NTE",
+    "url": "https://www.youtube.com/watch?v=LnmqygNrYX4",
+    "verified": false
+   },
+   {
+    "channel": "iCampSA",
+    "title": "Mastering Grade 12 Trigonometry: Sine, Cosine & Area Rules Step-by-Step",
+    "url": "https://www.youtube.com/watch?v=kIzX6NKn0zQ",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Law of sines: solving for an angle | Trigonometry (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/geometry-home/geometry/hs-geo-trig/v/law-of-sines-example"
+   }
+  ],
+  "reading_note": "2.7 and 4.6",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "5",
+    "label": "Nov 2022 P1 Q5",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "7",
+    "label": "Nov 2022 P2 Q7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T3W01": {
+  "id": "T3W01",
+  "title": "Rates and timelines",
+  "tip": "Translate rates into matching periods.",
+  "videos": [
+   {
+    "channel": "The daily Dose of Mathematics",
+    "title": "**Nominal to Effective Interest Rates | Financial Maths Part 2 (Gr 12)**",
+    "url": "https://www.youtube.com/watch?v=6HyRfZObEPc",
+    "verified": false
+   },
+   {
+    "channel": "Zandile loves Maths and Science",
+    "title": "Grade 12: Finance | Everything you need to know",
+    "url": "https://www.youtube.com/watch?v=JMnkUxtHJU8",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Compound interest (video) | Interest basics | Khan Academy",
+    "url": "https://www.khanacademy.org/math/strengthened-shs-general-math/x24dc5a0902f75de5%3Afirst-quarter/x24dc5a0902f75de5%3Afinancial-application-of-sequence-and-series/v/interest-part-2"
+   }
+  ],
+  "reading_note": "3.1 • Grade 11 Ch 9",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "6.1",
+    "label": "Nov 2023 P1 Q6.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "6.2.1",
+    "label": "Nov 2023 P1 Q6.2.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "6.1",
+    "label": "Nov 2022 P1 Q6.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T3W02": {
+  "id": "T3W02",
+  "title": "Annuities and debt",
+  "tip": "Label deposit and loan timelines separately.",
+  "videos": [
+   {
+    "channel": "Ramta Solutions",
+    "title": "Grade 12 Financial Maths | Future Value Annuities Exam Questions and Answers",
+    "url": "https://www.youtube.com/watch?v=rkWIkRl8TxY",
+    "verified": false
+   },
+   {
+    "channel": "Ramta Solutions",
+    "title": "Present Value Annuities Exam Questions and Answers | Finance | Grade 12 Financial Maths",
+    "url": "https://www.youtube.com/watch?v=GhIGNQB46DM",
+    "verified": false
+   },
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Financial Maths Present Value Annuity with Missed Payments (DBE/NSC Maths/CAPS) | NTE",
+    "url": "https://www.youtube.com/watch?v=du0inCjMRYw",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Compound interest (video) | Interest basics | Khan Academy",
+    "url": "https://www.khanacademy.org/math/strengthened-shs-general-math/x24dc5a0902f75de5%3Afirst-quarter/x24dc5a0902f75de5%3Afinancial-application-of-sequence-and-series/v/interest-part-2"
+   }
+  ],
+  "reading_note": "3.2–3.5",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "6.2.2",
+    "label": "Nov 2023 P1 Q6.2.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "6.2",
+    "label": "Nov 2022 P1 Q6.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "6.3",
+    "label": "Nov 2022 P1 Q6.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T3W03": {
+  "id": "T3W03",
+  "title": "One-variable data",
+  "tip": "Check population spread and read running totals.",
+  "videos": [
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Mlungisi Nkosi | Grade 12 Mathematics | Statistics | Measures of Dispersion | Standard Deviation",
+    "url": "https://www.youtube.com/watch?v=r2z1M73hnOc",
+    "verified": false
+   },
+   {
+    "channel": "iCampSA",
+    "title": "Master Grade 12 Statistics: Comprehensive Grade 11 Revision |Part 1 | iCampSA",
+    "url": "https://www.youtube.com/watch?v=-oZAlZ9tAeo",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "siyavula",
+    "label": "Grade 11",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-11"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Variance of a population (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/variance-standard-deviation-population/v/variance-of-a-population?t=380"
+   }
+  ],
+  "reading_note": "9.1 • Grade 11 Ch 11",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "1.1",
+    "label": "Nov 2022 P2 Q1.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "2",
+    "label": "Nov 2022 P2 Q2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "2",
+    "label": "Nov 2023 P2 Q2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T3W04": {
+  "id": "T3W04",
+  "title": "Regression",
+  "tip": "Read one prediction back in the original units.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Statistics (scatter plots and the least squares regression line)",
+    "url": "https://www.youtube.com/watch?v=yU0iABNM1m4",
+    "verified": false
+   },
+   {
+    "channel": "iCampSA",
+    "title": "Grade 12 Statistics: 2019 NSC June & Nov Past Paper Revisions | Mean, SD & Regression | iCampSA",
+    "url": "https://www.youtube.com/watch?v=PtJr1UUAoPw",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Regression line example (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/residuals-least-squares-rsquared/v/regression-line-example"
+   }
+  ],
+  "reading_note": "9.2–9.3",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "1",
+    "label": "Nov 2023 P2 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "1",
+    "label": "Nov 2022 P2 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T3W05": {
+  "id": "T3W05",
+  "title": "Events and representations",
+  "tip": "Draw the diagram before calculating.",
+  "videos": [
+   {
+    "channel": "EASYTEACH@ARCH",
+    "title": "Maths Grade 12 Vid 6 Probability and Permutation(Venn Diagrams, Tree diagram, Factorials and Unions)",
+    "url": "https://www.youtube.com/watch?v=uV7PKcu4XsA",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Probability | Venn Diagrams | Final Exam Revision | Mlungisi Nkosi",
+    "url": "https://www.youtube.com/watch?v=tqm4ShfH5Zw",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "General multiplication rule example: independent events (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/precalculus/x9e81a4f98389efdf%3Aprob-comb/x9e81a4f98389efdf%3Acompound-probability-of-ind-events-using-mult-rule/v/general-multiplication-example-independent?t=22"
+   }
+  ],
+  "reading_note": "10.1–10.3",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "10.1",
+    "label": "Nov 2022 P1 Q10.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "10.1",
+    "label": "Nov 2023 P1 Q10.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "10.2",
+    "label": "Nov 2023 P1 Q10.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T3W06": {
+  "id": "T3W06",
+  "title": "Arrangements and restrictions",
+  "tip": "List the restricted places first.",
+  "videos": [
+   {
+    "channel": "Online Maths by Miss Pythagoras",
+    "title": "Probability Grade 12: L1 Fundamental Counting Principle",
+    "url": "https://www.youtube.com/watch?v=8rwMQ0xcA8o",
+    "verified": false
+   },
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Probability and Counting ( Maths NSC/DBE/CAPS) Past Exam Q's 10 & 11 Nov 2019 | NTE",
+    "url": "https://www.youtube.com/watch?v=A78U2XQFlCE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Permutation formula (video) | Permutations | Khan Academy",
+    "url": "https://www.khanacademy.org/math/statistics-probability/probability-library/permutation-lib/v/permutation-formula"
+   }
+  ],
+  "reading_note": "10.4–10.7",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "10.3",
+    "label": "Nov 2023 P1 Q10.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T3W07": {
+  "id": "T3W07",
+  "title": "Third-term test",
+  "tip": "Pick one subpart per subject and explain the model.",
+  "videos": [
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Financial Maths Present Value Annuity with Missed Payments (DBE/NSC Maths/CAPS) | NTE",
+    "url": "https://www.youtube.com/watch?v=du0inCjMRYw",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Statistics (scatter plots and the least squares regression line)",
+    "url": "https://www.youtube.com/watch?v=yU0iABNM1m4",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Probability | Venn Diagrams | Final Exam Revision | Mlungisi Nkosi",
+    "url": "https://www.youtube.com/watch?v=tqm4ShfH5Zw",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Regression line example (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/residuals-least-squares-rsquared/v/regression-line-example"
+   }
+  ],
+  "reading_note": "3.5, 9.3, 10.3",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "6.3",
+    "label": "Nov 2022 P1 Q6.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "1",
+    "label": "Nov 2023 P2 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "10.2",
+    "label": "Nov 2023 P1 Q10.2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T3W08": {
+  "id": "T3W08",
+  "title": "Complete the syllabus",
+  "tip": "Retrieve the proof before comparing reasons.",
+  "videos": [
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Proving circle geometry theorems from memory.😭. A line from the center thm (DBE\\NSC Maths )| NTE",
+    "url": "https://www.youtube.com/watch?v=eg2PA_Hcg0g",
+    "verified": false
+   },
+   {
+    "channel": "MatheNatic",
+    "title": "Euclidean Geometry - Proportionality and Similarity (Grade 12 Mathematics, Paper 2)",
+    "url": "https://www.youtube.com/watch?v=sq8awNWBvT8",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Applying similar triangles (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/geometry-fl-best/xba45aeb1cf923a80%3Ahs-geo-similarity/xba45aeb1cf923a80%3Ahs-geo-similar-and-congruent-triangles-modeling/v/applying-similar-triangles"
+   }
+  ],
+  "reading_note": "8.1–8.5",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "8",
+    "label": "Nov 2022 P2 Q8",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "9",
+    "label": "Nov 2023 P2 Q9",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T3W09": {
+  "id": "T3W09",
+  "title": "Two mixed sections",
+  "tip": "Attempt a mixed pair before checking the chapter.",
+  "videos": [
+   {
+    "channel": "SmartPrep MathsScience",
+    "title": "Matric Maths Paper 1 Revision | Inequalities | Ace Your Exam! (Grade 12 CAPS)",
+    "url": "https://www.youtube.com/watch?v=F4YwxL-ih7E",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Analytical Geometry: Circles (circles and tangents: stepping up)",
+    "url": "https://www.youtube.com/watch?v=hP3fWspwEss",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Perpendicular lines from equation | Analytic geometry (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/geometry/hs-geometry-foundations/angle-relationships/v/perpendicular-lines"
+   }
+  ],
+  "reading_note": "2.5 and 7.3",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "1",
+    "label": "Nov 2023 P1 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "4",
+    "label": "Nov 2022 P2 Q4",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   }
+  ]
+ },
+ "T3W10": {
+  "id": "T3W10",
+  "title": "Full Paper 1",
+  "tip": "After Trial1 only. Select by actual marks lost.",
+  "videos": [
+   {
+    "channel": "SmartPrep MathsScience",
+    "title": "Grade 12 Maths | Geometric Series: Sum to Infinity | Full Lesson (2027)",
+    "url": "https://www.youtube.com/watch?v=cqsf6m6Nqxo",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Optimisation | Revision | May 2023 | Mlungisi Nkosi",
+    "url": "https://www.youtube.com/watch?v=-4hfBhLdzYE",
+    "verified": false
+   },
+   {
+    "channel": "Online Maths by Miss Pythagoras",
+    "title": "Probability Grade 12: L1 Fundamental Counting Principle",
+    "url": "https://www.youtube.com/watch?v=8rwMQ0xcA8o",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Applying optimization: area of triangle & square (Part 1) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/ap-calculus-ab/ab-diff-analytical-applications-new/ab-5-11/v/expression-for-combined-area-of-triangle-and-square"
+   }
+  ],
+  "reading_note": "1.6, 6.7, 10.4",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "2",
+    "label": "Nov 2022 P1 Q2",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "9",
+    "label": "Nov 2022 P1 Q9",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "10.3",
+    "label": "Nov 2023 P1 Q10.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T3W11": {
+  "id": "T3W11",
+  "title": "Full Paper 2",
+  "tip": "After Trial2 only. Redraw the weakest diagram.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Statistics (scatter plots and the least squares regression line)",
+    "url": "https://www.youtube.com/watch?v=yU0iABNM1m4",
+    "verified": false
+   },
+   {
+    "channel": "Mlungisi Nkosi Maths & Science",
+    "title": "Lesson 12: How To Solve 3D Trigonometry Problems | Grade 12 Trigonometry",
+    "url": "https://www.youtube.com/watch?v=t3H6YY-D4dA",
+    "verified": false
+   },
+   {
+    "channel": "iCampSA",
+    "title": "Grade 12 | Grade 11 | Euclidean Geometry | Circle Geometry | ICampSA",
+    "url": "https://www.youtube.com/watch?v=uN4lCLDQXWE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Inscribed angles (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/engageny-geo/geo-5/geo-module5-a/v/inscribed-angles-exercise-example"
+   }
+  ],
+  "reading_note": "9.2, 4.5, 8.1",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "1",
+    "label": "Nov 2022 P2 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "7",
+    "label": "Nov 2022 P2 Q7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "8",
+    "label": "Nov 2023 P2 Q8",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T4W01": {
+  "id": "T4W01",
+  "title": "Recover Paper 1 marks",
+  "tip": "Check restrictions in all three question types.",
+  "videos": [
+   {
+    "channel": "Modern Maths",
+    "title": "Grade 11 & 12 Quadratic Inequalities | 10 Examples explained | South Africa",
+    "url": "https://www.youtube.com/watch?v=zMJFETGq5MY",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Number Patterns (quadratic number patterns - stepping up)",
+    "url": "https://www.youtube.com/watch?v=aQRI6WojQ3s",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Functions: Inverses and Logs (is it a function?)",
+    "url": "https://www.youtube.com/watch?v=qj176D5i-yE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Intro to inverse functions (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/get-ready-for-ap-calc/xa350bf684c056c5c%3Aget-ready-for-differentiation-2/xa350bf684c056c5c%3Aintro-to-inverse-functions/v/introduction-to-function-inverses"
+   }
+  ],
+  "reading_note": "1.1 and 2.3–2.5",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "1",
+    "label": "Nov 2022 P1 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "3",
+    "label": "Nov 2022 P1 Q3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "5",
+    "label": "Nov 2022 P1 Q5",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   }
+  ]
+ },
+ "T4W02": {
+  "id": "T4W02",
+  "title": "Recover Paper 2 marks",
+  "tip": "Annotate reasons and perpendicular lines.",
+  "videos": [
+   {
+    "channel": "MatheNatic",
+    "title": "Euclidean Geometry - Proportionality and Similarity (Grade 12 Mathematics, Paper 2)",
+    "url": "https://www.youtube.com/watch?v=sq8awNWBvT8",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Analytical Geometry: Circles (circles and tangents: stepping up)",
+    "url": "https://www.youtube.com/watch?v=hP3fWspwEss",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Applying similar triangles (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/geometry-fl-best/xba45aeb1cf923a80%3Ahs-geo-similarity/xba45aeb1cf923a80%3Ahs-geo-similar-and-congruent-triangles-modeling/v/applying-similar-triangles"
+   }
+  ],
+  "reading_note": "8.5 and 7.3",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "9",
+    "label": "Nov 2023 P2 Q9",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "4",
+    "label": "Nov 2023 P2 Q4",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T4W03": {
+  "id": "T4W03",
+  "title": "Calculus, finance and chance",
+  "tip": "Use the first line to identify the model.",
+  "videos": [
+   {
+    "channel": "Voni • STEM",
+    "title": "Grade 12 Maths P1: Calculus Maxima & Minima Optimization Made Easy ‪@VoniSTEM‬ ​",
+    "url": "https://www.youtube.com/watch?v=A4nrugrxRRQ",
+    "verified": false
+   },
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Financial Maths Present Value Annuity with Missed Payments (DBE/NSC Maths/CAPS) | NTE",
+    "url": "https://www.youtube.com/watch?v=du0inCjMRYw",
+    "verified": false
+   },
+   {
+    "channel": "Online Maths by Miss Pythagoras",
+    "title": "Probability Grade 12: L1 Fundamental Counting Principle",
+    "url": "https://www.youtube.com/watch?v=8rwMQ0xcA8o",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Compound interest (video) | Interest basics | Khan Academy",
+    "url": "https://www.khanacademy.org/math/strengthened-shs-general-math/x24dc5a0902f75de5%3Afirst-quarter/x24dc5a0902f75de5%3Afinancial-application-of-sequence-and-series/v/interest-part-2"
+   }
+  ],
+  "reading_note": "6.7, 3.4, 10.6",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "9",
+    "label": "Nov 2023 P1 Q9",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "6.3",
+    "label": "Nov 2022 P1 Q6.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "10.3",
+    "label": "Nov 2023 P1 Q10.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T4W04": {
+  "id": "T4W04",
+  "title": "Trig and data",
+  "tip": "Compare exact identities with estimated predictions.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Trigonometry: Compound and Double Angles (compound angles)",
+    "url": "https://www.youtube.com/watch?v=e6E46epqTZ4",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Statistics (scatter plots and the least squares regression line)",
+    "url": "https://www.youtube.com/watch?v=yU0iABNM1m4",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Regression line example (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/residuals-least-squares-rsquared/v/regression-line-example"
+   }
+  ],
+  "reading_note": "4.2–4.5 and 9.2–9.3",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "5",
+    "label": "Nov 2023 P2 Q5",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "1",
+    "label": "Nov 2023 P2 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T4W05": {
+  "id": "T4W05",
+  "title": "Final repairs",
+  "tip": "Retest a recurring error with different numbers.",
+  "videos": [
+   {
+    "channel": "SmartPrep MathsScience",
+    "title": "Matric Maths Revision | Quadratic & Exponential Equations | Ace Your Exam! (Grade 12 CAPS)",
+    "url": "https://www.youtube.com/watch?v=qzvic6FV82k",
+    "verified": false
+   },
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Proving circle geometry theorems from memory.😭. A line from the center thm (DBE\\NSC Maths )| NTE",
+    "url": "https://www.youtube.com/watch?v=eg2PA_Hcg0g",
+    "verified": false
+   },
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Calculus How to Sketch a Cubic function Example ( NSC/DBE CAPS CURRICULUM Maths ) | NTE",
+    "url": "https://www.youtube.com/watch?v=BKPhldeJNnQ",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Solving quadratics by factoring (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/algebra-basics/alg-basics-quadratics-and-polynomials/alg-basics-solving-quadratics-by-factoring/v/example-1-solving-a-quadratic-equation-by-factoring"
+   }
+  ],
+  "reading_note": "5.1, 8.1, 6.4",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "1.1.3",
+    "label": "Nov 2023 P1 Q1.1.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "8",
+    "label": "Nov 2023 P2 Q8",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "7.3",
+    "label": "Nov 2023 P1 Q7.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T4W06": {
+  "id": "T4W06",
+  "title": "Full Paper 1",
+  "tip": "Only after Mock1. Use one short repair.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Calculus: DIfferentiation (first principles)",
+    "url": "https://www.youtube.com/watch?v=Sg4SA_k7UQk",
+    "verified": false
+   },
+   {
+    "channel": "NTE \\ New Technological Education",
+    "title": "Grade 12 Probability and Counting ( Maths NSC/DBE/CAPS) Past Exam Q's 10 & 11 Nov 2019 | NTE",
+    "url": "https://www.youtube.com/watch?v=A78U2XQFlCE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Formal definition of the derivative as a limit | (IN accent) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/ncert-class-11/xea4762213f311c5e%3Alimits-and-derivatives-ncert-new/xea4762213f311c5e%3Aderivatives-introduction/v/calculus-derivatives-1-new-hd-version-in-accent"
+   }
+  ],
+  "reading_note": "6.2 and 10.7",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 1,
+    "question": "7",
+    "label": "Nov 2022 P1 Q7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P1%20Nov%202022%20Eng.pdf?ver=2023-02-02-114231-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "10.3",
+    "label": "Nov 2023 P1 Q10.3",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T4W07": {
+  "id": "T4W07",
+  "title": "Full Paper 2",
+  "tip": "Only after Mock2. Correct a diagram.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Analytical Geometry: Circles (circles and tangents: stepping up)",
+    "url": "https://www.youtube.com/watch?v=hP3fWspwEss",
+    "verified": false
+   },
+   {
+    "channel": "GMMDC Mandela University",
+    "title": "Grade 12 Trigonometry: Problems In 3D Video 1",
+    "url": "https://www.youtube.com/watch?v=ClRwm-Hw5_k",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Finding equation of a circle (application based) (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/ncert-class-11/xea4762213f311c5e%3Aconic-sections-ncert-new/xea4762213f311c5e%3Acircle/v/finding-equation-of-a-circle-application-based"
+   }
+  ],
+  "reading_note": "7.3 and 4.5",
+  "practice": [
+   {
+    "exam": "Nov 2022",
+    "paper": 2,
+    "question": "4",
+    "label": "Nov 2022 P2 Q4",
+    "url": "https://www.education.gov.za/Portals/0/CD/2022NovExams/Non-Languages%20Nov%202022%20PDF/Mathematics/Mathematics%20P2%20Nov%202022%20Eng.pdf?ver=2023-02-08-132128-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "7",
+    "label": "Nov 2023 P2 Q7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T4W08": {
+  "id": "T4W08",
+  "title": "Final mixed check",
+  "tip": "After T4, check two missed methods.",
+  "videos": [
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Functions: Inverses and Logs (is it a function?)",
+    "url": "https://www.youtube.com/watch?v=qj176D5i-yE",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Statistics (scatter plots and the least squares regression line)",
+    "url": "https://www.youtube.com/watch?v=yU0iABNM1m4",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Intro to inverse functions (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/get-ready-for-ap-calc/xa350bf684c056c5c%3Aget-ready-for-differentiation-2/xa350bf684c056c5c%3Aintro-to-inverse-functions/v/introduction-to-function-inverses"
+   }
+  ],
+  "reading_note": "2.3 and 9.2",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "4.7",
+    "label": "Nov 2023 P1 Q4.7",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "1",
+    "label": "Nov 2023 P2 Q1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ },
+ "T4W09": {
+  "id": "T4W09",
+  "title": "First paper preparation",
+  "tip": "Optional familiar Paper 1 starts only. Switch weeks if paper order changes.",
+  "videos": [
+   {
+    "channel": "iCampSA",
+    "title": "Arithmetic Sequences and Series Full Course | Grade 12 Maths | Beginner to Pro | ICampSA",
+    "url": "https://www.youtube.com/watch?v=AQB6787KMPs",
+    "verified": false
+   },
+   {
+    "channel": "Watobe",
+    "title": "Grade 12 - Calculus: DIfferentiation (first principles)",
+    "url": "https://www.youtube.com/watch?v=Sg4SA_k7UQk",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Intro to arithmetic sequences | Algebra (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/engageny-alg-1/alg1-3/alg1-3a-arithmetic-intro/v/arithmetic-sequences"
+   }
+  ],
+  "reading_note": "1.4 and 6.2",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "2.1",
+    "label": "Nov 2023 P1 Q2.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 1,
+    "question": "7.1",
+    "label": "Nov 2023 P1 Q7.1",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P1/Mathematics%20P1%20Nov%202023%20Eng.pdf?ver=2024-01-22-153614-000"
+   }
+  ]
+ },
+ "T4W10": {
+  "id": "T4W10",
+  "title": "Remaining paper preparation",
+  "tip": "Optional familiar Paper 2 starts only. Stop once both papers are complete.",
+  "videos": [
+   {
+    "channel": "Maths Zone African Motives",
+    "title": "Grade 12 Trigonometry - Trig Graphs SINE GRAPH ‪@mathszoneafricanmotives‬",
+    "url": "https://www.youtube.com/watch?v=50ZXas2MZnA",
+    "verified": false
+   },
+   {
+    "channel": "iCampSA",
+    "title": "Grade 12 | Grade 11 | Euclidean Geometry | Circle Geometry | ICampSA",
+    "url": "https://www.youtube.com/watch?v=uN4lCLDQXWE",
+    "verified": false
+   }
+  ],
+  "reading": [
+   {
+    "kind": "siyavula",
+    "label": "Siyavula Grade 12",
+    "url": "https://www.siyavula.com/read/za/mathematics/grade-12"
+   },
+   {
+    "kind": "khan_academy",
+    "label": "Inscribed angles (video) | Khan Academy",
+    "url": "https://www.khanacademy.org/math/engageny-geo/geo-5/geo-module5-a/v/inscribed-angles-exercise-example"
+   }
+  ],
+  "reading_note": "4.1 and 8.1",
+  "practice": [
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "6",
+    "label": "Nov 2023 P2 Q6",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   },
+   {
+    "exam": "Nov 2023",
+    "paper": 2,
+    "question": "8",
+    "label": "Nov 2023 P2 Q8",
+    "url": "https://www.education.gov.za/Portals/0/CD/2023%20NovPapers/Non-Languages%20November%202023%20PDF/Mathematics/P2/Mathematics%20P2%20Nov%202023%20Eng.pdf?ver=2024-01-22-153740-000"
+   }
+  ]
+ }
+}

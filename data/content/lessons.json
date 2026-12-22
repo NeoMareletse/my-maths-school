@@ -1,0 +1,2859 @@
+{
+ "T1W01": {
+  "id": "T1W01",
+  "title": "Signs, fractions and powers",
+  "big_idea": "A factor is a whole piece that multiplies another piece. Only whole factors cancel.",
+  "analogy": "A spaza sells six-packs. You can divide six identical packs among six shops. You cannot divide only the drinks and pretend the loose extras were shared.",
+  "analogy_limit": "A shop can sell loose items. An algebraic denominator equal to zero is always forbidden.",
+  "what_earns_marks": "Simplify, factorise and state excluded values.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Evaluate −3²+½÷¼",
+    "steps": [
+     "Powers come first, so −3² means −(3×3)=−9",
+     "Dividing by ¼ counts quarters, so ½×4=2",
+     "Add to get −7."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Simplify 2⁻²+√12/√3",
+    "steps": [
+     "A negative power flips the base, so 2⁻²=1/4",
+     "Both roots are positive, so divide inside one root to get √4=2",
+     "Add to get 9/4."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Simplify (x²−9)/(x²+3x)",
+    "steps": [
+     "Factor the difference of squares as (x−3)(x+3)",
+     "Take x out below to get x(x+3), so exclude 0 and −3",
+     "Cancel only the shared factor x+3, leaving (x−3)/x",
+     "At x=3 both versions give 0. At −3 the original stays undefined."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Squaring the minus",
+    "fix": "mark brackets first"
+   },
+   {
+    "slip": "Cancelling across addition",
+    "fix": "factor first"
+   },
+   {
+    "slip": "Forgetting restrictions",
+    "fix": "list zeros before cancelling"
+   }
+  ],
+  "checks": [
+   {
+    "question": "(−4)²?",
+    "answer": "16"
+   },
+   {
+    "question": "3⁻²?",
+    "answer": "1/9"
+   },
+   {
+    "question": "√18 simplified?",
+    "answer": "3√2"
+   },
+   {
+    "question": "Factor x²−25.",
+    "answer": "(x−5)(x+5)"
+   },
+   {
+    "question": "Simplify (x²−4)/(x−2).",
+    "answer": "x+2 with x≠2"
+   }
+  ]
+ },
+ "T1W02": {
+  "id": "T1W02",
+  "title": "Quadratics and systems",
+  "big_idea": "An equation asks where two amounts match. An inequality asks which side is larger over a stretch.",
+  "analogy": "Compare two courier quotes. The prices meet at one distance, and you can test either side to see who is cheaper.",
+  "analogy_limit": "Linear prices usually cross once. Curves can cross twice or miss entirely.",
+  "what_earns_marks": "Solve for x, classify roots, find intersection points and give intervals.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Solve 2(x−3)=8",
+    "steps": [
+     "Divide both sides by 2 to keep the balance, giving x−3=4",
+     "Add 3 to get x=7",
+     "Substitute to check 2(7−3)=8."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Solve 2x²+x−3=0",
+    "steps": [
+     "Read a=2,b=1,c=−3. The discriminant b²−4ac is 25",
+     "Positive means two real roots. Use x=(−b±√25)/(2a)",
+     "Compute (−1+5)/4=1 and (−1−5)/4=−3/2."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Where is y=x² below or equal to y=x+6?",
+    "steps": [
+     "Move everything left to compare with zero, x²−x−6≤0",
+     "Two numbers that multiply to −6 and add to −1 are −3 and 2",
+     "So (x−3)(x+2)≤0. Boundaries −2 and 3 give points (−2,4),(3,9)",
+     "Try −3,0,4. The products are 6,−6,6. Keep the middle and both equalities, −2≤x≤3."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Ignoring ±",
+    "fix": "write two branches"
+   },
+   {
+    "slip": "Keeping false roots after squaring",
+    "fix": "check the original"
+   },
+   {
+    "slip": "Giving only end points",
+    "fix": "test all intervals"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Solve 4x=−12.",
+    "answer": "−3"
+   },
+   {
+    "question": "Roots of x²=25?",
+    "answer": "±5"
+   },
+   {
+    "question": "Discriminant of x²+2x+1?",
+    "answer": "0, repeated root"
+   },
+   {
+    "question": "Solve √(x+2)=x.",
+    "answer": "2 only, −1 fails"
+   },
+   {
+    "question": "Solve 4ˣ−3·2ˣ+2=0.",
+    "answer": "0,1 since u=2ˣ gives (u−1)(u−2)=0"
+   }
+  ]
+ },
+ "T1W03": {
+  "id": "T1W03",
+  "title": "Differences and nth terms",
+  "big_idea": "Look at the jumps between numbers to tell whether a rule grows steadily or speeds up.",
+  "analogy": "A taxi rank adds two new bays per row. The row number tells you how many increases have happened.",
+  "analogy_limit": "Real ranks run out of space. A pattern continues only under the stated rule.",
+  "what_earns_marks": "Build a general term, find missing terms and test membership.",
+  "topic_weight_note": "P1 Patterns and series 25/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Give the nth term of 7,11,15,…",
+    "steps": [
+     "The common jump is 4",
+     "At position 1 there have been zero jumps, so use n−1",
+     "7+4(n−1)=4n+3."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Find a quadratic rule for 3,8,15,24,…",
+    "steps": [
+     "First gaps 5,7,9 increase by 2",
+     "For an²+bn+c the second difference is 2a, so a=1",
+     "Subtract 1,4,9,16 to leave 2,4,6,8",
+     "The leftovers equal 2n, giving Tₙ=n²+2n."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Does 80 occur in Tₙ=n²+2n? What about 81?",
+    "steps": [
+     "Set n²+2n−80=0",
+     "Factor (n+10)(n−8)=0, giving −10 or 8. Only 8 is a position",
+     "T₈=80 and T₉=99",
+     "The gaps 2n+3 stay positive, so 81 cannot appear between those neighbouring terms."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Starting at zero",
+    "fix": "label the first position"
+   },
+   {
+    "slip": "Using second difference as a",
+    "fix": "halve it"
+   },
+   {
+    "slip": "Rounding n",
+    "fix": "require a positive whole number"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Next after 3,8,13?",
+    "answer": "18"
+   },
+   {
+    "question": "T₅ if Tₙ=2n−1?",
+    "answer": "9"
+   },
+   {
+    "question": "First gap of 4,9,16?",
+    "answer": "5"
+   },
+   {
+    "question": "Second difference of 4,9,16?",
+    "answer": "2"
+   },
+   {
+    "question": "Is 28 in 3n+1?",
+    "answer": "Yes, n=9"
+   }
+  ]
+ },
+ "T1W04": {
+  "id": "T1W04",
+  "title": "Terms versus sums",
+  "big_idea": "A term is one payment. A series is the total of several payments.",
+  "analogy": "Your stokvel savings book shows this month’s contribution and the total you have put in.",
+  "analogy_limit": "Interest or missed deposits change the pattern. An infinite sum is a mathematical limit.",
+  "what_earns_marks": "Expand sigma, distinguish Tₙ from Sₙ, derive sums and check convergence.",
+  "topic_weight_note": "P1 Patterns and series 25/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Evaluate Σ from k=1 to 4 of (2k+1)",
+    "steps": [
+     "Σ means add one result for each whole index",
+     "For 1,2,3,4 the results are 3,5,7,9",
+     "Add them to get 24."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Save R50 then R10 more each week for 10 weeks. Find total.",
+    "steps": [
+     "Ninth increase makes last payment 50+9×10=140",
+     "Pair first and last, second and second-last. Each pair totals 190",
+     "Five pairs give R950. This is n(first+last)/2."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Sum 16+8+4+… for five terms and forever",
+    "steps": [
+     "The multiplier r is 8/16=½. Write S=16+8+4+2+1",
+     "Half of S is 8+4+2+1+½, so subtract to get ½S=16−½",
+     "S=31. Generally (1−r)Sₙ=a(1−rⁿ)",
+     "As n grows, (½)ⁿ approaches 0. The limit is 16/(1−½)=32. This requires −1<r<1."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Adding when a term is requested",
+    "fix": "circle T or S"
+   },
+   {
+    "slip": "Using n jumps",
+    "fix": "subtract one for Tₙ"
+   },
+   {
+    "slip": "Summing a growing series forever",
+    "fix": "check r"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Third term of 2,6,18?",
+    "answer": "18"
+   },
+   {
+    "question": "Sum those terms?",
+    "answer": "26"
+   },
+   {
+    "question": "Ratio in 6,−3,…?",
+    "answer": "−½"
+   },
+   {
+    "question": "Infinite sum of 6,−3,1.5,…?",
+    "answer": "4"
+   },
+   {
+    "question": "Does r=−1 converge for a nonzero first term?",
+    "answer": "No"
+   }
+  ]
+ },
+ "T1W05": {
+  "id": "T1W05",
+  "title": "Families and transformations",
+  "big_idea": "A graph shows which output belongs to each input and how the output changes.",
+  "analogy": "A prepaid meter turns rands into electricity units. You can read both values from a point.",
+  "analogy_limit": "Real tariffs can change in steps. A smooth graph assumes its own rule throughout.",
+  "what_earns_marks": "Sketch parent graphs, find intercepts and asymptotes, compare heights and explain transformations.",
+  "topic_weight_note": "P1 Functions and graphs 35/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Find intercepts of y=2x−6",
+    "steps": [
+     "On the vertical axis x=0, giving y=−6",
+     "On the horizontal axis y=0 so 2x=6",
+     "Plot (0,−6) and (3,0) and join with a straight line."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Sketch y=−(x−2)²+9",
+    "steps": [
+     "The square vanishes at 2. The minus turns the curve downward from its peak (2,9)",
+     "At zero the height is −4+9=5",
+     "For zeros solve (x−2)²=9, so x=−1 or 5",
+     "Draw symmetrically about x=2, rising before 2 and falling after. Range y≤9."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Sketch y=6/(x+1)−2 and find where it is positive",
+    "steps": [
+     "The denominator vanishes at −1. Draw the vertical guide x=−1 and horizontal guide y=−2, approached far away",
+     "At x=0 get 4. At y=0 solve 6=2(x+1), giving x=2",
+     "Test x=−2,0,3 in the three intervals. Heights are −8,4,−0.5",
+     "Draw two branches through these points. Only −1<x<2 lies above the axis."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Reading x+1 as right",
+    "fix": "solve inside for zero"
+   },
+   {
+    "slip": "Swapping intercepts",
+    "fix": "set the other variable to zero"
+   },
+   {
+    "slip": "Joining across an asymptote",
+    "fix": "sketch separate branches"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Domain means?",
+    "answer": "Allowed inputs"
+   },
+   {
+    "question": "Range means?",
+    "answer": "Possible outputs"
+   },
+   {
+    "question": "Peak of −x²+5?",
+    "answer": "(0,5)"
+   },
+   {
+    "question": "Horizontal guide of 2ˣ+3?",
+    "answer": "y=3"
+   },
+   {
+    "question": "What does f(−x) do?",
+    "answer": "Reflects across the y-axis"
+   }
+  ]
+ },
+ "T1W06": {
+  "id": "T1W06",
+  "title": "Inverses and logarithms",
+  "big_idea": "An inverse runs a rule backwards, so each output must point to just one original input.",
+  "analogy": "A till adds a fixed fee. Subtracting it recovers the original price.",
+  "analogy_limit": "Rounding can give different prices the same receipt total, making reversal ambiguous.",
+  "what_earns_marks": "Restrict a domain, reflect across y=x, convert logs to powers and calculate average gradient.",
+  "topic_weight_note": "P1 Functions and graphs 35/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Invert y=3x+6",
+    "steps": [
+     "Swap input and output to get x=3y+6",
+     "Subtract 6 and divide by 3, so f⁻¹(x)=(x−6)/3",
+     "Check 2 gives 12 and 12 returns 2."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Solve log₃(x−1)=2",
+    "steps": [
+     "A logarithm asks which exponent produces the number inside",
+     "The inside must be positive, so x>1. Rewrite x−1=3²",
+     "Add 1 to get 10. Check log₃9=2."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Invert f(x)=(x−2)² for x≤2 and find average gradient of the inverse from 1 to 9",
+    "steps": [
+     "Both sides of the parabola repeat outputs. Keeping the left branch gives outputs from 0 upwards",
+     "Swap to x=(y−2)², so y=2±√x",
+     "Choose minus since y≤2. The inverse is 2−√x for x≥0",
+     "Its values at 1 and 9 are 1 and −1. Rise divided by run is (−1−1)/(9−1)=−1/4."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Treating inverse as reciprocal",
+    "fix": "undo the steps"
+   },
+   {
+    "slip": "Keeping both branches",
+    "fix": "enforce the original domain"
+   },
+   {
+    "slip": "Logging zero",
+    "fix": "require positive input"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Inverse of x−7?",
+    "answer": "x+7"
+   },
+   {
+    "question": "log₂16?",
+    "answer": "4"
+   },
+   {
+    "question": "Inverse of 5ˣ?",
+    "answer": "log₅x, x>0"
+   },
+   {
+    "question": "Reflection of (2,8) in y=x?",
+    "answer": "(8,2)"
+   },
+   {
+    "question": "Inverse of x² for x≤0?",
+    "answer": "−√x for x≥0"
+   }
+  ]
+ },
+ "T1W07": {
+  "id": "T1W07",
+  "title": "Ratios, equations and graphs",
+  "big_idea": "A turning direction tells you the signs of horizontal and vertical distances, and the same positions repeat.",
+  "analogy": "A wheel on a taxi returns a painted dot to its starting height each turn.",
+  "analogy_limit": "The dot may reach the same height twice in one turn. Height alone cannot tell you its direction.",
+  "what_earns_marks": "Reduce angles, solve all branches and compare trig graphs. Use degrees.",
+  "topic_weight_note": "P2 Trigonometry 50/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Find sin150°",
+    "steps": [
+     "150° lies 30° short of 180°",
+     "The vertical coordinate is positive there",
+     "Use the reference angle to get sin30°=1/2."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Sketch y=2sin(2x) for 0° to 180°",
+    "steps": [
+     "Vertical multiplier 2 gives amplitude 2. A full input turn takes 360°/2=180°",
+     "Divide by four for 45° spacing",
+     "At 0°,45°,90°,135°,180° plot 0,2,0,−2,0 and draw a smooth wave."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Solve 2sin(2x)=1 generally and on [0°,180°]",
+    "steps": [
+     "Divide by 2 to get sin(2x)=1/2",
+     "The angle inside is 30° or 150° plus full turns",
+     "Divide everything by 2 for x=15°+180°k or 75°+180°k, k any integer",
+     "Only k=0 fits in both families. Keep 15° and 75°."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Using radians",
+    "fix": "check sin30°=0.5"
+   },
+   {
+    "slip": "One answer only",
+    "fix": "mark all matching quadrants"
+   },
+   {
+    "slip": "Forgetting to divide the period",
+    "fix": "divide the full expression"
+   }
+  ],
+  "checks": [
+   {
+    "question": "cos180°?",
+    "answer": "−1"
+   },
+   {
+    "question": "tan45°?",
+    "answer": "1"
+   },
+   {
+    "question": "Period of tan x?",
+    "answer": "180°"
+   },
+   {
+    "question": "Amplitude of −3cos x?",
+    "answer": "3"
+   },
+   {
+    "question": "Where is tan x undefined?",
+    "answer": "90°+180°k, integer k"
+   }
+  ]
+ },
+ "T1W08": {
+  "id": "T1W08",
+  "title": "Compound and double angles",
+  "big_idea": "An angle made of two pieces needs a rule that combines both their horizontal and vertical parts.",
+  "analogy": "Two turns on a football pitch add as angles, but the new direction depends on both turns.",
+  "analogy_limit": "The distances you run cannot simply be substituted for turn angles.",
+  "what_earns_marks": "Expand compound angles, prove identities and preserve lost solutions.",
+  "topic_weight_note": "P2 Trigonometry 50/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Derive sin2x",
+    "steps": [
+     "Write 2x as x+x",
+     "The addition rule gives sin x cos x + cos x sin x",
+     "Combine equal products to get 2sin x cos x."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Find exact sin75°",
+    "steps": [
+     "Split into 45°+30° because both have known ratios",
+     "Use sin45°cos30°+cos45°sin30°",
+     "Insert √2/2 × √3/2 + √2/2 × 1/2 to get (√6+√2)/4."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Prove sin2x/(1+cos2x)=tan x where defined",
+    "steps": [
+     "Expand cos(x+x) as cos²x−sin²x. Replace sin²x by 1−cos²x to get 2cos²x−1",
+     "The denominator becomes 2cos²x. It must be nonzero, excluding x=90°+180°k for integer k",
+     "Replace numerator by 2sin x cos x",
+     "Cancel 2cos x to leave sin x/cos x, which equals tan x."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Splitting sin(a+b) as a sum",
+    "fix": "use both products"
+   },
+   {
+    "slip": "Sign slip in cosine",
+    "fix": "cosine addition subtracts"
+   },
+   {
+    "slip": "Dividing by a possible zero",
+    "fix": "factor an equation first"
+   }
+  ],
+  "checks": [
+   {
+    "question": "sin60°?",
+    "answer": "√3/2"
+   },
+   {
+    "question": "cos2x using sine only?",
+    "answer": "1−2sin²x"
+   },
+   {
+    "question": "sin2x at x=45°?",
+    "answer": "1"
+   },
+   {
+    "question": "cos(A−B)?",
+    "answer": "cos A cos B + sin A sin B"
+   },
+   {
+    "question": "sin x cos x=0 on [0°,180°]?",
+    "answer": "0°,90°,180°"
+   }
+  ]
+ },
+ "T1W09": {
+  "id": "T1W09",
+  "title": "Triangles in 2D and 3D",
+  "big_idea": "A complicated drawing becomes manageable when you solve one triangle and carry a shared length into the next.",
+  "analogy": "To estimate a mast near a depot, first find its distance across the yard, then look up.",
+  "analogy_limit": "A sloping yard or eye-level reading needs a correction before the ground-level formula applies.",
+  "what_earns_marks": "Choose a triangle rule, handle two possible angles, then link ground and vertical planes.",
+  "topic_weight_note": "P2 Trigonometry 50/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Find area with sides 6 m and 8 m enclosing 30°",
+    "steps": [
+     "Drop a perpendicular. Its height is 8sin30°=4 m",
+     "Use half base times height",
+     "½×6×4=12 m², explaining the factor sin of the included angle."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Given A=30°, a=6 and b=9, find B",
+    "steps": [
+     "Lowercase sides face matching capitals. A shared altitude gives a/sin A=b/sin B",
+     "Rearrange to sin B=9sin30°/6=0.75",
+     "In DEG, inverse sine gives 48.59°. The second is 180°−48.59°=131.41°",
+     "Both leave a positive third angle when added to 30°."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Two roads of 7 m and 8 m from O enclose 60°. A post at one endpoint is seen at elevation 30° from the other. Find height.",
+    "steps": [
+     "Sketch the ground triangle. Its unknown side is opposite 60°, so use cosine rule",
+     "d²=7²+8²−2×7×8cos60°=57. This follows by squaring the horizontal gap 7−8cos60° and height 8sin60° and adding",
+     "Use d=√57 as the adjacent side in the upright triangle",
+     "tan30°=h/d so h=√57/√3=√19≈4.36 m."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Wrong opposite pair",
+    "fix": "label before calculating"
+   },
+   {
+    "slip": "Rounding the shared side",
+    "fix": "keep the root"
+   },
+   {
+    "slip": "Using slant distance as ground",
+    "fix": "redraw side view"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Area rule?",
+    "answer": "½ab sin C"
+   },
+   {
+    "question": "Which rule for three sides?",
+    "answer": "Cosine"
+   },
+   {
+    "question": "sin150°?",
+    "answer": "½"
+   },
+   {
+    "question": "Opposite and adjacent use?",
+    "answer": "Tangent"
+   },
+   {
+    "question": "Height at 45° over 12 m level ground?",
+    "answer": "12 m"
+   }
+  ]
+ },
+ "T1W10": {
+  "id": "T1W10",
+  "title": "First-term repair",
+  "big_idea": "Repair the first line where your reasoning failed, then test it on a different question.",
+  "analogy": "A mechanic checks where the leak begins before replacing the tyre.",
+  "analogy_limit": "Several unrelated errors can occur in one solution, so check again after the first repair.",
+  "what_earns_marks": "Recover signs, interval marks and written reasons before T1 and the geometry bridge.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150 • P1 Patterns and series 25/150 • P1 Functions and graphs 35/150 • P2 Trigonometry 50/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Why is −2²=4 wrong?",
+    "steps": [
+     "The power applies to 2 alone",
+     "Compute 2²=4 and apply the leading minus to get −4",
+     "Change to (−2)² and only then obtain 4."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Two parallel lines cut by a transversal have a 68° angle. Find its alternate interior angle and the angle beside that on a line.",
+    "steps": [
+     "Alternate interior angles between parallels are equal, giving 68°",
+     "A straight line totals 180°",
+     "The neighbouring angle is 180°−68°=112°."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "For which positive indices is Tₙ=n²−5n+4 negative?",
+    "steps": [
+     "Factor the expression as (n−1)(n−4)",
+     "The factors have opposite signs only between 1 and 4",
+     "Exclude the zeros since the sign is strict",
+     "Positive whole positions leave n=2,3. Both give −2."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Copying the correction",
+    "fix": "close the memo"
+   },
+   {
+    "slip": "Accepting fractions as indices",
+    "fix": "check the context"
+   },
+   {
+    "slip": "Missing geometry reasons",
+    "fix": "pair each claim with its rule"
+   }
+  ],
+  "checks": [
+   {
+    "question": "−5²?",
+    "answer": "−25"
+   },
+   {
+    "question": "Angle beside 124°?",
+    "answer": "56°"
+   },
+   {
+    "question": "First term of n²+1?",
+    "answer": "2"
+   },
+   {
+    "question": "When is x²<4?",
+    "answer": "−2<x<2"
+   },
+   {
+    "question": "Which positive integers fit?",
+    "answer": "1"
+   }
+  ]
+ },
+ "T1W11": {
+  "id": "T1W11",
+  "title": "Cumulative test",
+  "big_idea": "When topics mix, read the instruction word before deciding which formula you need.",
+  "analogy": "A driver checks whether the dispatch sheet asks for this trip or the whole day.",
+  "analogy_limit": "A single exam question may switch between both without a new heading.",
+  "what_earns_marks": "Cumulative test practice with roots, totals, graph comparisons and trig.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150 • P1 Patterns and series 25/150 • P1 Functions and graphs 35/150 • P2 Trigonometry 50/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Solve x²=3x",
+    "steps": [
+     "Bring both terms left to get x²−3x=0",
+     "Factor x(x−3)=0",
+     "Either factor can vanish, giving 0 or 3."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Find the sum of terms 4 through 8 of Tₙ=2n+1",
+    "steps": [
+     "The endpoint values are 9 and 17",
+     "Count 8−4+1=5 terms",
+     "Average 13 times 5 gives 65."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "On [0°,360°] where does y=2cos x meet y=−1? Where is the curve below the line?",
+    "steps": [
+     "Equate the heights, so cos x=−1/2",
+     "Reference angle 60° lies in quadrants II and III for negative cosine, giving (120°,−1) and (240°,−1)",
+     "At 180° the height is −2, below the line. At 0° it is 2",
+     "Use the open interval 120°<x<240° because equality is excluded."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Dividing by x",
+    "fix": "factor it out"
+   },
+   {
+    "slip": "Missing an endpoint in a count",
+    "fix": "add one"
+   },
+   {
+    "slip": "Answering an interval with two points",
+    "fix": "test between them"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Roots of x²−x?",
+    "answer": "0,1"
+   },
+   {
+    "question": "S₃ for 4,7,10?",
+    "answer": "21"
+   },
+   {
+    "question": "Range of x²−1?",
+    "answer": "y≥−1"
+   },
+   {
+    "question": "cos120°?",
+    "answer": "−½"
+   },
+   {
+    "question": "Inverse of 2x−1?",
+    "answer": "(x+1)/2"
+   }
+  ]
+ },
+ "T2W01": {
+  "id": "T2W01",
+  "title": "Circle theorems",
+  "big_idea": "Angles around a circle are connected by the piece of the rim they look at.",
+  "analogy": "Fans sitting along the same side of a circular stadium see the same goalposts under equal angles if both posts lie on the rim.",
+  "analogy_limit": "Real stadiums may be oval, and a fan on the opposite arc sees a supplementary angle.",
+  "what_earns_marks": "Supply reasons, prove circle results and identify when four points lie on a circle.",
+  "topic_weight_note": "P2 Euclidean geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "A,B,C,D are in order on a circle. ABC=104°. Find ADC.",
+    "steps": [
+     "B and D are opposite vertices",
+     "Opposite angles of a cyclic quadrilateral add to 180°",
+     "ADC=180°−104°=76°."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Prove that a perpendicular from centre O to non-diameter chord AB at M bisects AB.",
+    "steps": [
+     "Draw OA and OB. Both radii are equal",
+     "OM is common. Both triangles have a right angle at M",
+     "Right angle, equal hypotenuse and shared side give congruent triangles",
+     "Matching sides AM and MB are equal. Conversely, equal halves give congruence by three sides, making the adjacent equal angles 90° each."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Tangent AT makes 42° with chord AB. C lies on the alternate segment. Find ACB, smaller central angle AOB and OAB.",
+    "steps": [
+     "Trace chord AB. Tangent–chord theorem gives ACB=42°",
+     "At the centre the same arc makes twice the angle, so AOB=84°",
+     "Radii OA=OB give equal base angles (180°−84°)/2=48°",
+     "Check against the radius perpendicular to the tangent, 90°−42°=48°."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Using the other arc",
+    "fix": "trace both endpoints"
+   },
+   {
+    "slip": "Assuming cyclic from appearance",
+    "fix": "prove an angle condition"
+   },
+   {
+    "slip": "Writing a number alone",
+    "fix": "add a reason"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Centre angle for 35° on same arc?",
+    "answer": "70°"
+   },
+   {
+    "question": "Angle in semicircle?",
+    "answer": "90°"
+   },
+   {
+    "question": "Opposite 82° in cyclic quadrilateral?",
+    "answer": "98°"
+   },
+   {
+    "question": "Equal tangents from P, PA=6. PB?",
+    "answer": "6"
+   },
+   {
+    "question": "Chord bisected at right angles by which line?",
+    "answer": "The perpendicular from the centre"
+   }
+  ]
+ },
+ "T2W02": {
+  "id": "T2W02",
+  "title": "Proportion and similarity",
+  "big_idea": "Similar shapes share angles and scale every matching length by one factor.",
+  "analogy": "An enlarged ID copy keeps the same proportions.",
+  "analogy_limit": "A stretched photocopy can change width alone, which destroys similarity.",
+  "what_earns_marks": "Prove proportionality and similarity, find unknown sides and compare areas.",
+  "topic_weight_note": "P2 Euclidean geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Sides 3,4,5 are enlarged so 3 becomes 9. Find other sides.",
+    "steps": [
+     "The scale factor is 9/3=3",
+     "Multiply each matching side by 3",
+     "The new lengths are 12 and 15."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "In ABC, D lies on AB and E on AC, DE parallel BC. Prove AD/DB=AE/EC.",
+    "steps": [
+     "Triangles ADE and BDE have bases on AB and common altitude from E. Their area ratio is AD/DB",
+     "Triangles ADE and CDE similarly have ratio AE/EC using altitude from D",
+     "BDE and CDE have the same base DE and equal heights between parallels, so equal areas",
+     "Replace those equal denominators to prove the ratios equal."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "With that diagram let AD=3, DB=2, AC=15, BC=10. Find AE, DE and the fraction of ABC outside ADE.",
+    "steps": [
+     "Parallel lines give equal corresponding angles and A is shared, so triangles are similar",
+     "Small to large ratio AD/AB=3/5",
+     "AE=15×3/5=9 and DE=10×3/5=6",
+     "Areas scale by (3/5)²=9/25. Subtract from 1 for 16/25."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Mixing part and whole",
+    "fix": "label AB=AD+DB"
+   },
+   {
+    "slip": "Matching the wrong sides",
+    "fix": "write vertices in order"
+   },
+   {
+    "slip": "Scaling area once",
+    "fix": "square the factor"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Scale 4 to 10?",
+    "answer": "2.5"
+   },
+   {
+    "question": "Side ratio 2/3 gives area ratio?",
+    "answer": "4/9"
+   },
+   {
+    "question": "Two equal angle pairs prove?",
+    "answer": "Similarity"
+   },
+   {
+    "question": "Do equal angles prove congruence?",
+    "answer": "No"
+   },
+   {
+    "question": "AD=2, DB=6, AE=3 and DE parallel BC. EC?",
+    "answer": "9"
+   }
+  ]
+ },
+ "T2W03": {
+  "id": "T2W03",
+  "title": "Straight lines and polygons",
+  "big_idea": "Coordinates turn statements about shapes into calculations you can check.",
+  "analogy": "On a gridded depot map you can compare how far east and north a route travels.",
+  "analogy_limit": "Straight-line distance ignores barriers and one-way roads.",
+  "what_earns_marks": "Calculate lengths, gradients, inclination and equations. Prove a polygon property.",
+  "topic_weight_note": "P2 Analytical geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "For A(−2,1), B(4,9) find midpoint and distance.",
+    "steps": [
+     "Average matching coordinates to get ((−2+4)/2,(1+9)/2)=(1,5)",
+     "Changes are 6 and 8",
+     "Pythagoras gives √(36+64)=10."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Find the perpendicular to y=−x+7 through (2,4) and the inclination of the original.",
+    "steps": [
+     "The original slope −1 equals tan135° because inclination is measured from positive x between 0° and 180°",
+     "Negative reciprocal gives perpendicular slope 1",
+     "Use y−4=1(x−2), so y=x+2."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Show A(0,0), B(4,2), C(3,4), D(−1,2) form a rectangle.",
+    "steps": [
+     "AB slope 2/4=½, DC slope (4−2)/(3+1)=½",
+     "AD slope 2/(−1)=−2, BC slope (4−2)/(3−4)=−2",
+     "Both opposite pairs are parallel so it is a parallelogram",
+     "Adjacent slopes multiply to −1. One right angle makes it a rectangle."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Changing subtraction order",
+    "fix": "use B minus A twice"
+   },
+   {
+    "slip": "Calling vertical slope zero",
+    "fix": "check the run"
+   },
+   {
+    "slip": "Calling a parallelogram a rectangle",
+    "fix": "prove a right angle"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Slope through (1,2),(3,8)?",
+    "answer": "3"
+   },
+   {
+    "question": "Midpoint of (0,0),(6,−2)?",
+    "answer": "(3,−1)"
+   },
+   {
+    "question": "Perpendicular to 4?",
+    "answer": "−1/4"
+   },
+   {
+    "question": "Inclination for m=1?",
+    "answer": "45°"
+   },
+   {
+    "question": "Line through (5,2) vertical?",
+    "answer": "x=5"
+   }
+  ]
+ },
+ "T2W04": {
+  "id": "T2W04",
+  "title": "Circles and tangents",
+  "big_idea": "A tangent touches a circle at one point and makes a right angle with the radius there.",
+  "analogy": "A taxi tyre touching a level road has a vertical line from the hub to the contact point.",
+  "analogy_limit": "A real tyre flattens, so its contact patch has width.",
+  "what_earns_marks": "Recover centre and radius, find tangent equations and solve intersections.",
+  "topic_weight_note": "P2 Analytical geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Write a circle of radius 4 with centre (−2,3).",
+    "steps": [
+     "Subtract the centre coordinates to get x+2 and y−3",
+     "Square the horizontal and vertical distances and add",
+     "Distance squared is 16, giving (x+2)²+(y−3)²=16."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Find the centre of x²+y²−6x+4y−12=0 and intersect with y=2.",
+    "steps": [
+     "Move 12 right. Half the linear coefficients to get −3 and 2",
+     "Add 9+4 to both sides, giving (x−3)²+(y+2)²=25, centre (3,−2)",
+     "At y=2 subtract 16 to get (x−3)²=9",
+     "x=3±3, so (0,2) and (6,2)."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Find the tangent to x²+y²=25 at (3,4), its x-intercept P and tangent length from P.",
+    "steps": [
+     "Radius rises 4 in 3. Perpendicular slope is −3/4",
+     "y−4=−3(x−3)/4 simplifies to 3x+4y=25",
+     "At y=0 get P(25/3,0)",
+     "Right triangle with radius 5 gives length √((25/3)²−25)=20/3."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Forgetting to add squares on both sides",
+    "fix": "balance the equation"
+   },
+   {
+    "slip": "Giving r² as radius",
+    "fix": "take a root"
+   },
+   {
+    "slip": "Flipping a zero slope",
+    "fix": "draw the vertical tangent"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Centre of (x+1)²+y²=9?",
+    "answer": "(−1,0)"
+   },
+   {
+    "question": "Radius?",
+    "answer": "3"
+   },
+   {
+    "question": "Tangent at (2,0)?",
+    "answer": "x=2"
+   },
+   {
+    "question": "Circle x²+y²=4 meets y=3 how often?",
+    "answer": "Never"
+   },
+   {
+    "question": "External distance 13 and radius 5 give tangent length?",
+    "answer": "12"
+   }
+  ]
+ },
+ "T2W05": {
+  "id": "T2W05",
+  "title": "Polynomials and limits",
+  "big_idea": "If a polynomial gives zero at a number, you can take out a matching bracket.",
+  "analogy": "Packing crates leaves a remainder. An exact fit leaves nothing loose.",
+  "analogy_limit": "Polynomial division uses expressions and signs, not physical quantities.",
+  "what_earns_marks": "Use the remainder and factor theorems, find intercepts and approach a slope.",
+  "topic_weight_note": "P1 Differential calculus 35/150 • P1 Algebra, equations and inequalities 25/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Find remainder of x³+2x−1 divided by x−2.",
+    "steps": [
+     "The divisor becomes zero at 2",
+     "Substitute 2 in the polynomial by the remainder theorem",
+     "8+4−1=11, so this divisor is not a factor."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Estimate the slope of y=x² at 2 using a second point 2+h.",
+    "steps": [
+     "The rise is (2+h)²−4=4h+h²",
+     "Divide by horizontal change h≠0 to obtain 4+h",
+     "At h=0.1 get 4.1 and at −0.1 get 3.9. The limiting slope is 4."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Given x+1 divides x³+ax²−4x−4, find a and all zeros.",
+    "steps": [
+     "Use x=−1 so −1+a+4−4=0, hence a=1",
+     "Group x³+x²−4x−4 as x²(x+1)−4(x+1)",
+     "Remove (x+1) to leave x²−4=(x−2)(x+2)",
+     "Set each factor to zero. The graph crosses at x=−1,2,−2."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Substituting the bracket sign",
+    "fix": "solve bracket=0"
+   },
+   {
+    "slip": "Stopping after one root",
+    "fix": "factor the quotient"
+   },
+   {
+    "slip": "Setting h to zero early",
+    "fix": "simplify first"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Remainder on division by x−3?",
+    "answer": "p(3)"
+   },
+   {
+    "question": "If p(−4)=0, factor?",
+    "answer": "x+4"
+   },
+   {
+    "question": "Factor x²−16.",
+    "answer": "(x−4)(x+4)"
+   },
+   {
+    "question": "Slope of x² from 1 to 3?",
+    "answer": "4"
+   },
+   {
+    "question": "Zeros of x(x²−9)?",
+    "answer": "−3,0,3"
+   }
+  ]
+ },
+ "T2W06": {
+  "id": "T2W06",
+  "title": "First principles and rules",
+  "big_idea": "The derivative tells you how steep a graph is at one exact point.",
+  "analogy": "A speedometer gives the current speed while a trip report gives an average.",
+  "analogy_limit": "The derivative of position includes direction, whereas speed is never negative.",
+  "what_earns_marks": "Show first principles, use power rules and find a tangent to a curve.",
+  "topic_weight_note": "P1 Differential calculus 35/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Differentiate 4x³−5x+7.",
+    "steps": [
+     "Multiply by each power and lower the power by one",
+     "4×3x²=12x² and −5x becomes −5",
+     "The fixed 7 never changes, so f′(x)=12x²−5."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "From first principles differentiate f(x)=x²+2x.",
+    "steps": [
+     "Start with the limit as h approaches 0 of [f(x+h)−f(x)]/h",
+     "Expand to [x²+2xh+h²+2x+2h−x²−2x]/h",
+     "Factor h and cancel for h≠0 to get 2x+h+2",
+     "Take the limit to obtain 2x+2."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Find the tangent to f(x)=√x+4/x at x=4.",
+    "steps": [
+     "Write x^(1/2)+4x⁻¹. The derivative is 1/(2√x)−4/x²",
+     "At 4 the slope is 1/4−4/16=0",
+     "Original height f(4)=2+1=3",
+     "Use y−3=0(x−4), a horizontal tangent y=3."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Using a shortcut when asked for first principles",
+    "fix": "show the limit"
+   },
+   {
+    "slip": "Forgetting parentheses around f(x)",
+    "fix": "subtract all terms"
+   },
+   {
+    "slip": "Using the derivative as height",
+    "fix": "substitute into f"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Derivative of 9?",
+    "answer": "0"
+   },
+   {
+    "question": "Derivative of x⁵?",
+    "answer": "5x⁴"
+   },
+   {
+    "question": "Derivative of 1/x?",
+    "answer": "−1/x²"
+   },
+   {
+    "question": "Slope of x² at −3?",
+    "answer": "−6"
+   },
+   {
+    "question": "Tangent to x² at 1?",
+    "answer": "y=2x−1"
+   }
+  ]
+ },
+ "T2W07": {
+  "id": "T2W07",
+  "title": "Cubic graphs",
+  "big_idea": "The sign of the slope tells you where a graph climbs, turns or falls.",
+  "analogy": "A road profile shows uphill, downhill and flat stretches.",
+  "analogy_limit": "A flat point can sit halfway up a hill without being a summit.",
+  "what_earns_marks": "Sketch a cubic and its derivative, reconstruct a rule and classify stationary points.",
+  "topic_weight_note": "P1 Differential calculus 35/150 • P1 Functions and graphs 35/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Does x³ turn at zero?",
+    "steps": [
+     "Its derivative 3x² equals zero there",
+     "Either side the derivative is positive, so the graph keeps rising",
+     "The second derivative 6x changes sign there. This is a stationary inflection."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "A cubic has zeros −2,1,3 and passes through (0,12). Find it.",
+    "steps": [
+     "Write f(x)=a(x+2)(x−1)(x−3) from the zeros",
+     "At x=0 get 12=a(2)(−1)(−3)=6a",
+     "Divide by 6 to give f(x)=2(x+2)(x−1)(x−3)."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Sketch f(x)=x³−3x and describe its derivative graph.",
+    "steps": [
+     "Factor x(x²−3) for zeros −√3,0,√3",
+     "f′=3x²−3 is an upward parabola with vertex (0,−3) and roots ±1",
+     "Its sign is positive, negative, positive. Plot the maximum (−1,2) and minimum (1,−2) using f",
+     "f″=6x changes sign at 0. Draw the cubic from bottom left through (0,0) to top right with the two turns."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Equating f to zero for turns",
+    "fix": "use f′"
+   },
+   {
+    "slip": "Assuming flat means maximum",
+    "fix": "test both sides"
+   },
+   {
+    "slip": "Calling every f″ zero an inflection",
+    "fix": "verify sign change"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Slope while falling?",
+    "answer": "Negative"
+   },
+   {
+    "question": "Derivative graph of a cubic?",
+    "answer": "Parabola"
+   },
+   {
+    "question": "f′ changes − to +?",
+    "answer": "Minimum"
+   },
+   {
+    "question": "f″ positive means?",
+    "answer": "Concave up"
+   },
+   {
+    "question": "What does f(x)+3 do?",
+    "answer": "Raises all heights by 3"
+   }
+  ]
+ },
+ "T2W08": {
+  "id": "T2W08",
+  "title": "Optimisation and motion",
+  "big_idea": "To find the best size, turn the constraint into one formula and compare the possible answers.",
+  "analogy": "A depot has fixed fencing and wants the biggest holding yard.",
+  "analogy_limit": "Real yards need gates and clearances outside the simple model.",
+  "what_earns_marks": "Create an objective function with units, optimise and distinguish position, velocity and acceleration.",
+  "topic_weight_note": "P1 Differential calculus 35/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Find the surface area of a closed 3 by 4 by 2 metre box.",
+    "steps": [
+     "Opposite faces match. One of each gives 12,6,8 m²",
+     "Double their total to cover all six faces",
+     "2×26=52 m². Volume instead is 3×4×2=24 m³."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Position s=t³−3t² metres. When does the object reverse for t>0?",
+    "steps": [
+     "Differentiate to get signed velocity v=3t²−6t=3t(t−2)",
+     "At t=2 speed drops to zero. Before 2 velocity is negative, after 2 positive",
+     "It reverses at 2 seconds. Acceleration v′=6t−6 gives 6 m/s² there."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Cut equal corner squares from a 24 cm square and fold an open box. Maximise volume.",
+    "steps": [
+     "Each base side loses x at both ends. Height x gives V=x(24−2x)² with 0<x<12",
+     "Expand to 576x−96x²+4x³. Differentiate to get 12(x−4)(x−12)",
+     "Only 4 is interior. The derivative goes positive to negative, and both collapsed ends give zero volume",
+     "At x=4 the base is 16 by 16, giving 1024 cm³."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Missing two cuts",
+    "fix": "mark both ends"
+   },
+   {
+    "slip": "Giving x as volume",
+    "fix": "return to V"
+   },
+   {
+    "slip": "Confusing velocity and speed",
+    "fix": "take magnitude only for speed"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Area of square side 5 m?",
+    "answer": "25 m²"
+   },
+   {
+    "question": "Volume of cube side 3 cm?",
+    "answer": "27 cm³"
+   },
+   {
+    "question": "Derivative of position?",
+    "answer": "Velocity"
+   },
+   {
+    "question": "Speed when v=−8 m/s?",
+    "answer": "8 m/s"
+   },
+   {
+    "question": "Max of 10x−x²?",
+    "answer": "25 at x=5"
+   }
+  ]
+ },
+ "T2W09": {
+  "id": "T2W09",
+  "title": "Before the mid-year exam",
+  "big_idea": "Choose the tangent method from what you know about the graph.",
+  "analogy": "A straight loading ramp can meet a curved surface smoothly at one point.",
+  "analogy_limit": "A tangent to a cubic can cross the curve elsewhere, unlike a circle tangent.",
+  "what_earns_marks": "Repair missing slope marks across both papers and give geometric reasons.",
+  "topic_weight_note": "P2 Euclidean geometry 40/150 • P1 Differential calculus 35/150 • P2 Analytical geometry 40/150 • P1 Functions and graphs 35/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Tangent to x²+y²=16 at (0,4)?",
+    "steps": [
+     "The radius from (0,0) is vertical",
+     "A circle tangent is perpendicular to the radius",
+     "The horizontal line through the point is y=4."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Tangent to y=x² at x=2?",
+    "steps": [
+     "The point is (2,4)",
+     "The derivative 2x gives slope 4",
+     "y−4=4(x−2) simplifies to y=4x−4."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Which tangent to y=x² is parallel to the circle tangent at (3,4) on x²+y²=25?",
+    "steps": [
+     "The radius has slope 4/3, so its tangent has slope −3/4",
+     "Match the curve slope 2x=−3/4 to get x=−3/8",
+     "The height is 9/64",
+     "y−9/64=−3(x+3/8)/4 gives y=−3x/4−9/64."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Using the radius slope",
+    "fix": "take negative reciprocal"
+   },
+   {
+    "slip": "Matching parallel heights",
+    "fix": "match slopes"
+   },
+   {
+    "slip": "Losing negative squares",
+    "fix": "bracket the input"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Horizontal slope?",
+    "answer": "0"
+   },
+   {
+    "question": "Vertical slope?",
+    "answer": "Undefined"
+   },
+   {
+    "question": "Radius slope 2 gives tangent slope?",
+    "answer": "−½"
+   },
+   {
+    "question": "Derivative of 3x²?",
+    "answer": "6x"
+   },
+   {
+    "question": "At what x is that slope 12?",
+    "answer": "2"
+   }
+  ]
+ },
+ "T2W10": {
+  "id": "T2W10",
+  "title": "Second-term test",
+  "big_idea": "A proof earns its marks by connecting what you know to what you must show.",
+  "analogy": "A proof of delivery links a parcel number, signature and destination.",
+  "analogy_limit": "In geometry, the picture alone is never evidence of equal lengths.",
+  "what_earns_marks": "Use the term test to justify similarity, check circle membership and support derivative claims.",
+  "topic_weight_note": "P2 Euclidean geometry 40/150 • P2 Analytical geometry 40/150 • P1 Differential calculus 35/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Does (1,−2) lie on x²+y²=5?",
+    "steps": [
+     "Square each coordinate separately",
+     "1+4=5 matches the right side",
+     "Therefore the point lies on the circle."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Triangles ABC and DEF have A=D and C=F. AB=6, DE=9, EF=12. Find BC.",
+    "steps": [
+     "Two matching angle pairs give similar triangles",
+     "B matches E, so BC corresponds to EF",
+     "BC/12=6/9 gives BC=8."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Show the tangent to y=x³−x at x=1 also hits the curve elsewhere.",
+    "steps": [
+     "The point is (1,0) and slope 3(1)²−1=2",
+     "Tangent y=2x−2. Equate to x³−x to get x³−3x+2=0",
+     "Factor as (x−1)(x²+x−2)=(x−1)²(x+2)",
+     "The other input −2 gives y=−6, so (−2,−6) is a second meeting."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Assuming membership",
+    "fix": "substitute both coordinates"
+   },
+   {
+    "slip": "Reversing a single ratio",
+    "fix": "label small over large"
+   },
+   {
+    "slip": "Listing a repeated root twice",
+    "fix": "count distinct points"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Is (0,3) on x²+y²=8?",
+    "answer": "No"
+   },
+   {
+    "question": "What does AA prove?",
+    "answer": "Similarity"
+   },
+   {
+    "question": "Derivative of x³−x?",
+    "answer": "3x²−1"
+   },
+   {
+    "question": "Slope at zero?",
+    "answer": "−1"
+   },
+   {
+    "question": "Roots of (x−1)²(x+2)?",
+    "answer": "1,−2"
+   }
+  ]
+ },
+ "T2W11": {
+  "id": "T2W11",
+  "title": "Two papers on taught work",
+  "big_idea": "A final answer needs to pass the conditions in the original question.",
+  "analogy": "A warehouse can calculate 4.2 truckloads but must dispatch whole trucks.",
+  "analogy_limit": "Some maths answers must remain exact fractions. Only the wording tells you when to round.",
+  "what_earns_marks": "Before the two shortened papers, check forbidden roots, units and allowed angles. Use these examples outside the timed sitting.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150 • P1 Patterns and series 25/150 • P1 Functions and graphs 35/150 • P1 Differential calculus 35/150 • P2 Trigonometry 50/150 • P2 Analytical geometry 40/150 • P2 Euclidean geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Solve 2/(x−1)=1.",
+    "steps": [
+     "The denominator forbids x=1",
+     "Multiply by x−1 to get 2=x−1",
+     "x=3 passes since 2/2=1."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Solve √(2x+3)=x.",
+    "steps": [
+     "The right side must be nonnegative",
+     "Squaring gives x²−2x−3=0, or (x−3)(x+1)=0",
+     "Reject −1. Check √9=3, leaving 3."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "A 10 m ladder reaches 8 m up a vertical wall. Find its angle to the ground and the floor distance.",
+    "steps": [
+     "Sketch the right triangle. Opposite over hypotenuse gives sin θ=8/10",
+     "Inverse sine in degrees gives 53.13°. Reject the obtuse supplement because the wall angle is 90°",
+     "Pythagoras gives distance √(100−64)=6 m",
+     "Check 6²+8²=10² and state the angle at the foot."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Rushing the denominator",
+    "fix": "write exclusions first"
+   },
+   {
+    "slip": "Forgetting units",
+    "fix": "label the sketch"
+   },
+   {
+    "slip": "Writing an obtuse ladder angle",
+    "fix": "inspect the triangle"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Is √9 negative?",
+    "answer": "No"
+   },
+   {
+    "question": "What are roots of x²=9?",
+    "answer": "±3"
+   },
+   {
+    "question": "Slope of a horizontal tangent?",
+    "answer": "0"
+   },
+   {
+    "question": "sin θ=0.6 for acute θ?",
+    "answer": "36.87°"
+   },
+   {
+    "question": "A 100-mark paper in 120 minutes gives how much per mark?",
+    "answer": "1.2 minutes on average"
+   }
+  ]
+ },
+ "T3W01": {
+  "id": "T3W01",
+  "title": "Rates and timelines",
+  "big_idea": "Percentage change depends on what amount you apply the rate to each time.",
+  "analogy": "A second 10% discount at a clothes shop acts on the already discounted price.",
+  "analogy_limit": "A fixed rand discount uses a different rule from a percentage.",
+  "what_earns_marks": "Distinguish simple and compound change, convert rates and solve for time.",
+  "topic_weight_note": "P1 Finance, growth and decay 15/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "A R600 item drops 20% and rises 20%. Find the price.",
+    "steps": [
+     "Keep 80% so 600×0.8=480",
+     "Increase the new price by multiplying by 1.2",
+     "R576 remains, since the increase used a smaller base."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Compare R10 000 losing 10% annually for two years by both methods.",
+    "steps": [
+     "Straight-line depreciation subtracts R1 000 each year, leaving R8 000",
+     "Reducing balance uses 0.9 twice, giving 10000×0.9²=R8 100",
+     "The second loss was R900 instead of R1 000."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "When does R5 000 first exceed R6 000 at 12% nominal compounded monthly?",
+    "steps": [
+     "Nominal is the quoted annual rate. Monthly growth factor 1+0.12/12=1.01",
+     "Effective annual growth is 1.01¹²−1≈12.68%",
+     "Solve 1.01ⁿ>1.2 by logs, n>log(1.2)/log(1.01)≈18.32",
+     "Use month 19. Month 18 gives about R5 980.74 and month 19 R6 040.54."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Entering 12 as a rate",
+    "fix": "use 0.12"
+   },
+   {
+    "slip": "Mixing months and years",
+    "fix": "label n"
+   },
+   {
+    "slip": "Rounding down a first crossing",
+    "fix": "test neighbouring periods"
+   }
+  ],
+  "checks": [
+   {
+    "question": "5% as decimal?",
+    "answer": "0.05"
+   },
+   {
+    "question": "Multiplier for 7% loss?",
+    "answer": "0.93"
+   },
+   {
+    "question": "6% nominal quarterly rate per quarter?",
+    "answer": "1.5%"
+   },
+   {
+    "question": "Two years monthly?",
+    "answer": "24 periods"
+   },
+   {
+    "question": "Double at 10% annual growth in how many full years?",
+    "answer": "8"
+   }
+  ]
+ },
+ "T3W02": {
+  "id": "T3W02",
+  "title": "Annuities and debt",
+  "big_idea": "A payment made earlier has more time to earn interest or reduce debt.",
+  "analogy": "A stokvel member pays R500 each month. The first payment sits longer than the last.",
+  "analogy_limit": "A rotating payout is different from one account earning a constant rate.",
+  "what_earns_marks": "Choose present value for debt or future value for savings, handle delayed payments and balances.",
+  "topic_weight_note": "P1 Finance, growth and decay 15/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Deposit R200 at each of two month-ends at 1% monthly. Find value just after the second.",
+    "steps": [
+     "Draw marks 0,1,2. Deposit one grows once to R202",
+     "Deposit two has earned nothing yet",
+     "Add R202+R200=R402."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Save R500 monthly in arrears for 12 months at 1% monthly. Find future value.",
+    "steps": [
+     "In arrears means at period end. The last deposit has zero growth periods, the first has 11",
+     "Sum the geometric series 500[1.01¹²−1]/0.01",
+     "The balance is R6 341.25 to cents. Subtract R6 000 paid for R341.25 interest."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Borrow R10 000 at 1% monthly. Skip month 1, then make 12 equal payments from month 2. Find payment and balance after first payment.",
+    "steps": [
+     "Move to month 1, one period before payments begin. Debt is 10000×1.01=10100",
+     "Today’s equivalent of those payments is 10100=X[1−1.01⁻¹²]/0.01",
+     "Isolate X=10100×0.01/(1−1.01⁻¹²)≈R897.37",
+     "Month 2 interest raises debt to R10 201. Subtract unrounded X to obtain about R9 303.63."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Confusing savings and debt",
+    "fix": "mark the valuation date"
+   },
+   {
+    "slip": "Counting the delay twice",
+    "fix": "move to one period before payment"
+   },
+   {
+    "slip": "Rounding early",
+    "fix": "keep calculator precision"
+   }
+  ],
+  "checks": [
+   {
+    "question": "What is PV?",
+    "answer": "Equivalent value at the starting date"
+   },
+   {
+    "question": "What is FV?",
+    "answer": "Accumulated value at the end"
+   },
+   {
+    "question": "R1 000 at 2% before payment?",
+    "answer": "R1 020"
+   },
+   {
+    "question": "Then pay R300. Balance?",
+    "answer": "R720"
+   },
+   {
+    "question": "Three month-end deposits, growth periods on first?",
+    "answer": "2"
+   }
+  ]
+ },
+ "T3W03": {
+  "id": "T3W03",
+  "title": "One-variable data",
+  "big_idea": "A typical value and the spread together tell you how predictable a group is.",
+  "analogy": "Two taxi routes can both average 30 minutes but one regularly makes you late.",
+  "analogy_limit": "A small sample of trips cannot guarantee next week’s journey.",
+  "what_earns_marks": "Compare box plots, read grouped data and calculate population spread.",
+  "topic_weight_note": "P2 Statistics and regression 20/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Find the five-number summary of 1,2,3,4,6,7,8,15.",
+    "steps": [
+     "Smallest 1 and largest 15 are the ends",
+     "Middle pair gives (4+6)/2=5",
+     "Middle of each half gives 2.5 and 7.5. Plot 1,2.5,5,7.5,15 with the box from 2.5 to 7.5."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "For the full set 2,2,5 find variance and standard deviation.",
+    "steps": [
+     "Mean=9/3=3. Subtract it to get −1,−1,2",
+     "Square and add to get 1+1+4=6. Divide by all 3 for variance 2",
+     "Take √2≈1.41. On your Casio use population σx, distinct from sample sx."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "For [0,10),[10,20),[20,30) with counts 4,8,8, draw three displays and estimate the median.",
+    "steps": [
+     "Equal widths allow touching histogram bars of heights 4,8,8",
+     "For a frequency polygon join midpoint dots (5,4),(15,8),(25,8)",
+     "For the ogive, a running-total curve, join (0,0),(10,4),(20,12),(30,20)",
+     "Half the total is 10. Go 6/8 of the way from 10 to 20, giving an estimated median 17.5."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Sorting late",
+    "fix": "order values first"
+   },
+   {
+    "slip": "Using sx",
+    "fix": "choose population when required"
+   },
+   {
+    "slip": "Plotting class totals on an ogive",
+    "fix": "accumulate them"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Range of 3,4,9?",
+    "answer": "6"
+   },
+   {
+    "question": "Mean?",
+    "answer": "16/3"
+   },
+   {
+    "question": "Median?",
+    "answer": "4"
+   },
+   {
+    "question": "IQR if quartiles are 5 and 12?",
+    "answer": "7"
+   },
+   {
+    "question": "SD of 4,4,4?",
+    "answer": "0"
+   }
+  ]
+ },
+ "T3W04": {
+  "id": "T3W04",
+  "title": "Regression",
+  "big_idea": "A best-fit line summarises a trend so you can estimate one value from another.",
+  "analogy": "A depot uses kilometres to estimate fuel use from past deliveries.",
+  "analogy_limit": "Heavy traffic and payload also affect fuel. A trend cannot prove one cause.",
+  "what_earns_marks": "Enter paired data, interpret regression and correlation, and flag risky predictions.",
+  "topic_weight_note": "P2 Statistics and regression 20/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Read ŷ=8+2.5x at x=4.",
+    "steps": [
+     "The hat means predicted y",
+     "Substitute 4 for x, giving 8+2.5×4",
+     "Estimate 18. Each extra x adds 2.5 predicted units."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "For (1,2),(2,4),(3,5) find the fitted line.",
+    "steps": [
+     "Averages are x̄=2 and ȳ=11/3. Horizontal deviations are −1,0,1",
+     "Sum products of paired deviations to get 5/3+0+4/3=3. Sum squared horizontal deviations to get 2",
+     "Slope=3/2. Intercept 11/3−1.5×2=2/3, so ŷ≈0.667+1.5x. Check with A+BX mode."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Fuel data from 50 to 150 km give ŷ=1.8+0.09x litres and r=0.94. Estimate 120 and 400 km and judge reliability.",
+    "steps": [
+     "At 120 use 1.8+10.8=12.6 L, inside the observed interval",
+     "At 400 use 1.8+36=37.8 L",
+     "The second is extrapolation, outside the data. A strong positive linear relationship does not validate it",
+     "An unusually high reading far to the right can pull the slope up. Investigate before deleting it."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Swapping columns",
+    "fix": "predictor goes first"
+   },
+   {
+    "slip": "Calling r a percentage",
+    "fix": "use direction and strength"
+   },
+   {
+    "slip": "Trusting distant predictions",
+    "fix": "check observed limits"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Meaning of r near −1?",
+    "answer": "Strong negative linear association"
+   },
+   {
+    "question": "Range of r?",
+    "answer": "−1 to 1"
+   },
+   {
+    "question": "Predict at 3 for 4+2x.",
+    "answer": "10"
+   },
+   {
+    "question": "Observed 5, predicted 4. Residual?",
+    "answer": "1"
+   },
+   {
+    "question": "Predicting between data limits?",
+    "answer": "Interpolation"
+   }
+  ]
+ },
+ "T3W05": {
+  "id": "T3W05",
+  "title": "Events and representations",
+  "big_idea": "Draw the possible outcomes first so you know what to add and what to multiply.",
+  "analogy": "A commuter can use both a taxi and a train in one day.",
+  "analogy_limit": "Transport choices may depend on each other, so multiplying everyday percentages can mislead.",
+  "what_earns_marks": "Fill Venn diagrams, two-way tables and trees. Test independence and handle draws without replacement.",
+  "topic_weight_note": "P1 Counting and probability 15/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Of 30 learners, 16 play soccer, 12 play netball and 5 play both. Find neither.",
+    "steps": [
+     "Start inside the overlap with 5",
+     "Union means at least one, 16+12−5=23",
+     "Neither is 30−23=7, probability 7/30."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "In a group of 100, 40 use A, 50 use B and 20 use both. Test independence.",
+    "steps": [
+     "Fill cells both 20, A only 20, B only 30, neither 30",
+     "Product P(A)P(B)=0.4×0.5=0.20 matches P(both), so independent",
+     "The overlap is positive, so these events can occur together."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "A bag has 4 red and 3 blue. Draw twice without replacement. Find at least one blue.",
+    "steps": [
+     "The opposite outcome is two reds",
+     "First red has chance 4/7. Remove it so there are 3 red among 6",
+     "Multiply along that route, 4/7×3/6=2/7",
+     "Subtract from 1 to get 5/7. This includes two blues."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Double counting",
+    "fix": "subtract the overlap"
+   },
+   {
+    "slip": "Keeping the denominator",
+    "fix": "count what remains"
+   },
+   {
+    "slip": "Confusing independent with exclusive",
+    "fix": "test the product"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Complement of 0.36?",
+    "answer": "0.64"
+   },
+   {
+    "question": "Exclusive events overlap?",
+    "answer": "0"
+   },
+   {
+    "question": "Independent 0.3 and 0.2, both?",
+    "answer": "0.06"
+   },
+   {
+    "question": "Union then?",
+    "answer": "0.44"
+   },
+   {
+    "question": "Three draws from 8 without replacement, last denominator?",
+    "answer": "6"
+   }
+  ]
+ },
+ "T3W06": {
+  "id": "T3W06",
+  "title": "Arrangements and restrictions",
+  "big_idea": "Count choices for each place, then multiply and remove duplicates.",
+  "analogy": "Vehicle plates combine letters and digits in fixed positions.",
+  "analogy_limit": "Actual licensing rules reserve some patterns. Only apply restrictions given in your question.",
+  "what_earns_marks": "Count arrangements, repeated letters and restricted codes, then form probabilities.",
+  "topic_weight_note": "P1 Counting and probability 15/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "How many outfits from 3 shirts and 2 pairs of jeans?",
+    "steps": [
+     "Each shirt pairs with 2 choices",
+     "Add 2+2+2 or multiply 3×2",
+     "There are 6 outfits."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Arrange the letters of MAMA.",
+    "steps": [
+     "Pretend the copies have labels to get 4!=4×3×2×1=24",
+     "Swapping the two Ms changes nothing. Divide by 2! and likewise for A",
+     "24/(2×2)=6 different words."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "How many three-digit even numbers use 0,1,2,3,4 without repeating? What fraction of all such three-digit numbers are even?",
+    "steps": [
+     "If last digit is 0, choose first in 4 ways and middle in 3. Count 12",
+     "If last is 2 or 4, first has 3 nonzero options left and middle has 3 choices including zero. Count 2×3×3=18",
+     "Add the separate cases for 30",
+     "All numbers total 4×4×3=48. Under equal likelihood probability is 30/48=5/8."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Allowing zero first",
+    "fix": "distinguish a code from a number"
+   },
+   {
+    "slip": "Repeating used letters",
+    "fix": "reduce choices"
+   },
+   {
+    "slip": "Labelling identical symbols",
+    "fix": "divide by repeated factorials"
+   }
+  ],
+  "checks": [
+   {
+    "question": "3! ?",
+    "answer": "6"
+   },
+   {
+    "question": "0! ?",
+    "answer": "1"
+   },
+   {
+    "question": "Two digit code allowing repeats?",
+    "answer": "100"
+   },
+   {
+    "question": "Two digit number without repeats?",
+    "answer": "81"
+   },
+   {
+    "question": "Arrangements of BOOK?",
+    "answer": "12"
+   }
+  ]
+ },
+ "T3W07": {
+  "id": "T3W07",
+  "title": "Third-term test",
+  "big_idea": "The wording tells you whether to grow money, predict a trend or count outcomes.",
+  "analogy": "A small shop tracks debt, predicts sales and counts possible prize winners.",
+  "analogy_limit": "Each question uses different assumptions even when it starts with the same number.",
+  "what_earns_marks": "Select the right model in a mixed set and justify what your answer means.",
+  "topic_weight_note": "P1 Finance, growth and decay 15/150 • P2 Statistics and regression 20/150 • P1 Counting and probability 15/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "R800 grows by 5% once. Find the total.",
+    "steps": [
+     "Convert 5% to 0.05",
+     "Multiply 800 by 1.05",
+     "R840 includes both the original and interest."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Sales ŷ=20+3x for x between 1 and 8. Predict at 6 and compare to actual 42.",
+    "steps": [
+     "Use the input 6 because it is inside the data range",
+     "20+3×6=38",
+     "Actual minus predicted is 42−38=4. The model underestimates by 4."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "A draw gives 2 of 10 distinct tickets without replacement. You hold 3. Find chance of at least one win.",
+    "steps": [
+     "Count the 7 tickets you do not hold first",
+     "For two losses multiply 7/10 by 6/9 because one ticket is gone",
+     "This gives 42/90=7/15",
+     "Subtract from one for 8/15. Adding single-win chances directly would count two wins twice."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Using the opening amount twice",
+    "fix": "draw a timeline"
+   },
+   {
+    "slip": "Predicting x from y blindly",
+    "fix": "check the predictor"
+   },
+   {
+    "slip": "Using replacement",
+    "fix": "remove the first ticket"
+   }
+  ],
+  "checks": [
+   {
+    "question": "10% monthly growth factor?",
+    "answer": "1.1"
+   },
+   {
+    "question": "After two periods on R100?",
+    "answer": "R121"
+   },
+   {
+    "question": "Predicted 7, actual 5. Residual?",
+    "answer": "−2"
+   },
+   {
+    "question": "At least one is opposite to?",
+    "answer": "None"
+   },
+   {
+    "question": "Orders of three distinct tickets?",
+    "answer": "6"
+   }
+  ]
+ },
+ "T3W08": {
+  "id": "T3W08",
+  "title": "Complete the syllabus",
+  "big_idea": "A proof becomes easier when you identify the exact fact needed at the end.",
+  "analogy": "Tracing a missing parcel backwards from its last scan helps locate the missing handover.",
+  "analogy_limit": "A scan may be missing. A mathematical proof must justify every handover.",
+  "what_earns_marks": "Practise the seven proof families and apply them without relying on the look of the picture.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150 • P1 Patterns and series 25/150 • P1 Functions and graphs 35/150 • P1 Finance, growth and decay 15/150 • P1 Differential calculus 35/150 • P1 Counting and probability 15/150 • P2 Statistics and regression 20/150 • P2 Analytical geometry 40/150 • P2 Trigonometry 50/150 • P2 Euclidean geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Why does a centre-to-midpoint line meet a non-diameter chord at right angles?",
+    "steps": [
+     "Draw the radii to both ends. Radii match, chord halves match and the connecting line is shared",
+     "Three equal side pairs give congruence, so adjacent angles at the midpoint match",
+     "They total 180°, giving 90° each. Reverse the proof using right angle, hypotenuse and side for the perpendicular-to-midpoint result."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Why are opposite cyclic angles supplementary?",
+    "steps": [
+     "Each angle at the rim sees the arc opposite it",
+     "Each is half the matching central angle. The two arcs together make a complete 360°",
+     "Halve the total to obtain 180°. For the centre theorem draw a diameter through the rim vertex and use equal radii to form isosceles triangles. Each exterior angle doubles its equal base angle. Add or subtract the pieces as the diagram requires."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Prove tangent–chord for an acute angle between tangent AT and chord AB. Let C lie on the alternate arc.",
+    "steps": [
+     "Join centre O to A and B. Call ACB=x. The matching centre angle AOB=2x",
+     "OA=OB so OAB=(180°−2x)/2=90°−x",
+     "Tangent AT is perpendicular to OA, leaving 90°−(90°−x)=x",
+     "For the two triangle proofs revisit T2W02. To prove equal-angle triangles proportional, copy the shorter matching side onto the larger triangle, draw a parallel, use angle equality and congruence to match the smaller triangle, then use proportional division."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Assuming the result",
+    "fix": "list givens first"
+   },
+   {
+    "slip": "Wrong central angle",
+    "fix": "trace the intercepted arc"
+   },
+   {
+    "slip": "Vague reasons",
+    "fix": "name the theorem"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Two directions of the chord theorem count as how many proofs?",
+    "answer": "Two"
+   },
+   {
+    "question": "What relates centre and rim?",
+    "answer": "Centre angle is twice the rim angle on the same arc"
+   },
+   {
+    "question": "Opposite cyclic sum?",
+    "answer": "180°"
+   },
+   {
+    "question": "Tangent and radius angle?",
+    "answer": "90°"
+   },
+   {
+    "question": "Parallel triangle cut gives?",
+    "answer": "Proportional side segments"
+   }
+  ]
+ },
+ "T3W09": {
+  "id": "T3W09",
+  "title": "Two mixed sections",
+  "big_idea": "A mixed paper rewards spotting the first useful move quickly.",
+  "analogy": "A dispatcher handles easy deliveries while waiting for access to a difficult address.",
+  "analogy_limit": "Later exam parts may depend on earlier results, so leave room to return.",
+  "what_earns_marks": "Use a first pass on both 50-mark sections. Practise setup even if you cannot finish.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150 • P1 Patterns and series 25/150 • P1 Functions and graphs 35/150 • P1 Finance, growth and decay 15/150 • P1 Differential calculus 35/150 • P1 Counting and probability 15/150 • P2 Statistics and regression 20/150 • P2 Analytical geometry 40/150 • P2 Trigonometry 50/150 • P2 Euclidean geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "How long for 8 marks at 180 minutes per 150 marks?",
+    "steps": [
+     "Divide 180 by 150 to get 1.2 minutes per mark",
+     "Multiply by 8 to obtain 9.6 minutes",
+     "0.6 minute is 36 seconds, so about 9 min 36 s before allowing for checking."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Find k if x−3 divides x³+kx−12.",
+    "steps": [
+     "The divisor is zero at 3 so the polynomial must also be zero there",
+     "27+3k−12=0 gives 3k=−15",
+     "k=−5. Check 27−15−12=0."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Find intersections of y=x+1 with x²+y²=25.",
+    "steps": [
+     "Insert x+1 in place of y, so x²+(x+1)²=25",
+     "Expand and divide by 2 for x²+x−12=0",
+     "Factor (x+4)(x−3)=0 to get −4,3",
+     "Restore y=x+1 to give (−4,−3),(3,4). Both squared distances are 25."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Getting stuck",
+    "fix": "leave the setup and return"
+   },
+   {
+    "slip": "Rushing expansions",
+    "fix": "write both cross terms"
+   },
+   {
+    "slip": "Forgetting coordinates",
+    "fix": "reread the instruction"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Time for 5 marks at average pace?",
+    "answer": "6 minutes"
+   },
+   {
+    "question": "Root if x+4 divides p?",
+    "answer": "−4"
+   },
+   {
+    "question": "Expand (x+2)².",
+    "answer": "x²+4x+4"
+   },
+   {
+    "question": "Radius squared if radius 5?",
+    "answer": "25"
+   },
+   {
+    "question": "What verifies a meeting point?",
+    "answer": "It satisfies both equations"
+   }
+  ]
+ },
+ "T3W10": {
+  "id": "T3W10",
+  "title": "Full Paper 1",
+  "big_idea": "A Paper 1 answer should show the rule, the calculation and any value that must be rejected.",
+  "analogy": "A depot invoice shows quantity, price and adjustments so someone else can check it.",
+  "analogy_limit": "A neat invoice can still use the wrong rate. Mathematics also needs the correct model.",
+  "what_earns_marks": "After Trial1 only, audit one setup, one restriction and one application across the 150 marks.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150 • P1 Patterns and series 25/150 • P1 Functions and graphs 35/150 • P1 Finance, growth and decay 15/150 • P1 Differential calculus 35/150 • P1 Counting and probability 15/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Solve 3^(x+1)=81.",
+    "steps": [
+     "Write 81 as 3⁴",
+     "Equal positive bases other than 1 require equal exponents",
+     "x+1=4 gives x=3."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "The first three terms are 5,10,20. Find the first partial sum above 300 assuming constant ratio.",
+    "steps": [
+     "Ratio 2 gives Sₙ=5(2ⁿ−1)",
+     "Require 2ⁿ>61",
+     "2⁵=32 and 2⁶=64. Six terms give 315 and five give 155."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Profit P(x)=−2x²+60x−150 for whole units 0 through 20. Find maximum and where profit is positive.",
+    "steps": [
+     "Derivative −4x+60 vanishes at x=15. Downward opening gives maximum P(15)=300",
+     "For zeros divide by −2 and solve x²−30x+75=0",
+     "Formula gives (30±√600)/2=15±5√6, about 2.75 and 27.25",
+     "Profit lies between roots. Keep whole feasible units 3 through 20."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Watching the memo before marking",
+    "fix": "record your attempt first"
+   },
+   {
+    "slip": "Answering with the input",
+    "fix": "find the requested output"
+   },
+   {
+    "slip": "Ignoring capacity",
+    "fix": "intersect with the allowed domain"
+   }
+  ],
+  "checks": [
+   {
+    "question": "log₂32?",
+    "answer": "5"
+   },
+   {
+    "question": "Sum 2+4+8?",
+    "answer": "14"
+   },
+   {
+    "question": "Derivative of −x²?",
+    "answer": "−2x"
+   },
+   {
+    "question": "First positive integer greater than 3.2?",
+    "answer": "4"
+   },
+   {
+    "question": "Is zero profit positive?",
+    "answer": "No"
+   }
+  ]
+ },
+ "T3W11": {
+  "id": "T3W11",
+  "title": "Full Paper 2",
+  "big_idea": "Paper 2 rewards a labelled drawing and a reason for each geometric claim.",
+  "analogy": "Road markings show which turns and distances a driver can rely on.",
+  "analogy_limit": "An exam diagram may look level or symmetric without being drawn to scale.",
+  "what_earns_marks": "After Trial2 only, check degree mode, proof reasons and how you interpret lengths and data.",
+  "topic_weight_note": "P2 Statistics and regression 20/150 • P2 Analytical geometry 40/150 • P2 Trigonometry 50/150 • P2 Euclidean geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "The middle half runs from 12 to 19 minutes. Find IQR.",
+    "steps": [
+     "Identify the two quartiles",
+     "Subtract lower from upper",
+     "19−12=7 minutes, a spread rather than a typical travel time."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "Find the smaller angle between lines of slopes 1 and −1.",
+    "steps": [
+     "Inclinations are 45° and 135° because tangent gives the slope",
+     "Subtract 135°−45°",
+     "The angle is 90°. Check the slopes multiply to −1."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "A circle has centre O(0,0) and radius 5. P(13,0) is external and PT tangent. Find PT and angle OPT.",
+    "steps": [
+     "Join OT. A radius is perpendicular to the tangent at contact, so OP is hypotenuse",
+     "PT=√(13²−5²)=12",
+     "At P the opposite side is 5. Use sin OPT=5/13",
+     "In degree mode inverse sine gives 22.62°. Check tangent of the answer is 5/12."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Judging by eye",
+    "fix": "prove the right angle"
+   },
+   {
+    "slip": "Choosing the wrong vertex",
+    "fix": "circle the middle letter"
+   },
+   {
+    "slip": "Reporting r²",
+    "fix": "check length units"
+   }
+  ],
+  "checks": [
+   {
+    "question": "A right angle in degrees?",
+    "answer": "90°"
+   },
+   {
+    "question": "Radius 6 gives diameter?",
+    "answer": "12"
+   },
+   {
+    "question": "Midpoint of (2,4),(6,8)?",
+    "answer": "(4,6)"
+   },
+   {
+    "question": "Same-segment angles?",
+    "answer": "Equal"
+   },
+   {
+    "question": "What does r=−0.9 indicate?",
+    "answer": "Strong negative linear association"
+   }
+  ]
+ },
+ "T4W01": {
+  "id": "T4W01",
+  "title": "Recover Paper 1 marks",
+  "big_idea": "Different questions can use the same algebra but accept different answers.",
+  "analogy": "A taxi can travel a fraction of a kilometre, but the passenger count must be whole.",
+  "analogy_limit": "The context sets the allowed values. A pure algebra question may allow all real numbers.",
+  "what_earns_marks": "Repair lost marks on graph inequalities, inverse branches and pattern indices.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150 • P1 Patterns and series 25/150 • P1 Functions and graphs 35/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Solve (x−4)/(x−4)=1.",
+    "steps": [
+     "Original denominator requires x≠4",
+     "For every other x the fraction simplifies to 1",
+     "All real numbers except 4 work."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "When does Tₙ=n²−n equal 12?",
+    "steps": [
+     "Set n²−n−12=0",
+     "Factor (n−4)(n+3)=0 giving 4 or −3",
+     "Only n=4 is a valid position."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "For f(x)=x²−1, x≥0, find its inverse and where f(x)≤x+1.",
+    "steps": [
+     "Swap inputs to get x=y²−1, hence y=√(x+1) with x≥−1 because original outputs start at −1",
+     "For the comparison use the original f. Rearrange to x²−x−2≤0",
+     "Factor (x−2)(x+1)≤0, giving −1≤x≤2",
+     "Intersect with original domain x≥0. The answer is [0,2]."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Ignoring a hole",
+    "fix": "keep the original expression"
+   },
+   {
+    "slip": "Negative position",
+    "fix": "require n≥1"
+   },
+   {
+    "slip": "Borrowing the inverse domain",
+    "fix": "name which graph you use"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Forbidden x in 1/(x+2)?",
+    "answer": "−2"
+   },
+   {
+    "question": "T₁ for n²−n?",
+    "answer": "0"
+   },
+   {
+    "question": "Range of x²+3?",
+    "answer": "y≥3"
+   },
+   {
+    "question": "Inverse of x²+3 on x≥0?",
+    "answer": "√(x−3), x≥3"
+   },
+   {
+    "question": "When is x(x−3)<0?",
+    "answer": "0<x<3"
+   }
+  ]
+ },
+ "T4W02": {
+  "id": "T4W02",
+  "title": "Recover Paper 2 marks",
+  "big_idea": "Use coordinates to prove a fact, then use geometry to avoid extra algebra.",
+  "analogy": "A surveyor measures a few fixed points and uses known shape properties for the rest.",
+  "analogy_limit": "Real measurements have error. Given coordinates are exact unless stated otherwise.",
+  "what_earns_marks": "Recover proof marks by connecting midpoint, circle equation and right-angle facts.",
+  "topic_weight_note": "P2 Euclidean geometry 40/150 • P2 Analytical geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Find the midpoint of A(−4,0) and B(4,0).",
+    "steps": [
+     "Add x-coordinates and halve to get 0",
+     "Both heights are zero",
+     "Midpoint O=(0,0)."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "A circle has diameter AB from the previous example. Find its equation and test C(2,2√3).",
+    "steps": [
+     "Centre O is the midpoint. Radius OA=4",
+     "Equation x²+y²=16",
+     "C gives 4+12=16 so it lies on the circle."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "For the same points prove ACB is right and find the tangent at C.",
+    "steps": [
+     "AB is a diameter and C lies on the circle, so the angle in a semicircle is 90°",
+     "Radius OC has gradient 2√3/2=√3",
+     "Perpendicular slope −1/√3 gives y−2√3=−(x−2)/√3",
+     "Multiply by √3 and rearrange to x+√3y=8. Check C gives 2+6=8."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Treating diameter as radius",
+    "fix": "halve it"
+   },
+   {
+    "slip": "Using the semicircle rule before membership",
+    "fix": "substitute first"
+   },
+   {
+    "slip": "Missing a radical sign",
+    "fix": "square the full coordinate"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Circle radius 4, diameter?",
+    "answer": "8"
+   },
+   {
+    "question": "Slope of OC above?",
+    "answer": "√3"
+   },
+   {
+    "question": "Product of finite nonzero perpendicular slopes?",
+    "answer": "−1"
+   },
+   {
+    "question": "Centre of x²+y²=16?",
+    "answer": "(0,0)"
+   },
+   {
+    "question": "At B the tangent is?",
+    "answer": "x=4"
+   }
+  ]
+ },
+ "T4W03": {
+  "id": "T4W03",
+  "title": "Calculus, finance and chance",
+  "big_idea": "Choose between a rate of change, repeated growth and a count by identifying what the question measures.",
+  "analogy": "A fleet supervisor tracks changing speed, instalments and possible delivery orders.",
+  "analogy_limit": "These quantities have different units. A payment schedule is not a continuous motion curve.",
+  "what_earns_marks": "Repair optimisation, annuity timing and restricted arrangements in R3.",
+  "topic_weight_note": "P1 Differential calculus 35/150 • P1 Finance, growth and decay 15/150 • P1 Counting and probability 15/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "If s=5t², find acceleration.",
+    "steps": [
+     "Velocity is the derivative 10t",
+     "Differentiate again to get 10",
+     "With metres and seconds this means 10 m/s²."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "A loan balance is R2 000. Interest is 1% monthly. Pay R400 at each of two month-ends. Find the balance.",
+    "steps": [
+     "After one month 2000×1.01−400=1620",
+     "After two months 1620×1.01−400=1236.20",
+     "Check R2 000−R800 plus R36.20 interest equals R1 236.20."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Five distinct parcels must be delivered. A and B must be together in either order. Find the chance for a random order.",
+    "steps": [
+     "Treat the pair as one block alongside three other parcels, so 4!=24 block arrangements",
+     "The pair has two orders, giving 48 favourable outcomes",
+     "All orders number 5!=120",
+     "Probability 48/120=2/5. Forgetting BA would halve this."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Using position for speed",
+    "fix": "differentiate"
+   },
+   {
+    "slip": "Paying before interest",
+    "fix": "check the event order"
+   },
+   {
+    "slip": "Missing internal block order",
+    "fix": "list AB and BA"
+   }
+  ],
+  "checks": [
+   {
+    "question": "If v=4t then a?",
+    "answer": "4"
+   },
+   {
+    "question": "Debt after 1% on R500?",
+    "answer": "R505 before payment"
+   },
+   {
+    "question": "3 distinct parcels give how many orders?",
+    "answer": "6"
+   },
+   {
+    "question": "4! divided by 2!?",
+    "answer": "12"
+   },
+   {
+    "question": "Adjacent pair treated as how many blocks?",
+    "answer": "One"
+   }
+  ]
+ },
+ "T4W04": {
+  "id": "T4W04",
+  "title": "Trig and data",
+  "big_idea": "Distinguish a length calculated from a triangle from a value estimated from data.",
+  "analogy": "A surveyor calculates a mast height while a dispatcher predicts arrival time from earlier trips.",
+  "analogy_limit": "A fitted trend is uncertain even inside the observed range. A perfect triangle assumes exact measurements.",
+  "what_earns_marks": "Repair trig equations, elevation questions and interpretation of regression in R4.",
+  "topic_weight_note": "P2 Trigonometry 50/150 • P2 Statistics and regression 20/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Solve cos x=0 for 0°≤x≤360°.",
+    "steps": [
+     "Cosine is horizontal position on the unit circle",
+     "Zero occurs at the top and bottom",
+     "The angles are 90° and 270°."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "An observer 15 m from a tower sees its top at 40° above eye level of 1.6 m. Find height.",
+    "steps": [
+     "The height above eye level is opposite, so use tan40°=h/15",
+     "Multiply to get h=15tan40°≈12.586 m",
+     "Add 1.6 for a total 14.19 m to two decimals."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "A line ŷ=6+0.4x estimates journey minutes from kilometres for 10–50 km with r=0.82. At 30 km a trip takes 23 min. Interpret and assess a prediction at 90 km.",
+    "steps": [
+     "At 30 km predicted time is 6+12=18 minutes",
+     "Actual minus predicted gives +5 minutes, so the trip took longer",
+     "At 90 km get 42 minutes, beyond the data",
+     "Positive r indicates an upward trend. It cannot guarantee the long-trip prediction."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Forgetting eye height",
+    "fix": "draw the baseline"
+   },
+   {
+    "slip": "Giving only principal angle",
+    "fix": "scan a full turn"
+   },
+   {
+    "slip": "Calling a prediction exact",
+    "fix": "state the range"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Period of cos2x?",
+    "answer": "180°"
+   },
+   {
+    "question": "tan45°?",
+    "answer": "1"
+   },
+   {
+    "question": "Opposite over hypotenuse?",
+    "answer": "Sine"
+   },
+   {
+    "question": "ŷ=6+0.4x at 10?",
+    "answer": "10"
+   },
+   {
+    "question": "Actual 8, predicted 10. Residual?",
+    "answer": "−2"
+   }
+  ]
+ },
+ "T4W05": {
+  "id": "T4W05",
+  "title": "Final repairs",
+  "big_idea": "The best final repair is a mistake you can now fix on a different problem without hints.",
+  "analogy": "A driver repeats a tricky manoeuvre at a different parking bay to check the skill transfers.",
+  "analogy_limit": "One successful attempt may be luck. Repeat after a delay.",
+  "what_earns_marks": "Use your actual trial errors first. These fallback problems test restrictions, reason marks and multi-step transfer before the full rehearsals.",
+  "topic_weight_note": "P1 Algebra, equations and inequalities 25/150 • P1 Patterns and series 25/150 • P1 Functions and graphs 35/150 • P1 Finance, growth and decay 15/150 • P1 Differential calculus 35/150 • P1 Counting and probability 15/150 • P2 Statistics and regression 20/150 • P2 Analytical geometry 40/150 • P2 Trigonometry 50/150 • P2 Euclidean geometry 40/150",
+  "examples": [
+   {
+    "level": "easy",
+    "question": "Solve (x²−1)/(x−1)=2.",
+    "steps": [
+     "Exclude x=1 before cancelling",
+     "Factor and cancel to get x+1=2, so x=1 is the only candidate",
+     "It is forbidden. There is no solution."
+    ]
+   },
+   {
+    "level": "medium",
+    "question": "A circle radius 6 has a chord 4 units from its centre. Find the chord length.",
+    "steps": [
+     "Draw the perpendicular from centre to chord. It bisects the chord",
+     "Half-length is √(6²−4²)=√20=2√5 by Pythagoras",
+     "Double for full length 4√5."
+    ]
+   },
+   {
+    "level": "exam_style",
+    "question": "Find the tangent to y=x²−4x+5 parallel to y=2x+7, then check it touches once.",
+    "steps": [
+     "Parallel means gradient 2. Differentiate to get 2x−4",
+     "Set 2x−4=2 so x=3. Original y=9−12+5=2",
+     "Use y−2=2(x−3), giving y=2x−4",
+     "Equate to the curve. x²−6x+9=(x−3)²=0 gives one repeated root, confirming contact."
+    ]
+   }
+  ],
+  "slips": [
+   {
+    "slip": "Repeating a memorised example",
+    "fix": "change the data"
+   },
+   {
+    "slip": "Repairing everything at once",
+    "fix": "choose two recurring losses"
+   },
+   {
+    "slip": "Skipping a check",
+    "fix": "substitute into the original"
+   }
+  ],
+  "checks": [
+   {
+    "question": "Can a cancelled input return?",
+    "answer": "No"
+   },
+   {
+    "question": "What bisects a chord through a right angle?",
+    "answer": "The perpendicular from the centre"
+   },
+   {
+    "question": "Derivative of x²−4x?",
+    "answer": "2x−4"
+   },
+   {
+    "question": "Parallel lines share what if nonvertical?",
+    "answer": "Gradient"
+   },
+   {
+    "question": "What discriminant gives one repeated quadratic root?",
+    "answer": "0"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2188 @@
+{
+  "instructions": "One sitting per date. Spend 32 minutes on six questions, 10 marking and 3 choosing one repair. Use paper. Keep the memo closed. Use DEG for angles. On D1 leave the calculator off. Use your Casio for numerical work later, keeping full precision. Write U for unseen material and T for time pressure. Recheck T untimed before deciding. Your 2015 mark does not enter the calculation.\nDifficulty 1 means one familiar procedure, 2 links steps, 3 asks you to choose or justify a method. Grade means the main skill sampled. These original checks sample CAPS topic families. They cannot certify mastery of every subskill. The wrong answer is a clue, so check your first incorrect line before deciding why.\nGive each demonstrated memo line one mark. Accept equally sound methods. No credit for a copied or guessed method. Count U as zero for scheduling teaching, never as evidence that a lower grade failed. Keep the original 11 January baseline as an independent cross-check.",
+  "sessions": {
+    "D1": {
+      "date": "2026-12-22",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D1-1",
+          "grade": 10,
+          "caps_topic": "Number",
+          "difficulty": 1,
+          "question": "Evaluate −2² + 3/4 ÷ 3/8.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Square before applying the minus, giving −4"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Invert the divisor to get 3/4 × 8/3"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Cancel to get 2"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "−4 + 2 = −2"
+            }
+          ],
+          "common_wrong": "6",
+          "possible_cause": "You squared the minus as though it were in brackets.",
+          "week_id": "T1W01"
+        },
+        {
+          "id": "D1-2",
+          "grade": 10,
+          "caps_topic": "Products",
+          "difficulty": 1,
+          "question": "Expand (x−3)(x+5) and evaluate at x=−2.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "x² + 5x − 3x − 15"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Combine to x² + 2x − 15"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Insert (−2)² + 2(−2) − 15"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "4 − 4 − 15 = −15"
+            }
+          ],
+          "common_wrong": "x²−15",
+          "possible_cause": "You missed the two cross products.",
+          "week_id": "T1W01"
+        },
+        {
+          "id": "D1-3",
+          "grade": 10,
+          "caps_topic": "Fractions",
+          "difficulty": 2,
+          "question": "Simplify (x²−16)/(x²−4x). State all restrictions.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Numerator (x−4)(x+4)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Denominator x(x−4)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Original denominator requires x≠0,4"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Cancel the common factor to get (x+4)/x"
+            }
+          ],
+          "common_wrong": "x≠0 only",
+          "possible_cause": "Cancelling erased a forbidden input from memory.",
+          "week_id": "T1W01"
+        },
+        {
+          "id": "D1-4",
+          "grade": 11,
+          "caps_topic": "Powers",
+          "difficulty": 2,
+          "question": "Evaluate 27^(2/3) + 2⁻³ without a calculator.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Cube root of 27 is 3"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Square 3 to get 9"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "2⁻³ means 1/8"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "9 + 1/8 = 73/8"
+            }
+          ],
+          "common_wrong": "1",
+          "possible_cause": "You read the negative exponent as −8.",
+          "week_id": "T1W01"
+        },
+        {
+          "id": "D1-5",
+          "grade": 11,
+          "caps_topic": "Surds",
+          "difficulty": 2,
+          "question": "Simplify √50 − 6/√2 with a rational denominator.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "√50 = √25 × √2 = 5√2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Multiply the fraction by √2/√2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "6√2/2 = 3√2"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "5√2 − 3√2 = 2√2"
+            }
+          ],
+          "common_wrong": "−√2",
+          "possible_cause": "You changed the numerator without dividing by 2.",
+          "week_id": "T1W01"
+        },
+        {
+          "id": "D1-6",
+          "grade": 10,
+          "caps_topic": "Linear equations",
+          "difficulty": 1,
+          "question": "Solve 3(2x−1)=2x+9 and check.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "6x−3=2x+9"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Subtract 2x and add 3 to get 4x=12"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "x=3"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Both sides give 15"
+            }
+          ],
+          "common_wrong": "x=2.5",
+          "possible_cause": "You multiplied only the first term by 3.",
+          "week_id": "T1W02"
+        }
+      ]
+    },
+    "D2": {
+      "date": "2026-12-23",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D2-1",
+          "grade": 11,
+          "caps_topic": "Quadratics",
+          "difficulty": 2,
+          "question": "Use the formula on 2x²−3x−2=0. Classify roots.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "a=2,b=−3,c=−2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Discriminant 9+16=25"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Positive square gives two distinct rational roots"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "x=(3±5)/4 gives 2 and −1/2"
+            }
+          ],
+          "common_wrong": "4 and −1",
+          "possible_cause": "You divided by a instead of 2a.",
+          "week_id": "T1W02"
+        },
+        {
+          "id": "D2-2",
+          "grade": 11,
+          "caps_topic": "Inequalities",
+          "difficulty": 2,
+          "question": "Solve x²−x−6≤0.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Factor (x−3)(x+2)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Zeros −2 and 3"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Test 0 gives −6, outside both factors have same sign"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "−2≤x≤3 including zeros"
+            }
+          ],
+          "common_wrong": "x≤−2 or x≥3",
+          "possible_cause": "You selected the positive intervals.",
+          "week_id": "T1W02"
+        },
+        {
+          "id": "D2-3",
+          "grade": 11,
+          "caps_topic": "Systems",
+          "difficulty": 2,
+          "question": "Find intersections of y=x² and y=x+2.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Equate x²=x+2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Factor (x−2)(x+1)=0"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "x=2 or −1"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Substitute to obtain (2,4) and (−1,1)"
+            }
+          ],
+          "common_wrong": "2 and −1 only",
+          "possible_cause": "You found inputs but omitted outputs.",
+          "week_id": "T1W02"
+        },
+        {
+          "id": "D2-4",
+          "grade": 11,
+          "caps_topic": "Radical equations",
+          "difficulty": 3,
+          "question": "Solve √(x+6)=x.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "A square root requires x≥0 here"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Squaring gives x²−x−6=0"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Factor to get candidates 3,−2"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Only 3 works since √9=3 and √4≠−2"
+            }
+          ],
+          "common_wrong": "3 and −2",
+          "possible_cause": "You accepted a root introduced by squaring.",
+          "week_id": "T1W02"
+        },
+        {
+          "id": "D2-5",
+          "grade": 12,
+          "caps_topic": "Substitution",
+          "difficulty": 3,
+          "question": "Solve 4ˣ−5·2ˣ+4=0.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Let u=2ˣ so 4ˣ=u²"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Factor (u−1)(u−4)=0"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "2ˣ=1 or 4"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "x=0 or 2"
+            }
+          ],
+          "common_wrong": "1 and 4",
+          "possible_cause": "You stopped at the substitute variable.",
+          "week_id": "T1W02"
+        },
+        {
+          "id": "D2-6",
+          "grade": 10,
+          "caps_topic": "Linear patterns",
+          "difficulty": 1,
+          "question": "For 19,15,11,… give Tₙ and decide if −22 occurs.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Difference −4"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "19−4(n−1)=23−4n"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "23−4n=−22 gives n=45/4"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "No, indices must be positive integers"
+            }
+          ],
+          "common_wrong": "Term 11",
+          "possible_cause": "Rounding an index changes the term.",
+          "week_id": "T1W03"
+        }
+      ]
+    },
+    "D3": {
+      "date": "2026-12-28",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D3-1",
+          "grade": 11,
+          "caps_topic": "Quadratic patterns",
+          "difficulty": 2,
+          "question": "Find Tₙ for 4,9,16,25,… and predict T₈. Assume constant second difference.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Gaps 5,7,9 give second difference 2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Leading coefficient 2/2=1"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Subtract n² to leave 3,5,7,… or 2n+1"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Tₙ=n²+2n+1 so T₈=81"
+            }
+          ],
+          "common_wrong": "2n²+…",
+          "possible_cause": "You forgot that the second difference is 2a.",
+          "week_id": "T1W03"
+        },
+        {
+          "id": "D3-2",
+          "grade": 12,
+          "caps_topic": "Arithmetic series",
+          "difficulty": 2,
+          "question": "Evaluate Σ from k=1 to 20 of (3k−1).",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "First term 2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Last term 59"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "20 terms give 20(2+59)/2"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "610"
+            }
+          ],
+          "common_wrong": "59",
+          "possible_cause": "You found only the last term.",
+          "week_id": "T1W04"
+        },
+        {
+          "id": "D3-3",
+          "grade": 12,
+          "caps_topic": "Geometric series",
+          "difficulty": 2,
+          "question": "For 24,−12,6,… find T₄ and the sum to infinity.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "r=−12/24=−1/2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "T₄=6(−1/2)=−3"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Magnitude of r is below one so use 24/(1−r)"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "24/(3/2)=16"
+            }
+          ],
+          "common_wrong": "48",
+          "possible_cause": "You dropped the alternating sign.",
+          "week_id": "T1W04"
+        },
+        {
+          "id": "D3-4",
+          "grade": 10,
+          "caps_topic": "Graphs",
+          "difficulty": 1,
+          "question": "For y=2·3ˣ−1 find the vertical intercept, horizontal asymptote and range.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "At zero 3⁰=1"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Intercept (0,1)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "As x becomes very negative the power approaches 0 so y approaches −1"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Range y>−1"
+            }
+          ],
+          "common_wrong": "y≥−1",
+          "possible_cause": "A positive exponential never reaches zero.",
+          "week_id": "T1W05"
+        },
+        {
+          "id": "D3-5",
+          "grade": 11,
+          "caps_topic": "Hyperbolas",
+          "difficulty": 2,
+          "question": "Give both asymptotes and both intercepts of y=4/(x−2)+1.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Denominator vanishes at x=2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Fraction tends to zero so horizontal line y=1"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "x=0 gives (0,−1)"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "y=0 gives x−2=−4 hence (−2,0)"
+            }
+          ],
+          "common_wrong": "x=−2 as asymptote",
+          "possible_cause": "You read the shift without solving the denominator.",
+          "week_id": "T1W05"
+        },
+        {
+          "id": "D3-6",
+          "grade": 12,
+          "caps_topic": "Inverses",
+          "difficulty": 3,
+          "question": "Invert y=(x−1)² for x≤1. Give inverse domain and evaluate the inverse at 9.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Swap to x=(y−1)²"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Original outputs are nonnegative so inverse domain x≥0"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "y≤1 requires y=1−√x"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "1−√9=−2"
+            }
+          ],
+          "common_wrong": "4",
+          "possible_cause": "You used the branch outside the allowed interval.",
+          "week_id": "T1W06"
+        }
+      ]
+    },
+    "D4": {
+      "date": "2026-12-29",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D4-1",
+          "grade": 12,
+          "caps_topic": "Logarithms",
+          "difficulty": 1,
+          "question": "Solve log₂(x−1)=3. Give domain and check.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "x−1>0 so x>1"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "x−1=2³"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "x=9"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "log₂8=3 confirms"
+            }
+          ],
+          "common_wrong": "7",
+          "possible_cause": "You reversed the shift in the wrong direction.",
+          "week_id": "T1W06"
+        },
+        {
+          "id": "D4-2",
+          "grade": 10,
+          "caps_topic": "Ratios",
+          "difficulty": 1,
+          "question": "A right triangle has sides 5,12,13. For θ opposite 5 find sin, cos and tan, then sin²θ+cos²θ.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "sin=5/13"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "cos=12/13"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "tan=5/12"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "25/169+144/169=1"
+            }
+          ],
+          "common_wrong": "tan=5/13",
+          "possible_cause": "You used the hypotenuse instead of the adjacent leg.",
+          "week_id": "T1W07"
+        },
+        {
+          "id": "D4-3",
+          "grade": 11,
+          "caps_topic": "Trig graphs",
+          "difficulty": 2,
+          "question": "For y=2sin(2x) give amplitude, period and all x with y=1 on 0°≤x≤180°.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Amplitude 2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Period 360°/2=180°"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "sin(2x)=1/2 gives 2x=30° or 150° in one cycle"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "x=15° or 75°"
+            }
+          ],
+          "common_wrong": "15° only",
+          "possible_cause": "You missed the second quadrant.",
+          "week_id": "T1W07"
+        },
+        {
+          "id": "D4-4",
+          "grade": 12,
+          "caps_topic": "Identities",
+          "difficulty": 2,
+          "question": "Find exact cos75° using 45° and 30°.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Write cos(45°+30°)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "cos45°cos30°−sin45°sin30°"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Substitute √2/2 × √3/2 − √2/2 × 1/2"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "(√6−√2)/4"
+            }
+          ],
+          "common_wrong": "(√6+√2)/4",
+          "possible_cause": "That sign gives the difference formula.",
+          "week_id": "T1W08"
+        },
+        {
+          "id": "D4-5",
+          "grade": 12,
+          "caps_topic": "Double angles",
+          "difficulty": 3,
+          "question": "Solve sin2x=cos x for all real x in degrees.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "2sin x cos x−cos x=0"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "cos x(2sin x−1)=0"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "cos x=0 gives 90°+180°k"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "sin x=1/2 gives 30°+360°k or 150°+360°k, k integer throughout"
+            }
+          ],
+          "common_wrong": "Only 30° and 150°",
+          "possible_cause": "Dividing by cos x loses zeros and a single cycle misses repeats.",
+          "week_id": "T1W08"
+        },
+        {
+          "id": "D4-6",
+          "grade": 12,
+          "caps_topic": "Triangles",
+          "difficulty": 3,
+          "question": "Two level paths 5 m and 8 m meet at 60°. A pole at one far end is seen from the other at elevation 45° from ground level. Find base triangle area and pole height.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Area=½·5·8·sin60°=10√3 m²"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Ground distance squared=25+64−80cos60°=49"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Distance=7 m"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Height=7tan45°=7 m"
+            }
+          ],
+          "common_wrong": "8 m",
+          "possible_cause": "You used one path instead of the line connecting the ends.",
+          "week_id": "T1W09"
+        }
+      ]
+    },
+    "D5": {
+      "date": "2026-12-30",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D5-1",
+          "grade": 10,
+          "caps_topic": "Quadrilaterals",
+          "difficulty": 1,
+          "question": "In parallelogram ABCD, A=68°. Diagonals meet at M and AC=14 cm. Find B,C,AM with reasons.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Adjacent angles supplementary by parallel lines"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "B=180°−68°=112°"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Opposite angles equal so C=68°"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Diagonals bisect each other so AM=7 cm"
+            }
+          ],
+          "common_wrong": "B=68°",
+          "possible_cause": "You matched neighbouring angles as opposite ones.",
+          "week_id": "T2W01"
+        },
+        {
+          "id": "D5-2",
+          "grade": 11,
+          "caps_topic": "Circle theorems",
+          "difficulty": 2,
+          "question": "A,B,C,D lie in order on a circle with centre O. Angle ABC=68°. Find ADC and the smaller AOC with reasons.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Opposite angles in a cyclic quadrilateral sum to 180°"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "ADC=180°−68°=112°"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Centre angle is twice circumference angle on arc ADC"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "AOC=2×68°=136°"
+            }
+          ],
+          "common_wrong": "AOC=224°",
+          "possible_cause": "You reported the reflex angle.",
+          "week_id": "T2W01"
+        },
+        {
+          "id": "D5-3",
+          "grade": 11,
+          "caps_topic": "Chord proof",
+          "difficulty": 3,
+          "question": "O is centre, AB a non-diameter chord. OM meets AB at right angles at M. Prove AM=MB.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "OA=OB as radii"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "OM is shared"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Right triangles OMA and OMB are congruent by right angle, hypotenuse and side"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Corresponding sides AM=MB"
+            }
+          ],
+          "common_wrong": "M is the midpoint because it looks central",
+          "possible_cause": "You assumed what had to be proved.",
+          "week_id": "T2W01"
+        },
+        {
+          "id": "D5-4",
+          "grade": 12,
+          "caps_topic": "Proportionality",
+          "difficulty": 2,
+          "question": "D on AB and E on AC of triangle ABC, DE parallel BC. AD=4, DB=6, AE=8. Find EC and area ADE divided by area ABC.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Parallel line divides sides proportionally so 4/6=8/EC"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "4EC=48 gives EC=12"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Triangles similar by equal corresponding angles, side ratio 4/10"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Area ratio (4/10)²=4/25"
+            }
+          ],
+          "common_wrong": "2/5 for area",
+          "possible_cause": "An area scales in two directions.",
+          "week_id": "T2W02"
+        },
+        {
+          "id": "D5-5",
+          "grade": 10,
+          "caps_topic": "Coordinates",
+          "difficulty": 1,
+          "question": "A(−1,2), B(5,10). Find gradient, midpoint and distance.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Changes 6 and 8"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Gradient 8/6=4/3"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Average each coordinate to get (2,6)"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Length √(36+64)=10"
+            }
+          ],
+          "common_wrong": "3/4",
+          "possible_cause": "You divided run by rise.",
+          "week_id": "T2W03"
+        },
+        {
+          "id": "D5-6",
+          "grade": 12,
+          "caps_topic": "Circle coordinates",
+          "difficulty": 3,
+          "question": "Find centre, radius and tangent at (5,−1) to x²+y²−4x+2y−4=0.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Group x²−4x+y²+2y=4"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Add 4 and 1 to both sides giving (x−2)²+(y+1)²=9"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Centre (2,−1), radius 3"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Horizontal radius means vertical tangent x=5"
+            }
+          ],
+          "common_wrong": "y=−1",
+          "possible_cause": "You gave the radius line.",
+          "week_id": "T2W04"
+        }
+      ]
+    },
+    "D6": {
+      "date": "2027-01-04",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D6-1",
+          "grade": 11,
+          "caps_topic": "Lines",
+          "difficulty": 2,
+          "question": "A line has inclination 135°. Find its gradient and the perpendicular through (2,5).",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "m=tan135°=−1"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Perpendicular gradient is −1/m=1"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "y−5=1(x−2)"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "y=x+3"
+            }
+          ],
+          "common_wrong": "y=−x+7",
+          "possible_cause": "You used a parallel gradient.",
+          "week_id": "T2W03"
+        },
+        {
+          "id": "D6-2",
+          "grade": 12,
+          "caps_topic": "Polynomials",
+          "difficulty": 2,
+          "question": "Show x−2 divides p(x)=x³−2x²−x+2 and solve p(x)=0.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "p(2)=8−8−2+2=0 confirms factor"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Group x²(x−2)−(x−2)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "(x−2)(x−1)(x+1)=0"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "x=−1,1,2"
+            }
+          ],
+          "common_wrong": "Only x=2",
+          "possible_cause": "One factor does not exhaust the cubic.",
+          "week_id": "T2W05"
+        },
+        {
+          "id": "D6-3",
+          "grade": 12,
+          "caps_topic": "First principles",
+          "difficulty": 3,
+          "question": "Use the limit definition to differentiate f(x)=x²−3x.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Form [f(x+h)−f(x)]/h for h≠0"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Expand numerator to 2xh+h²−3h"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Cancel h to give 2x+h−3"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "As h approaches 0, f′(x)=2x−3"
+            }
+          ],
+          "common_wrong": "0/0",
+          "possible_cause": "You set h equal to zero before simplifying.",
+          "week_id": "T2W06"
+        },
+        {
+          "id": "D6-4",
+          "grade": 12,
+          "caps_topic": "Cubics",
+          "difficulty": 3,
+          "question": "For f(x)=x³−3x find stationary points, classify them and locate inflection.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "f′=3x²−3 gives x=±1"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "f″=6x so at −1 slope changes from positive to negative, maximum (−1,2)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "At 1 second derivative positive, minimum (1,−2)"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Concavity changes at x=0 giving (0,0)"
+            }
+          ],
+          "common_wrong": "Minimum at −1",
+          "possible_cause": "You used the sign of x to guess the type.",
+          "week_id": "T2W07"
+        },
+        {
+          "id": "D6-5",
+          "grade": 10,
+          "caps_topic": "Measurement",
+          "difficulty": 1,
+          "question": "A closed box measures 2 m by 3 m by 50 cm. Find volume in litres and surface area in m².",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "50 cm=0.5 m"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Volume 2×3×0.5=3 m³"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Multiply by 1000 for 3000 L"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Area 2(6+1+1.5)=17 m²"
+            }
+          ],
+          "common_wrong": "300 m³",
+          "possible_cause": "You multiplied mixed units.",
+          "week_id": "T2W08"
+        },
+        {
+          "id": "D6-6",
+          "grade": 12,
+          "caps_topic": "Optimisation",
+          "difficulty": 2,
+          "question": "A rectangular pen against a wall has 24 m fencing on the other three sides. Maximise area.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Two widths x leave length 24−2x with 0<x<12"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Area 24x−2x²"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Derivative 24−4x=0 gives x=6, second derivative −4 confirms maximum"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Length 12 so area 72 m²"
+            }
+          ],
+          "common_wrong": "36 m²",
+          "possible_cause": "You fenced the wall too.",
+          "week_id": "T2W08"
+        }
+      ]
+    },
+    "D7": {
+      "date": "2027-01-05",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D7-1",
+          "grade": 10,
+          "caps_topic": "Growth",
+          "difficulty": 1,
+          "question": "Compare simple and annual compound growth on R2 000 at 10% for two years.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Simple interest 2000×0.1×2=400"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Simple total R2 400"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Compound total 2000(1.1)²=R2 420"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Compound exceeds simple by R20"
+            }
+          ],
+          "common_wrong": "Both R2 400",
+          "possible_cause": "You ignored interest on earlier interest.",
+          "week_id": "T3W01"
+        },
+        {
+          "id": "D7-2",
+          "grade": 11,
+          "caps_topic": "Rates",
+          "difficulty": 2,
+          "question": "Find effective annual growth for 12% nominal compounded monthly and the resulting balance on R1 000.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Monthly rate 0.12/12=0.01"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Annual factor 1.01¹²≈1.126825"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Subtract 1 and convert to 12.68%"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Use unrounded factor for R1 126.83"
+            }
+          ],
+          "common_wrong": "12%",
+          "possible_cause": "You equated the advertised and effective rates.",
+          "week_id": "T3W01"
+        },
+        {
+          "id": "D7-3",
+          "grade": 12,
+          "caps_topic": "Annuities",
+          "difficulty": 3,
+          "question": "Pay R100 at each month-end for 3 months at 1% monthly. Find the value immediately after deposit 3.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "First deposit earns twice, 100(1.01)²"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Second earns once, 100(1.01)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Last earns nothing yet, 100"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "102.01+101+100=R303.01"
+            }
+          ],
+          "common_wrong": "R306.04",
+          "possible_cause": "You gave every payment an extra month.",
+          "week_id": "T3W02"
+        },
+        {
+          "id": "D7-4",
+          "grade": 10,
+          "caps_topic": "Quartiles",
+          "difficulty": 1,
+          "question": "For 1,2,3,4,5,6,7,20 find median, quartiles and IQR.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Median=(4+5)/2=4.5"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Lower half middle gives Q1=2.5"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Upper half middle gives Q3=6.5"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "IQR=6.5−2.5=4"
+            }
+          ],
+          "common_wrong": "19",
+          "possible_cause": "You used the full range.",
+          "week_id": "T3W03"
+        },
+        {
+          "id": "D7-5",
+          "grade": 11,
+          "caps_topic": "Spread",
+          "difficulty": 2,
+          "question": "For the entire group 2,4,6 compute population variance and standard deviation.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Mean 12/3=4"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Squared deviations 4,0,4 total 8"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Variance 8/3"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Standard deviation √(8/3)≈1.63"
+            }
+          ],
+          "common_wrong": "2",
+          "possible_cause": "You used the sample divisor.",
+          "week_id": "T3W03"
+        },
+        {
+          "id": "D7-6",
+          "grade": 12,
+          "caps_topic": "Regression",
+          "difficulty": 3,
+          "question": "Fit the least-squares line for (1,3),(2,5),(3,7), predict at 5 and state a limitation.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Each unit adds 2 so exact slope 2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "3=2(1)+a gives a=1 and ŷ=1+2x"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "At 5 predict 11"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "5 lies outside 1–3 so the pattern may change"
+            }
+          ],
+          "common_wrong": "10",
+          "possible_cause": "You ignored the intercept.",
+          "week_id": "T3W04"
+        }
+      ]
+    },
+    "D8": {
+      "date": "2027-01-07",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D8-1",
+          "grade": 10,
+          "caps_topic": "Sets",
+          "difficulty": 1,
+          "question": "Of 40 people, 22 ride taxis, 15 use buses and 7 use both. Find taxi only and probability of neither.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Taxi only 22−7=15"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Union 22+15−7=30"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Neither 40−30=10"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "10/40=1/4"
+            }
+          ],
+          "common_wrong": "3/40",
+          "possible_cause": "You counted the overlap twice.",
+          "week_id": "T3W05"
+        },
+        {
+          "id": "D8-2",
+          "grade": 11,
+          "caps_topic": "Independence",
+          "difficulty": 2,
+          "question": "P(A)=0.4, P(B)=0.5 and P(both)=0.2. Are they independent or mutually exclusive? Find union.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Product 0.4×0.5=0.2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Equals overlap so independent"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Overlap positive so not mutually exclusive"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "0.4+0.5−0.2=0.7"
+            }
+          ],
+          "common_wrong": "0.9",
+          "possible_cause": "You treated independence as no overlap.",
+          "week_id": "T3W05"
+        },
+        {
+          "id": "D8-3",
+          "grade": 12,
+          "caps_topic": "Trees",
+          "difficulty": 2,
+          "question": "Two balls drawn without replacement from 3 red and 2 blue. Find probability of one of each.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Red then blue is 3/5 × 2/4"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Blue then red is 2/5 × 3/4"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Add disjoint routes 6/20+6/20"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "12/20=3/5"
+            }
+          ],
+          "common_wrong": "3/10",
+          "possible_cause": "You included only one order.",
+          "week_id": "T3W05"
+        },
+        {
+          "id": "D8-4",
+          "grade": 12,
+          "caps_topic": "Counting",
+          "difficulty": 2,
+          "question": "How many three-digit even numbers use 0,1,2,3 with no repetition?",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "End 0 gives 3 first choices and 2 middle choices, so 6"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "End 2 allows 1 or 3 first"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Each then has 2 middle choices giving 4"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "6+4=10"
+            }
+          ],
+          "common_wrong": "12",
+          "possible_cause": "You allowed a leading zero.",
+          "week_id": "T3W06"
+        },
+        {
+          "id": "D8-5",
+          "grade": 12,
+          "caps_topic": "Arrangements",
+          "difficulty": 3,
+          "question": "How many distinct arrangements of TAXI start with a vowel? What fraction of all arrangements is that?",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Two possible first letters A or I"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Remaining letters give 3!=6 orders"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Favourable 2×6=12"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "All 4!=24 so fraction 12/24=1/2"
+            }
+          ],
+          "common_wrong": "6",
+          "possible_cause": "You fixed one particular vowel.",
+          "week_id": "T3W06"
+        },
+        {
+          "id": "D8-6",
+          "grade": 12,
+          "caps_topic": "Loans",
+          "difficulty": 3,
+          "question": "A loan of R1 000 charges 2% monthly before a R300 month-end payment. Find balance after two payments and total interest so far.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Month one interest 20 leaves 1020−300=720"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Month two interest 720×0.02=14.40"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Balance 720+14.40−300=R434.40"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Interest 20+14.40=R34.40"
+            }
+          ],
+          "common_wrong": "R440",
+          "possible_cause": "You charged interest on the initial balance twice.",
+          "week_id": "T3W02"
+        }
+      ]
+    },
+    "D9": {
+      "date": "2027-01-09",
+      "minutes": 45,
+      "marks": 24,
+      "questions": [
+        {
+          "id": "D9-1",
+          "grade": 11,
+          "caps_topic": "Parabolas",
+          "difficulty": 2,
+          "question": "For f(x)=−(x−2)²+4 find turning point, range and zeros.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Square smallest at x=2 so peak (2,4)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Range y≤4"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Zeros require (x−2)²=4"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "x=2±2 gives 0 or 4"
+            }
+          ],
+          "common_wrong": "Only 4",
+          "possible_cause": "You used only the positive square root.",
+          "week_id": "T1W05"
+        },
+        {
+          "id": "D9-2",
+          "grade": 11,
+          "caps_topic": "Sine rule",
+          "difficulty": 2,
+          "question": "In triangle ABC, A=30°, a=5, b=8. Find all possible B to one decimal.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "sin B/8=sin30°/5"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "sin B=0.8"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "First B≈53.1°"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "Second 180°−53.1°=126.9° also leaves room for A"
+            }
+          ],
+          "common_wrong": "53.1° only",
+          "possible_cause": "Inverse sine gives just one branch.",
+          "week_id": "T1W09"
+        },
+        {
+          "id": "D9-3",
+          "grade": 11,
+          "caps_topic": "Tangents",
+          "difficulty": 2,
+          "question": "A tangent at A makes 34° with chord AB on the side opposite C on the circle. Find ACB and the acute angle between radius OA and AB with reasons.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Tangent–chord theorem links alternate segment"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "ACB=34°"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Radius perpendicular to tangent"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "OAB=90°−34°=56°"
+            }
+          ],
+          "common_wrong": "ACB=56°",
+          "possible_cause": "You swapped the two angles.",
+          "week_id": "T2W01"
+        },
+        {
+          "id": "D9-4",
+          "grade": 12,
+          "caps_topic": "Motion",
+          "difficulty": 2,
+          "question": "s(t)=t³−6t²+9t metres. Find velocity and acceleration at t=2 seconds.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "v=3t²−12t+9"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "v(2)=12−24+9=−3 m/s"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "a=6t−12"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "a(2)=0 m/s²"
+            }
+          ],
+          "common_wrong": "Velocity 3 m/s",
+          "possible_cause": "You replaced signed velocity with speed.",
+          "week_id": "T2W08"
+        },
+        {
+          "id": "D9-5",
+          "grade": 11,
+          "caps_topic": "Grouped data",
+          "difficulty": 2,
+          "question": "Classes [0,10), [10,20), [20,30) have frequencies 3,5,2. Give histogram heights using frequency and list ogive coordinates including start.",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Equal widths allow heights 3,5,2"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Start cumulative count at (0,0)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "At upper edges (10,3),(20,8)"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "End (30,10)"
+            }
+          ],
+          "common_wrong": "(20,5)",
+          "possible_cause": "You used a single class count on a cumulative graph.",
+          "week_id": "T3W03"
+        },
+        {
+          "id": "D9-6",
+          "grade": 12,
+          "caps_topic": "Decay",
+          "difficulty": 3,
+          "question": "A R20 000 machine loses 15% of its current value annually. When is it first worth under R10 000 at year-end?",
+          "marks": 4,
+          "memo": [
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Model 20000(0.85)ⁿ<10000"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Take logs to get n log(0.85)<log(0.5)"
+            },
+            {
+              "mark": 1,
+              "type": "method",
+              "step": "Divide by negative log, giving n>4.265…"
+            },
+            {
+              "mark": 1,
+              "type": "result",
+              "step": "First whole year 5"
+            }
+          ],
+          "common_wrong": "4",
+          "possible_cause": "Rounding down fails the strict condition.",
+          "week_id": "T3W01"
+        }
+      ]
+    }
+  },
+  "rules": "On 9 January total the linked questions separately for each teaching week. Divide earned marks by 4 × the question count. Use unrounded percentages. For instance, 6/8 is 75%, so use quick revision. One item gives weak evidence. To skip, also solve a changed version without help after 24 hours and explain why the first step works. Until then use quick revision.\n85–100% • Skip the introductory explanation only. Compress a 90-minute block to 30 minutes of fresh questions. Keep the quiz and assessments. Release 60 minutes for the next weak skill.\n65 to below 85% • Quick revise. Spend 15 minutes reconstructing the rule and 30 solving two variations. Release 45 minutes.\n40 to below 65% • Full lesson. Keep the original 90 minutes. Use the linked bridge for the first 20 and correct the first failed step.\nBelow 40% • Rebuild from basics. Add two 30-minute blocks to that skill inside the week, one for the named bridge and one for the listed repair. If only Grade 12 material was unfamiliar, first try the bridge. A score of 4/5 moves you to a full lesson instead. A zero on any earlier-grade question triggers repair of that skill even when the average is good.\nUse the time released by stronger work to preview the next weak topic. Never bank elapsed hours. Without spare time, replace duplicate Tuesday and Wednesday exercises with the two blocks. Cap extra repair at 60 minutes per week. Retest a different five-part example at 4/5 without hints. Use the indicated catch-up week for any remaining shortfall, earliest blocking skill first. Keep B11 in T1W10. Recheck in the linked Term 4 week and use T4W05 for a last failed retest. All other review, test, rehearsal and taper weeks keep their original dates and lengths.\nExample • If T1W03 scores 8/8 and passes its transfer check but T1W04 scores 2/8 with B05 below 4/5, use the freed hour in T1W03 to list ratios and build sums before T1W04. Keep the investigation and U2. If both weeks are weak, use their own practice blocks instead.",
+  "weeks": {
+    "T1W01": {
+      "questions": [
+        "D1-1",
+        "D1-2",
+        "D1-3",
+        "D1-4",
+        "D1-5"
+      ],
+      "bridge": [
+        "B01",
+        "B02"
+      ],
+      "repair": "signs, then common factors and forbidden inputs",
+      "catchup": "T1W10",
+      "revision": "T4W01",
+      "max_marks": 20
+    },
+    "T1W02": {
+      "questions": [
+        "D1-6",
+        "D2-1",
+        "D2-2",
+        "D2-3",
+        "D2-4",
+        "D2-5"
+      ],
+      "bridge": [
+        "B03"
+      ],
+      "repair": "isolate a variable, then factor and test roots",
+      "catchup": "T1W10",
+      "revision": "T4W01",
+      "max_marks": 24
+    },
+    "T1W03": {
+      "questions": [
+        "D2-6",
+        "D3-1"
+      ],
+      "bridge": [
+        "B04"
+      ],
+      "repair": "make a difference table from n=1",
+      "catchup": "T1W10",
+      "revision": "T4W01",
+      "max_marks": 8
+    },
+    "T1W04": {
+      "questions": [
+        "D3-2",
+        "D3-3"
+      ],
+      "bridge": [
+        "B05"
+      ],
+      "repair": "list four terms before choosing a sum",
+      "catchup": "T1W10",
+      "revision": "T4W01",
+      "max_marks": 8
+    },
+    "T1W05": {
+      "questions": [
+        "D3-4",
+        "D3-5",
+        "D9-1"
+      ],
+      "bridge": [
+        "B06"
+      ],
+      "repair": "plot three points and mark forbidden values",
+      "catchup": "T1W10",
+      "revision": "T4W01",
+      "max_marks": 12
+    },
+    "T1W06": {
+      "questions": [
+        "D3-6",
+        "D4-1"
+      ],
+      "bridge": [
+        "B07"
+      ],
+      "repair": "swap coordinates and restrict the output",
+      "catchup": "T1W10",
+      "revision": "T4W01",
+      "max_marks": 8
+    },
+    "T1W07": {
+      "questions": [
+        "D4-2",
+        "D4-3"
+      ],
+      "bridge": [
+        "B08"
+      ],
+      "repair": "label sides and mark signs in four quadrants",
+      "catchup": "T1W10",
+      "revision": "T4W04",
+      "max_marks": 8
+    },
+    "T1W08": {
+      "questions": [
+        "D4-4",
+        "D4-5"
+      ],
+      "bridge": [
+        "B09"
+      ],
+      "repair": "expand sin(x+x) and factor before dividing",
+      "catchup": "T1W10",
+      "revision": "T4W04",
+      "max_marks": 8
+    },
+    "T1W09": {
+      "questions": [
+        "D4-6",
+        "D9-2"
+      ],
+      "bridge": [
+        "B10"
+      ],
+      "repair": "label opposite side pairs and redraw two planes",
+      "catchup": "T1W10",
+      "revision": "T4W04",
+      "max_marks": 8
+    },
+    "T2W01": {
+      "questions": [
+        "D5-1",
+        "D5-2",
+        "D5-3",
+        "D9-3"
+      ],
+      "bridge": [
+        "B11"
+      ],
+      "repair": "separate the chord, radius and tangent",
+      "catchup": "T2W09",
+      "revision": "T4W02",
+      "max_marks": 16
+    },
+    "T2W02": {
+      "questions": [
+        "D5-4"
+      ],
+      "bridge": [
+        "B11"
+      ],
+      "repair": "match angles before writing ratios",
+      "catchup": "T2W09",
+      "revision": "T4W02",
+      "max_marks": 4
+    },
+    "T2W03": {
+      "questions": [
+        "D5-5",
+        "D6-1"
+      ],
+      "bridge": [
+        "B12"
+      ],
+      "repair": "write rise over run and check order",
+      "catchup": "T2W09",
+      "revision": "T4W02",
+      "max_marks": 8
+    },
+    "T2W04": {
+      "questions": [
+        "D5-6"
+      ],
+      "bridge": [
+        "B12"
+      ],
+      "repair": "complete one square and draw the radius",
+      "catchup": "T2W09",
+      "revision": "T4W02",
+      "max_marks": 4
+    },
+    "T2W05": {
+      "questions": [
+        "D6-2"
+      ],
+      "bridge": [
+        "B13"
+      ],
+      "repair": "factor a quadratic before dividing a cubic",
+      "catchup": "T2W09",
+      "revision": "T4W03",
+      "max_marks": 4
+    },
+    "T2W06": {
+      "questions": [
+        "D6-3"
+      ],
+      "bridge": [
+        "B13"
+      ],
+      "repair": "expand (x+h)² before forming the quotient",
+      "catchup": "T2W09",
+      "revision": "T4W03",
+      "max_marks": 4
+    },
+    "T2W07": {
+      "questions": [
+        "D6-4"
+      ],
+      "bridge": [
+        "B13"
+      ],
+      "repair": "sketch the sign of the slope on each interval",
+      "catchup": "T2W09",
+      "revision": "T4W03",
+      "max_marks": 4
+    },
+    "T2W08": {
+      "questions": [
+        "D6-5",
+        "D6-6",
+        "D9-4"
+      ],
+      "bridge": [
+        "B14"
+      ],
+      "repair": "convert all units then eliminate one variable",
+      "catchup": "T2W09",
+      "revision": "T4W03",
+      "max_marks": 12
+    },
+    "T3W01": {
+      "questions": [
+        "D7-1",
+        "D7-2",
+        "D9-6"
+      ],
+      "bridge": [
+        "B15"
+      ],
+      "repair": "convert percentages and label each period",
+      "catchup": "T3W08",
+      "revision": "T4W03",
+      "max_marks": 12
+    },
+    "T3W02": {
+      "questions": [
+        "D7-3",
+        "D8-6"
+      ],
+      "bridge": [
+        "B15"
+      ],
+      "repair": "draw deposit dates and count growth periods",
+      "catchup": "T3W08",
+      "revision": "T4W03",
+      "max_marks": 8
+    },
+    "T3W03": {
+      "questions": [
+        "D7-4",
+        "D7-5",
+        "D9-5"
+      ],
+      "bridge": [
+        "B16"
+      ],
+      "repair": "sort data then compare class and cumulative counts",
+      "catchup": "T3W08",
+      "revision": "T4W04",
+      "max_marks": 12
+    },
+    "T3W04": {
+      "questions": [
+        "D7-6"
+      ],
+      "bridge": [
+        "B16"
+      ],
+      "repair": "plot three ordered pairs before fitting",
+      "catchup": "T3W08",
+      "revision": "T4W04",
+      "max_marks": 4
+    },
+    "T3W05": {
+      "questions": [
+        "D8-1",
+        "D8-2",
+        "D8-3"
+      ],
+      "bridge": [
+        "B17"
+      ],
+      "repair": "list disjoint regions then draw two branches",
+      "catchup": "T3W08",
+      "revision": "T4W03",
+      "max_marks": 12
+    },
+    "T3W06": {
+      "questions": [
+        "D8-4",
+        "D8-5"
+      ],
+      "bridge": [
+        "B17"
+      ],
+      "repair": "fill slots starting with the restricted one",
+      "catchup": "T3W08",
+      "revision": "T4W03",
+      "max_marks": 8
+    }
+  },
+  "sources": [
+    {
+      "id": "ATP",
+      "title": "DBE • Mathematics Grade 12 annual teaching plan, 2023/24. See the four term grids and assessment rows.",
+      "url": "https://www.education.gov.za/Portals/0/Documents/Recovery%20plan%20page/2023%20ATPs/FET%20Content%20Subjects/Grade%2012/1.600%20ATP%202023-24%20Gr%2012%20Maths%20final.pdf"
+    },
+    {
+      "id": "2027",
+      "title": "DBE • Circular S19 of 2026, especially points 4–5. The listed changes do not include Grade 12 Mathematics.",
+      "url": "https://www.education.gov.za/Portals/0/Documents/curriculum%20docs/2027%20ATPs/S19%20OF%202026.pdf?ver=2026-11-25-104800-000"
+    },
+    {
+      "id": "FET",
+      "title": "DBE • Mathematics CAPS Grades 10–12, Section 3 topic tables and Section 4 assessment.",
+      "url": "https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf"
+    },
+    {
+      "id": "SP",
+      "title": "DBE • Senior Phase Mathematics CAPS, Grades 8–9 content overview for the bridge.",
+      "url": "https://www.education.gov.za/Portals/0/Documents/MATHEMATICS%20Sen.pdf"
+    },
+    {
+      "id": "Exam",
+      "title": "DBE • Grade 12 Mathematics Examination Guidelines 2021, pp. 4–8 for marks and scope, 9–15 for proof reasons and information sheet.",
+      "url": "https://www.education.gov.za/Portals/0/CD/2021%20Exam%20Guidelines/Mathematics%20GR%2012%20Exam%20Guidelines%202021%20Eng.pdf"
+    }
+  ]
+}
