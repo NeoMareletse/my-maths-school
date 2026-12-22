@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings · My Maths School</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/theme.js"></script>
+  <script type="module" src="js/preferences.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="today.html">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect width="36" height="36" rx="10" fill="var(--green)"/>
+        <path d="M6 17h4l4 9 6-17h10" fill="none" stroke="var(--paper)" stroke-width="2.3"/>
+        <path d="m21 16 7 8m0-8-7 8" stroke="var(--paper)" stroke-width="2"/>
+      </svg>
+      My Maths School
+    </a>
+    <button aria-label="Switch theme"></button>
+  </header>
+  <main class="detail">
+    <nav><a href="today.html">← Today</a><a href="year.html">Year plan</a></nav>
+    <article>
+      <h1>Settings</h1>
+      <form id="settings">
+        <h2>Exam dates</h2>
+        <p>Leave each date blank until it’s confirmed.</p>
+        <label>Paper 1 <input type="date" name="paper1"></label>
+        <label>Paper 2 <input type="date" name="paper2"></label>
+        <div id="warnings" role="status"></div>
+        <h2>Study routine</h2>
+        <label>Short session <input type="checkbox" role="switch" name="short"></label>
+        <label>Dark mode <input type="checkbox" role="switch" id="dark"></label>
+        <h2>Calendar overrides</h2>
+        <p>Choose a Monday to shift the year plan. Placement and exam dates stay fixed.</p>
+        <label>Plan start date <input type="date" name="start"></label>
+        <label>Pretend today is… <input type="date" name="debug"></label>
+        <p>Clear an override and save to restore the normal calendar.</p>
+        <button class="action" disabled>Save settings</button>
+        <p role="status" id="saved"></p>
+      </form>
+    </article>
+  </main>
+  <script type="module" src="js/daily.js"></script>
+</body>
+</html>

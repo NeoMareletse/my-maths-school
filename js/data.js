@@ -1,3 +1,4 @@
+import { preferences, shift, daysBetween } from "./preferences.js";
 /** @typedef {{id:string, term:number, term_title:string, week:number, start:string,
  * topic:string, subtopic:string, content:string, lessons:number,
  * topic_weights:Record<string,number>, bridge_ids:string[], assessment_ids:string[]}} Week */
@@ -20,7 +21,7 @@ async function read(name) {
 }
 
 /** @type {{weeks:Week[], topics:Topic[], bridges:Bridge[], assessments:Assessment[],
- * quizzes:Quiz[], meta:{timezone:string,exam_year:number,title:string}} & Record<string,unknown>} */
+ * quizzes:Quiz[], originalStart:string, meta:{timezone:string,exam_year:number,title:string,plan_start:string}} & Record<string,unknown>} */
 export let plan;
 let request;
 
@@ -28,6 +29,15 @@ let request;
 export function loadPlan() {
   return request ??= Promise.all(files.map(read)).then(entries => {
     plan = Object.fromEntries(entries);
+    plan.originalStart = plan.meta.plan_start;
+    if (preferences.start) {
+      const offset = daysBetween(plan.meta.plan_start, preferences.start);
+      plan.meta.plan_start = preferences.start;
+      for (const week of plan.weeks) week.start = shift(week.start, offset);
+      for (const task of [...plan.quizzes, ...plan.assessments]) {
+        if (task.date && task.week_id) task.date = shift(task.date, offset);
+      }
+    }
     return plan;
   });
 }

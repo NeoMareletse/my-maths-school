@@ -100,7 +100,7 @@ function showResults() {
 
   add(test, 'h2', 'Weakest topics');
   add(test, 'p', weakest.length ? weakest.map(item => item.topic).join(', ') : 'Full marks in every topic!');
-  add(test, 'a', 'Browse the year plan').href = 'index.html';
+  add(test, 'a', 'Browse the year plan').href = 'year.html';
 
   add(test, 'h2', 'Scores by topic');
   for (const item of ranked) {

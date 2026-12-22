@@ -66,3 +66,65 @@ for (const paper of [1, 2]) {
   assert.equal(sum(marks), 150, 'Paper ' + paper + ' must total 150 marks');
 }
 console.log('Validated ' + files.length + ' files, 43 weeks and both 150-mark papers.');
+
+function content(name) {
+  return JSON.parse(readFileSync(new URL('../data/content/' + name + '.json', import.meta.url), 'utf8'));
+}
+for (const question of data.diagnostic_day1.questions) {
+  for (const id of question.bridge_ids) assert(bridgeMap.has(id), "Unknown diagnostic bridge " + id);
+}
+const placement = content('placement');
+const lessons = content('lessons');
+const resources = content('resources');
+const system = content('study_system');
+function knownWeek(id) {
+  assert(weekMap.has(id), 'Unknown week ' + id);
+}
+
+assert.equal(Object.keys(placement.sessions).length, 9);
+const questions = new Map();
+let lastDate = '';
+for (let i = 1; i <= 9; i++) {
+  const id = 'D' + i;
+  const session = placement.sessions[id];
+  assert(session && session.date > lastDate && session.date < data.meta.plan_start, id + ' invalid schedule');
+  lastDate = session.date;
+  assert.equal(session.questions.length, 6, id + ' question count');
+  assert.equal(sum(session.questions.map(q => q.marks)), session.marks, id + ' marks');
+  for (const q of session.questions) {
+    knownWeek(q.week_id);
+    assert(!questions.has(q.id) && q.id.startsWith(id + '-'), 'Invalid question ' + q.id);
+    questions.set(q.id, q);
+    assert.equal(sum(q.memo.map(line => line.mark)), q.marks, q.id + ' memo marks');
+    assert(placement.weeks[q.week_id]?.questions.includes(q.id), q.id + ' missing week mapping');
+  }
+}
+for (const [week, mapping] of Object.entries(placement.weeks)) {
+  knownWeek(week);
+  knownWeek(mapping.catchup);
+  knownWeek(mapping.revision);
+  for (const id of mapping.bridge) assert(bridgeMap.has(id), week + ' unknown bridge ' + id);
+  for (const id of mapping.questions) assert.equal(questions.get(id)?.week_id, week, 'Invalid mapping ' + id);
+  assert.equal(sum(mapping.questions.map(id => questions.get(id).marks)), mapping.max_marks, week + ' placement marks');
+}
+for (const group of [lessons, resources]) {
+  for (const [id, item] of Object.entries(group)) {
+    knownWeek(id);
+    assert.equal(item.id, id, 'Mismatched content ID ' + id);
+  }
+}
+for (const [id, lesson] of Object.entries(lessons)) {
+  assert(Array.isArray(lesson.examples) && lesson.examples.length === 3, id + ' requires three examples');
+  assert(Array.isArray(lesson.checks) && lesson.checks.length === 5, id + ' requires five checks');
+}
+for (const week of weeks) {
+  assert(resources[week.id] && system.weeks[week.id], week.id + " missing resources or probe");
+  if (week.term < 4 || week.week <= 5) assert(lessons[week.id], week.id + " missing lesson");
+}
+knownWeek(system.example_log.week_id);
+Object.keys(system.weeks).forEach(knownWeek);
+assert.equal(system.session.length, 7);
+for (const stage of system.session) {
+  assert(stage.minutes > 0 && stage.short_minutes > 0, stage.stage + ' invalid duration');
+}
+console.log('Validated placement, lessons, resources and study system.');
