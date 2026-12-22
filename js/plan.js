@@ -88,6 +88,11 @@ function weekView() {
   add(card, 'h1', week.topic);
   add(card, 'p', week.subtopic);
   weekAction(card, week.id);
+  const links = add(card, 'nav');
+  add(links, 'a', 'Open lesson').href = 'lesson.html?id=' + week.id;
+  if (week.term !== 4 || week.week <= 5) {
+    add(links, 'a', 'Guided session →').href = 'session.html?week=' + week.id;
+  }
   add(card, 'h2', 'CAPS content');
   add(card, 'p', week.content);
   add(card, 'h2', 'Topic weights');

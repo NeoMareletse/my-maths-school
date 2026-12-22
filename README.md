@@ -29,6 +29,16 @@ Term 4 ends on the Sunday of the final taper week. Warnings check the seven-day 
 
 Settings, drafts, attempts, checks and the derived plan are local to this browser under `mms.v1`. Clearing site data removes them. Keep your written work.
 
+## Lessons and guided sessions
+
+Open a lesson from Today or a week page. The 38 lessons run through T4W05. The last five weeks are for tapering. In [a lesson](lesson.html?id=T1W02), try each example on paper and choose **Show each step** to reveal one line at a time. Reveal each self-check answer, mark it right or wrong and save all five together. Retrying keeps the earlier results.
+
+Videos start unchecked. Mark a clip useful or report it broken. Settings lists unresolved reports. Reading and DBE links open in another tab.
+
+The [guided session](session.html?week=T1W02) starts a countdown for each of seven stages. Choose **Next** when ready. Opening the lesson in a separate tab keeps the timer running. Refreshing starts the session again. Save a one-sentence restart line at Exit to see it at the start of your next session.
+
+The full and short routines use the supplied 90- and 45-minute schedules. Quick revision caps the session at 45 minutes and a confirmed skip caps it at 30. Shortened stages share the budget proportionally. Rebuild adds two separate 30-minute repair blocks during the week. Completed sessions, self-check results and video feedback travel with your backups.
+
 ## Using two devices
 
 1. Save any settings changes. On the first device, open [Settings → Backup and merge](settings.html#backup), name the device and choose **Export backup**. Check that the dated JSON file is in Downloads and transfer it privately.
@@ -54,6 +64,7 @@ python3 docs/parse_plan.py
 node scripts/validate-data.mjs
 node scripts/test-placement.mjs
 node scripts/test-backup.mjs
+node scripts/test-session.mjs
 ```
 
 Commit the source and regenerated files together. Keep the file list in `js/data.js` in sync with `data/plan/`. Await `loadPlan()` before using the lookup helpers. Week IDs link records across files.
